@@ -35,6 +35,16 @@ Ao final da disciplina, o aluno será capaz de:
 
 Cada encontro combina: (a) exposição curta e densa do conceito; (b) demonstração ao vivo no agente; (c) laboratório guiado em que cada aluno produz um artefato versionado no seu repositório; (d) fechamento com revisão cruzada entre pares. O fio condutor é um **projeto único e incremental** — cada aluno (ou dupla) constrói um produto de software real ao longo dos 10 encontros, aplicando a camada do dia sobre o mesmo código, no espírito do projeto Accountable do AI SDLC e do projeto final do CS146S (que concentra a maior parte da nota). A regra de ouro, repetida em todo encontro, vem do AI Hero: agentes são máquinas de entropia; o antídoto é engenharia clássica — linguagem de domínio, módulos profundos, testes e PRs pequenos e revisáveis.
 
+Os cinco valores humanos que Liu et al. (2026), em *Dive into Claude Code*, identificam como motivadores da arquitetura de um agente de código servem como critérios transversais da disciplina — cada encontro e cada artefato são lidos contra eles:
+
+| Valor | Pergunta que o aluno deve responder no projeto | Onde aparece |
+|---|---|---|
+| Autoridade decisória humana | Quem decide, quem aprova e quem responde pelo resultado? | Encontros 1, 3, 6 e 10 |
+| Safety, security e privacidade | O que pode dar errado sem adversário (*safety*), com adversário (*security*) e com os dados (*privacidade*)? | Encontros 3, 5 e 8 |
+| Execução confiável | Como sabemos que funcionou — e que continua funcionando? | Encontros 5, 8 e 9 |
+| Ampliação de capacidades | O que o agente permite fazer que antes não era viável, e a que custo? | Encontros 6, 7 e 9 |
+| Adaptabilidade contextual | Como o agente se ajusta ao repositório, ao domínio e à equipe? | Encontros 2 e 4 |
+
 ## 5. Programa por encontro
 
 ### Semana 1 — Fundamentos e o ciclo individual
@@ -76,10 +86,10 @@ Decomposição e delegação: subagentes, handoff, critério de parada. Agentes 
 *Laboratório:* despachar tickets independentes para agentes em paralelo e integrar o resultado com revisão.
 *Fontes:* AI SDLC sem. 2 (paralelismo, cloud agents); CS146S (background agents); AI Hero (Ralph/AFK); AI Coder (background agents).
 
-**Encontro 8 (qua, 27/01) — Qualidade, segurança e avaliação**
-Segurança de código gerado por IA: varredura, segredos, permissões mínimas, sandbox. Avaliação de sistemas estocásticos: suítes de casos, métricas, análise de falhas — “funcionou uma vez” não é evidência. Custo: tokens, tempo de revisão e o custo total de uma feature agêntica. Integridade acadêmica e profissional: declarar uso de IA, responder pelo código.
-*Laboratório:* varredura de segurança do projeto e relatório de avaliação com casos e métricas.
-*Fontes:* CS146S (segurança); AI SDLC (codebases grandes, segurança); AI Hero (evals).
+**Encontro 8 (qua, 27/01) — Qualidade, safety, security, privacidade e avaliação**
+Três proteções distintas, que o português colapsa em “segurança”: *safety* contra o dano acidental ou emergente do próprio agente (apagar arquivos, loop sem critério de parada, ação irreversível sem aprovação — contenção por sandbox, limites e aprovação humana); *security* contra o adversário intencional (prompt injection, servidor MCP malicioso, vazamento de segredos — permissões mínimas, varredura, revisão adversarial); *privacidade* sobre quais dados o agente vê, envia e retém. Avaliação de sistemas estocásticos: suítes de casos, métricas, análise de falhas — “funcionou uma vez” não é evidência. Custo: tokens, tempo de revisão e o custo total de uma feature agêntica. Integridade acadêmica e profissional: declarar uso de IA, responder pelo código.
+*Laboratório:* análise do projeto nas três frentes (um risco de safety, um de security e um de privacidade, com a contenção de cada um) e relatório de avaliação com casos e métricas.
+*Fontes:* Liu et al. (2026), *Dive into Claude Code* (valores e princípios de desenho); CS146S (segurança); AI SDLC (codebases grandes, segurança); AI Hero (evals).
 
 **Encontro 9 (qui, 28/01) — Software factory e o futuro do papel humano**
 Da sessão individual à fábrica: pipelines em que tickets entram e mudanças testadas, revisadas e implantadas saem, com evidência em cada etapa; três camadas de checagem (automatizada, revisão automatizada, revisão humana). Operação pós-deploy com IA. O futuro: o que sobra para o engenheiro humano — intenção, julgamento, gosto, responsabilidade.
@@ -102,17 +112,48 @@ Critérios transversais: o aluno responde pelo código como se o tivesse escrito
 
 ## 7. Bibliografia e referências de desenho
 
-**Cursos de referência (desenho curricular):**
-- DONNER, Ed; LIGENCY. *AI Coder: Complete Claude Code & Coding Agents Course*. Udemy.
-- DONNER, Ed. *AI SDLC: The AI-Native Software Engineer in the Agentic Era*. Udemy, atualizado em nov. 2026.
-- ERIC, Mihail. *CS146S: The Modern Software Developer*. Stanford University. Disponível em: themodernsoftware.dev (materiais e assignments públicos).
-- POCOCK, Matt. *AI Hero* — skills, AI Coding Crash Course e Software Factories for Real Engineers. Disponível em: aihero.dev.
+A bibliografia é organizada em três camadas: **leituras dos encontros** (uma principal por encontro, discutida em sala), **bibliografia complementar** (consulta e aprofundamento) e **referências de desenho curricular** (base de preparação do professor; nenhum aluno precisa comprar cursos pagos). Itens marcados como *preprint* devem ter a versão conferida antes do início das aulas.
 
-**Leituras indicadas aos alunos (abertas):**
-- KARPATHY, Andrej. Publicação sobre a nova camada de abstração do programador (26 dez. 2025) — texto de abertura da disciplina.
-- ANTHROPIC. *AI-native SDLC playbook* e documentação do Claude Code (skills, hooks, MCP, subagentes).
-- MODEL CONTEXT PROTOCOL. Especificação e documentação oficial (modelcontextprotocol.io).
-- POCOCK, Matt. *A Complete Guide to AGENTS.md*; catálogo de skills do AI Hero (grill-with-docs, to-spec, to-tickets, implement, code-review, retro).
+### 7.1 Leituras dos encontros
+
+| Encontro | Leitura principal | Função |
+|---|---|---|
+| 1 | KARPATHY, Andrej. Publicação sobre a nova camada de abstração do programador (26 dez. 2025); HASSAN, Ahmed E. et al. *Agentic Software Engineering: Foundational Pillars*. arXiv:2509.06216, 2025 | Tese e mapa da disciplina |
+| 2 | LIU, Nelson F. et al. *Lost in the Middle: How Language Models Use Long Contexts*. TACL, 2024 | Evidência empírica da engenharia de contexto |
+| 3 | DIAZ, Oscar et al. *Spec-Driven Development for Agentic Software Engineering*. arXiv:2609.00252, 2026 (*preprint*) | Especificação como artefato executável |
+| 4 | GLOAGUEN, Thibaud et al. *Evaluating AGENTS.md*. arXiv:2602.11988, 2026 (*preprint*); MODEL CONTEXT PROTOCOL. Especificação oficial (modelcontextprotocol.io) | Avaliação crítica do arquivo que os alunos escrevem; protocolo MCP |
+| 5 | BARBASTE, et al. *Harness Engineering: Anatomy, Architecture and Evolution*. arXiv:2609.00006, 2026 (*preprint*) | Harness como disciplina de engenharia |
+| 6 | LIU, Jiacheng et al. *Dive into Claude Code*. arXiv:2604.14228, 2026 (*preprint*) | Cinco valores humanos e princípios de desenho |
+| 7 | CEMRI, Mert et al. *Why Do Multi-Agent LLM Systems Fail?* arXiv:2503.13657, 2025 | Contrapeso ao paralelismo como fetiche |
+| 8 | DEBENEDETTI, Edoardo et al. *AgentDojo*. arXiv:2406.13352, 2024; LI, et al. *We Urgently Need Privilege Management in MCP*. arXiv:2507.06250, 2025 | Security de agentes e privilégios em MCP |
+| 9 | KAPOOR, Sayash et al. *AI Agents That Matter*. arXiv:2407.01502, 2025; XIA, Chunqiu Steven et al. *Agentless*. FSE, 2025 | Custo, simplicidade e quando não usar agente |
+| 10 | BECKER, Joel et al. *Measuring the Impact of AI on Experienced Open-Source Developer Productivity*. METR, 2025 | Produtividade percebida × medida; fechamento empírico |
+
+Leitura transversal de avaliação (Encontros 8–9): JIMENEZ, Carlos E. et al. *SWE-bench*. ICLR, 2024 — com discussão dos limites de benchmarks (variantes não comparáveis, contaminação, testes falhos) e menção a DENG, Xiang et al. *SWE-Bench Pro*. arXiv:2509.16941, 2025.
+
+### 7.2 Bibliografia complementar
+
+- YAO, Shunyu et al. *ReAct*. arXiv:2210.03629, 2023 — ancestral conceitual do loop de agente.
+- YANG, John et al. *SWE-agent*. arXiv:2405.15793, 2024; WANG, Xingyao et al. *OpenHands*. ICLR, 2025 — arquiteturas de agentes de código.
+- LIU, Fang et al. *Large Language Model-Based Agents for Software Engineering: A Survey*. arXiv:2409.02977; WANG, et al. *From Code Completion to Agentic Development*. 2026; HE, Junda; TREUDE, Christoph; LO, David. *LLM-Based Multi-Agent Systems for Software Engineering*. arXiv:2404.04834 — surveys de panorama.
+- ZHANG, Qizheng et al. *Agentic Context Engineering*. arXiv:2510.04618, 2026 (*preprint*); HU, et al. *Beyond the Model: Demystifying Harness Effects*. arXiv:2609.32459, 2026 (*preprint*).
+- EDWARDS, et al.; SCHUSTER. *Ask or Assume*. arXiv:2603.26233, 2026 (*preprint*); RICHTER, et al. *ClarifySDK*. arXiv:2612.04314, 2026 (*preprint*) — apoio ao laboratório “O caçador de premissas”.
+- BOUZENIA, Islem et al. *RepairAgent*. ICSE, 2025; RONDON, et al. *Evaluating Agent-based Program Repair at Google*. arXiv:2501.07531, 2025; ALSHAHWAN, Nadia et al. *Automated Unit Test Improvement at Meta*. arXiv:2402.09171, 2024 — estudos de caso industriais.
+- HONG, Sirui et al. *MetaGPT*. arXiv:2308.00352, 2024; QIAN, Chen et al. *ChatDev*. ACL, 2024 — primeira geração de multiagentes (menção histórica).
+- KWA, Thomas et al. *Measuring AI Ability to Complete Long Software Tasks*. arXiv:2503.14499, 2025.
+- CUI, Kevin et al. *The Effects of Generative AI on High-Skilled Work*. 2026; LI, Zhang; HASSAN. *AIDev*. 2026; AGARWAL, He; VASILESCU. *AI IDEs or Autonomous Agents*. arXiv:2601.13597, 2026; ROBBES, Romain et al. *Agentic Much*. TOSEM, 2026 — evidência de campo e adoção.
+- HASSAN, Ahmed E. et al. *The Software Engineering Factory*. arXiv:2611.21623, 2026 (*preprint*); HASSAN, Ahmed E. *Agentic Software Engineering* (livro, agenticse-book.github.io) — referência de preparação do professor.
+- OWASP. *Top 10 for LLM Applications* — segurança aplicada (prompt injection, vazamento de dados).
+- BRASIL. Lei Geral de Proteção de Dados Pessoais (LGPD), Lei nº 13.709/2018 — base jurídica da discussão de privacidade: o que o agente pode ver, enviar e reter.
+
+### 7.3 Referências de desenho curricular
+
+- DONNER, Ed; LIGENCY. *AI Coder: Complete Claude Code & Coding Agents Course*. Udemy — operação das ferramentas.
+- DONNER, Ed. *AI SDLC: The AI-Native Software Engineer in the Agentic Era*. Udemy, atualizado em nov. 2026 — ciclo completo em duas semanas.
+- ERIC, Mihail. *CS146S: The Modern Software Developer*. Stanford University (themodernsoftware.dev) — espinha acadêmica e modelo de projeto final.
+- POCOCK, Matt. *AI Hero* (aihero.dev) — processo de engenharia, AGENTS.md e skills.
+- ANTHROPIC. *Building Effective Agents*; *AI-native SDLC playbook*; documentação do Claude Code.
+- OPENAI. *A Practical Guide to Building Agents* — guardrails em camadas e intervenção humana.
 
 ## 8. Observações
 
