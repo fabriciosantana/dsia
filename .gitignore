@@ -1,0 +1,13 @@
+# PDFs e evidências locais de importação (não redistribuir por padrão)
+referencias/*.pdf
+referencias/resultado-*.csv
+referencias/relatorio-*.csv
+referencias/.download-*.tmp
+# Credenciais e arquivos locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db

@@ -1,0 +1,34 @@
+# Estado atual — 23/12/2026
+
+## Concluído
+- [x] Definição do nome, calendário, público, pré-requisitos, tese, valores transversais, sequência de dez encontros e pesos de avaliação pelo professor.
+- [x] Definição do fio condutor: projeto único e incremental por aluno ou dupla.
+- [x] Seleção de 36 referências acadêmicas (35 artigos/preprints e um livro).
+- [x] Execução do script de download pelo professor: log de 36 baixados com sucesso.
+- [x] Fichamentos preliminares por referência, com síntese acadêmica e aplicações curriculares.
+- [x] Pacote de handoff com instruções permanentes, catálogo, fichamentos, estrutura de trabalho e scripts.
+
+## A validar
+- [ ] Importar os 36 PDFs da pasta Downloads na pasta referencias/ e conferir o relatório/hashes.
+- [ ] Conferir títulos, autoria, ano, venue, tipo de publicação e versões dos PDFs; não equiparar preprint a artigo revisado por pares.
+- [ ] Revisar os resultados quantitativos e limites no texto integral, identificando páginas/tabelas/seções.
+- [ ] Confirmar com IDP a convenção de carga de 40 horas e horários de aula/intervalo.
+- [ ] Aprovar a seleção de leituras obrigatórias e complementares, prevista como proposta em PLANO_ENSINO.md.
+- [ ] Definir tamanho da turma, recursos disponíveis, licenças, custos e alternativas de agentes gratuitos.
+- [ ] Confirmar regras de projeto individual/dupla, de entrega e política institucional de IA.
+
+## Backlog proposto (ordem recomendada)
+1. Consolidar matriz de objetivos de aprendizagem e evidências; validar ementa e bibliografia no formato IDP.
+2. Definir enunciado e rubrica detalhada do projeto final (50%) e rubricas dos laboratórios e participação (30% + 20%).
+3. Selecionar projeto demonstrativo do professor e preparar repositório inicial, ambiente e pré-aula.
+4. Elaborar os dez roteiros completos (tempos, falas-chave, demos, lab passo a passo, entregáveis e avaliação).
+5. Criar slides editáveis e exercícios de cada encontro, com citações verificadas.
+6. Implementar e testar laboratórios: contexto, spec, skill/MCP, TDD/harness/CI, SDLC, paralelismo, caçador de premissas, factory e defesa.
+7. Ensaiar instruções em ferramentas diferentes, testar limites de segurança, revisar tempo de execução e alternativas para falhas de rede/crédito.
+8. Preparar materiais do aluno e professor, calendário de entregas, checklist final e formulário de feedback.
+
+## Decisões pendentes
+Não criar obrigações de ferramenta/linguagem, subpesos de nota, número mínimo de PRs ou regras de presença sem confirmação. Não transformar resultados de benchmarks em promessas de ganho universal.
+
+## Registro de mudanças
+- 23/12/2026: bibliografia, downloads informados e sínteses; estrutura de handoff gerada. Os PDFs não foram copiados neste ambiente; executar importação local conforme README.

@@ -1,0 +1,59 @@
+# Referências acadêmicas — catálogo e mapa curricular
+
+36 itens (35 artigos/preprints e 1 livro), numerados conforme o downloader original. A edição efetivamente baixada deve ser verificada. A normalização bibliográfica final (autores completos, subtítulos, DOI, volume/páginas) é uma pendência. As associações por encontro são propostas, não leituras obrigatórias aprovadas.
+
+| ID | Referência | Tipo / situação indicada | Encontros | Fichamento |
+|---|---|---|---|---|
+| 01 | [Hassan et al. (2025) — Agentic Software Engineering: Foundational Pillars and a Research Roadmap](https://arxiv.org/abs/2509.06216) | Preprint / roteiro de pesquisa | E1, E6, E9 | [01](fichamentos/01-hassan-et-al-2025---agentic-software-engineering---foundational-pillars.md) |
+| 02 | [Liu et al. (2026) — Large Language Model-Based Agents for Software Engineering: A Survey](https://arxiv.org/abs/2409.02977) | Survey; ACM TOSEM, conferir versão editorial | E1, E6, E7 | [02](fichamentos/02-liu-et-al-2026---large-language-model-based-agents-for-software-engineering---survey.md) |
+| 03 | [Wang et al. (2026) — From Code Completion to Agentic Development](https://doi.org/10.1007/s41019-026-00371-9) | Revisão de escopo; Data Science and Engineering | E1, E6 | [03](fichamentos/03-wang-et-al-2026---from-code-completion-to-agentic-development.md) |
+| 04 | [Yao et al. (2023) — ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | ICLR 2023 | E1 | [04](fichamentos/04-yao-et-al-2023---react.md) |
+| 05 | [Yang et al. (2024) — SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](https://arxiv.org/abs/2405.15793) | NeurIPS 2024 | E1, E5 | [05](fichamentos/05-yang-et-al-2024---swe-agent.md) |
+| 06 | [Liu et al. (2026) — Dive into Claude Code](https://arxiv.org/abs/2604.14228) | Preprint; estudo arquitetural | E1, E2, E4, E5, E8 | [06](fichamentos/06-liu-et-al-2026---dive-into-claude-code.md) |
+| 07 | [Diaz et al. (2026) — Spec-Driven Development for Agentic Software Engineering: Harnessing Human-Agent Teamwork](https://arxiv.org/abs/2609.00252) | Preprint; proposta metodológica | E3, E9 | [07](fichamentos/07-diaz-et-al-2026---spec-driven-development-for-agentic-software-engineering.md) |
+| 08 | [Kapoor et al. (2025) — AI Agents That Matter](https://arxiv.org/abs/2407.01502) | TMLR 2025, conferir versão | E8, E10 | [08](fichamentos/08-kapoor-et-al-2025---ai-agents-that-matter.md) |
+| 09 | [Cemri et al. (2025) — Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657) | NeurIPS 2025 | E7, E8 | [09](fichamentos/09-cemri-et-al-2025---why-do-multi-agent-llm-systems-fail.md) |
+| 10 | [Hassan et al. (2026) — The Software Engineering Factory: Engineering Accountability and Control in the Age of Abundant Code](https://arxiv.org/abs/2611.21623) | Preprint; arquitetura e avaliação inicial | E9 | [10](fichamentos/10-hassan-et-al-2026---the-software-engineering-factory.md) |
+| 11 | [Hassan (2026) — Agentic Software Engineering: Building Trustworthy Software with Stochastic Teammates at Unprecedented Scale](https://agenticse-book.github.io/pdf/AgenticSE_Book.pdf) | Livro; versão em evolução (0.4 na consulta anterior) | E6, E9 | [11](fichamentos/11-hassan-2026---agentic-software-engineering-book.md) |
+| 12 | [Wang et al. (2025) — OpenHands](https://arxiv.org/abs/2407.16741) | ICLR 2025 | E1, E4, E7 | [12](fichamentos/12-wang-et-al-2025---openhands.md) |
+| 13 | [Liu et al. (2024) — Lost in the Middle: How Language Models Use Long Contexts](https://aclanthology.org/2024.tacl-1.9/) | TACL 2024 | E2 | [13](fichamentos/13-liu-et-al-2024---lost-in-the-middle.md) |
+| 14 | [Zhang et al. (2026) — Agentic Context Engineering](https://arxiv.org/abs/2510.04618) | ICLR 2026, conferir versão | E2 | [14](fichamentos/14-zhang-et-al-2026---agentic-context-engineering.md) |
+| 15 | [Gloaguen et al. (2026) — Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988) | Workshop ICLR 2026 / preprint, conferir status | E2 | [15](fichamentos/15-gloaguen-et-al-2026---evaluating-agentsmd.md) |
+| 16 | [Barbaste et al. (2026) — Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents](https://arxiv.org/abs/2609.00006) | Preprint; estudo comparativo de arquitetura | E2, E4, E5 | [16](fichamentos/16-barbaste-et-al-2026---harness-engineering---anatomy-architecture-and-evolution.md) |
+| 17 | [Edwards e Schuster (2026) — Ask or Assume? Uncertainty-Aware Clarification-Seeking in Coding Agents](https://arxiv.org/abs/2603.26233) | EMNLP 2026, versão final indicada na pesquisa | E3, E8 | [17](fichamentos/17-edwards-and-schuster-2026---ask-or-assume.md) |
+| 18 | [Richter et al. (2026) — ClarifySDK](https://arxiv.org/abs/2612.04314) | Preprint; benchmark | E3, E8 | [18](fichamentos/18-richter-et-al-2026---clarifysdk.md) |
+| 19 | [Xia et al. (2025) — Agentless: Demystifying LLM-Based Software Engineering Agents](https://arxiv.org/abs/2407.01489) | FSE 2025 | E5 | [19](fichamentos/19-xia-et-al-2025---agentless---demystifying-llm-based-software-engineering-agents.md) |
+| 20 | [Bouzenia et al. (2025) — RepairAgent: An Autonomous, LLM-Based Agent for Program Repair](https://arxiv.org/abs/2403.17134) | ICSE 2025 | E5 | [20](fichamentos/20-bouzenia-et-al-2025---repairagent.md) |
+| 21 | [Hu et al. (2026) — Beyond the Model: Demystifying Harness Effects](https://arxiv.org/abs/2609.32459) | Preprint; experimentos comparativos | E5, E9 | [21](fichamentos/21-hu-et-al-2026---beyond-the-model---demystifying-harness-effects.md) |
+| 22 | [Rondon et al. (2025) — Evaluating Agent-Based Program Repair at Google](https://arxiv.org/abs/2501.07531) | ICSE 2025 | E5, E9 | [22](fichamentos/22-rondon-et-al-2025---evaluating-agent-based-program-repair-at-google.md) |
+| 23 | [Alshahwan et al. (2024) — Automated Unit Test Improvement Using Large Language Models at Meta](https://arxiv.org/abs/2402.09171) | FSE 2024 | E5 | [23](fichamentos/23-alshahwan-et-al-2024---automated-unit-test-improvement-at-meta.md) |
+| 24 | [Hong et al. (2024) — MetaGPT: Meta Programming for Multi-Agent Collaborative Framework](https://arxiv.org/abs/2308.00352) | ICLR 2024 | E7 | [24](fichamentos/24-hong-et-al-2024---metagpt.md) |
+| 25 | [Qian et al. (2024) — ChatDev: Communicative Agents for Software Development](https://arxiv.org/abs/2307.07924) | ACL 2024 | E7 | [25](fichamentos/25-qian-et-al-2024---chatdev.md) |
+| 26 | [He, Treude e Lo (2025) — LLM-Based Multi-Agent Systems for Software Engineering](https://arxiv.org/abs/2404.04834) | ACM TOSEM 2025; revisão e visão | E6, E7 | [26](fichamentos/26-he-treude-and-lo-2025---llm-based-multi-agent-systems-for-software-engineering.md) |
+| 27 | [Jimenez et al. (2024) — SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770) | ICLR 2024 | E8, E10 | [27](fichamentos/27-jimenez-et-al-2024---swe-bench.md) |
+| 28 | [Deng et al. (2025) — SWE-Bench Pro](https://arxiv.org/abs/2509.16941) | Preprint/benchmark; conferir situação editorial | E8, E10 | [28](fichamentos/28-deng-et-al-2025---swe-bench-pro.md) |
+| 29 | [Kwa et al. (2025) — Measuring AI Ability to Complete Long Software Tasks](https://arxiv.org/abs/2503.14499) | NeurIPS 2025 | E7, E8, E10 | [29](fichamentos/29-kwa-et-al-2025---measuring-ai-ability-to-complete-long-software-tasks.md) |
+| 30 | [Debenedetti et al. (2024) — AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352) | NeurIPS 2024, Datasets and Benchmarks | E8 | [30](fichamentos/30-debenedetti-et-al-2024---agentdojo.md) |
+| 31 | [Li et al. (2025) — We Urgently Need Privilege Management in MCP](https://arxiv.org/abs/2507.06250) | Preprint; análise de ecossistema | E4, E8 | [31](fichamentos/31-li-et-al-2025---we-urgently-need-privilege-management-in-mcp.md) |
+| 32 | [Becker et al. (2025) — Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](https://arxiv.org/abs/2507.09089) | METR; estudo randomizado / preprint | E8, E10 | [32](fichamentos/32-becker-et-al-2025---measuring-the-impact-of-ai-on-experienced-open-source-developer-productivity.md) |
+| 33 | [Cui et al. (2026) — The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers](https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf) | Management Science 2026; conferir versão editorial | E6, E8, E10 | [33](fichamentos/33-cui-et-al-2026---the-effects-of-generative-ai-on-high-skilled-work.md) |
+| 34 | [Li, Zhang e Hassan (2026) — AIDev: Studying AI Coding Agents on GitHub](https://arxiv.org/abs/2602.09185) | MSR 2026; dataset | E9, E10 | [34](fichamentos/34-li-zhang-and-hassan-2026---aidev.md) |
+| 35 | [Agarwal, He e Vasilescu (2026) — AI IDEs or Autonomous Agents?](https://arxiv.org/abs/2601.13597) | MSR 2026; estudo observacional longitudinal | E8, E10 | [35](fichamentos/35-agarwal-he-and-vasilescu-2026---ai-ides-or-autonomous-agents.md) |
+| 36 | [Robbes et al. (2026) — Agentic Much?](https://arxiv.org/abs/2601.18341) | ACM TOSEM 2026; estudo observacional | E9, E10 | [36](fichamentos/36-robbes-et-al-2026---agentic-much.md) |
+
+## Priorização de leitura (proposta)
+
+- Fundamentos: 04, 05, 06; 01–03 para contextualização.
+- Contexto: 13–15.
+- Especificação: 07, 17, 18.
+- Skills, ferramentas e MCP: 06, 16, 31.
+- Harness e testes: 16, 19–23.
+- Ciclo de vida e escala: 01–03, 09, 12, 24–26.
+- Avaliação e riscos: 08, 27–33, 35.
+- Factory, adoção e papel humano: 10, 11, 34–36.
+
+Confrontar estudos de produtividade 32 e 33 pelas diferenças de desenho e contexto; 13 e 15 para discutir limites do contexto; 05, 19 e 21 para distinguir autonomia e harness. O livro 11 é referência de consulta.
+
+## Nota de evidência
+
+Os fichamentos se baseiam na síntese anterior, não em leitura integral refeita dos PDFs. As aplicações curriculares são sugestões autorais; confira o PDF para números e citações. Os links identificam obras, mas não certificam versões ou status editorial.
