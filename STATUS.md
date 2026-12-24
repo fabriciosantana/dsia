@@ -33,6 +33,8 @@
 Não criar obrigações de ferramenta/linguagem, subpesos de nota, número mínimo de PRs ou regras de presença sem confirmação. Não transformar resultados de benchmarks em promessas de ganho universal.
 
 ## Registro de mudanças
+- 24/12/2026 — Dez casos de codificação com IA e 16 links em [Notícias e comunicados](REFERENCIAS.md#notícias-e-comunicados), com perguntas para discussão e atividade proposta para o encontro 9.
+- 24/12/2026 — Incluídos quatro links em [Notícias e comunicados](REFERENCIAS.md#notícias-e-comunicados). A matéria do Yahoo Lifestyle aguarda conferência.
 - 24/12/2026 — [Agente Python](lectures/coding-agent-python/README.md) com configuração e lock do Poetry na própria pasta. Instalação e três ferramentas verificadas com respostas simuladas em Python 3.14.
 - 24/12/2026 — Instruções unificadas em [AGENTS.md](AGENTS.md), com regras de atribuição e verificação bibliográfica. O [plano de ensino](PLANO_ENSINO.md) concentra os detalhes curriculares.
 - 24/12/2026 — [Plano de ensino único](PLANO_ENSINO.md) consolidado com objetivos, evidências, programa dos dez encontros, avaliação, leituras e fontes de desenho. Mantidos o calendário e os pesos definidos.

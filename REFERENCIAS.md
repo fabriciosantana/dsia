@@ -57,3 +57,45 @@ Confrontar estudos de produtividade 32 e 33 pelas diferenças de desenho e conte
 ## Nota de evidência
 
 Os fichamentos se baseiam na síntese anterior, não em leitura integral refeita dos PDFs. As aplicações curriculares são sugestões autorais; confira o PDF para números e citações. Os links identificam obras, mas não certificam versões ou status editorial.
+
+## Notícias e comunicados
+
+Material complementar para discussão em sala, separado das 36 referências acadêmicas. Antes da aula, confira as fontes originais citadas nas reportagens e a existência de atualizações dos comunicados.
+
+| Fonte e data | Notícia ou comunicado | Tipo de fonte | Uso proposto em aula |
+|---|---|---|---|
+| Fortune · Beatrice Nolan · 29/01/2026 | [Engenheiros da Anthropic e da OpenAI relatam que a IA escreve todo o seu código](https://fortune.com/2026/01/29/100-percent-of-code-at-anthropic-and-openai-is-now-ai-written-boris-cherny-roon/) | Reportagem sobre relatos pessoais | **Encontros 1 e 9.** Que decisões de projeto, revisão e entrega continuam sob responsabilidade humana? Evitar generalizar esses relatos para as duas empresas. |
+| Business Insider · Hugh Langley · 26/03/2026 | [Metas de adoção de ferramentas de IA em equipes da Meta](https://www.businessinsider.com/meta-ai-push-employee-goals-tool-adoption-2-026-3) | Reportagem baseada em documento interno | **Encontros 8 e 9.** Comparar metas de adoção com resultados de qualidade e produtividade. Que indicadores revelariam retrabalho e custo de revisão? |
+| OpenAI · 21/07/2026 | [OpenAI e Hugging Face se unem para tratar incidente de segurança durante avaliação de modelo](https://openai.com/pt-BR/index/hugging-face-model-evaluation-security-incident/) | Comunicado institucional de uma das partes envolvidas, fonte primária | **Encontro 8.** Identificar no relato os limites do ambiente de avaliação e discutir como verificar a eficácia das medidas de contenção. |
+| Yahoo Lifestyle · data a confirmar | [Matéria sobre uma tendência entre jovens da geração Z](https://www.yahoo.com/lifestyle/articles/hottest-trend-gen-z-hacky-110201673.html) | Link pendente de conferência | Confirmar o conteúdo e a pertinência para a disciplina antes de associar a um encontro. |
+
+### Codificação com IA em 2026 — dez casos para debate
+
+Seleção de bibliografia complementar por alcance da mudança descrita e relevância para o trabalho de engenharia. As datas correspondem ao primeiro link de cada linha. Os números retratam o período e o grupo estudado em cada fonte. Para comparar casos, identifique quem mediu, qual foi a unidade de análise e quem verificou o resultado.
+
+#### Autoria do código e organização do trabalho
+
+| Data e fontes | O que foi divulgado | Discussão proposta |
+|---|---|---|
+| 12/02 · [TechCrunch](https://techcrunch.com/2026/02/12/spotify-says-its-best-developers-havent-written-a-line-of-code-since-december-thanks-to-ai/) · [Relato técnico do Spotify](https://engineering.atspotify.com/2026/06/code-with-claude-coding-is-no-longer-the-constraint) | Segundo a direção do Spotify, alguns dos principais desenvolvedores da empresa deixaram de escrever código manualmente em dezembro de 2025. A equipe de engenharia descreve o Honk, agente que executa tarefas em segundo plano. | **1 e 7.** Reconstruir o trabalho humano entre o pedido de uma alteração e a aceitação do resultado. Até onde o relato permite generalizar? |
+| 19/02 · [Stripe Engineering](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2) | A Stripe informou integrar semanalmente mais de 1.300 solicitações de mudança (*pull requests*, PRs) com código inteiramente produzido pelos agentes Minions e revisado por pessoas. | **5, 7 e 9.** Se o volume dobrar, quantas horas de revisão serão necessárias? Que informações faltam para estimar esse custo? |
+| 23/04 · [Fast Company](https://www.fastcompany.com/91531519/google-ceo-says-75-of-the-companys-code-is-ai-generated) · [Discurso de Sundar Pichai](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/) | Segundo Pichai, a IA gerava 75% do código novo do Google, com aprovação dos engenheiros. O percentual se refere à autoria do código novo. Não mede o ganho de produtividade nem a parcela automatizada de todo o trabalho. | **1 e 9.** Comparar essa declaração com as metas da Meta. Que medidas distinguem adoção, qualidade e velocidade de entrega? |
+
+#### Implementação, testes e revisão
+
+| Data e fontes | O que foi divulgado | Discussão proposta |
+|---|---|---|
+| 06/02 · [Ars Technica](https://arstechnica.com/ai/2026/02/sixteen-claude-ai-agents-working-together-created-a-new-c-compiler/) · [Experimento da Anthropic](https://www.anthropic.com/research/building-c-compiler) | Dezesseis agentes trabalharam em um compilador de C escrito em Rust. O autor relata quase 2 mil sessões, custo de API próximo de US$ 20 mil e regressões ao corrigir defeitos. | **5 e 7.** Desenhar testes para detectar quando a correção de um agente invalida o trabalho de outro. |
+| 11/02 · [Relato técnico da OpenAI](https://openai.com/index/harness-engineering/) | Uma equipe entregou uma versão beta interna sem escrever código manualmente. Em cinco meses, o repositório chegou a cerca de um milhão de linhas, incluindo documentação, infraestrutura e ferramentas. | **2, 5 e 6.** Examinar o que a equipe precisou fornecer ao agente para que ele pudesse executar e verificar uma mudança. Comparar com o repositório da turma. |
+| 23/11 · [TechCrunch](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/) · [Anúncio da Anthropic](https://claude.com/resources/articles/introducing-claude-ship) | O Claude Ship foi anunciado com funções de revisão, correção e aprovação automática de PRs autorizados pela política da equipe. O anúncio descreve capacidades do produto. A eficácia precisa ser avaliada em cada projeto. | **5 e 9.** Classificar três PRs por risco e definir em quais etapas a aprovação humana é indispensável. |
+
+#### Produtividade, manutenção e riscos
+
+| Data e fontes | O que foi divulgado | Discussão proposta |
+|---|---|---|
+| 22/01 · [Ars Technica](https://arstechnica.com/security/2026/01/overrun-with-ai-slop-curl-scraps-bug-bounties-to-ensure-intact-mental-health/) · [Daniel Stenberg, mantenedor do curl](https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/) | O curl encerrou o programa de recompensas por relatos de vulnerabilidades. O mantenedor apontou, entre os motivos, a sobrecarga causada por relatos de baixa qualidade gerados com IA. | **5 e 8.** Definir a evidência mínima para encaminhar um possível defeito a um mantenedor e estimar o custo de um falso positivo. |
+| 24/02 · [Atualização metodológica da METR](https://metr.org/blog/2026-02-24-uplift-update/) | A METR reviu o desenho de seu experimento de produtividade. A recusa de programadores em trabalhar sem IA e a dificuldade de medir sessões paralelas limitaram a interpretação dos novos resultados. | **8 e 10.** Confrontar com a referência 32. Como medir o tempo de trabalho humano quando vários agentes executam tarefas ao mesmo tempo? |
+| 21/10 · [The Register](https://www.theregister.com/ai-and-ml/2026/10/21/ai-cuts-coding-time-but-its-also-filling-open-sources-inbox-with-crap/5304389) · [Pesquisa da Linux Foundation, figura 2](https://www.linuxfoundation.org/hubfs/Research%20Reports/Navigating-Open-Source-Software-Development-in-the-Generative-AI-Era.pdf) | Os participantes estimaram que, em média, 25% dos PRs recebidos eram contribuições de baixa qualidade geradas por IA. A estimativa veio de respostas à pesquisa, sem classificação independente de cada PR. | **5, 8 e 9.** Comparar o tempo economizado pelo autor com o tempo de triagem, revisão e retrabalho do mantenedor. |
+| 15/12 · [TechCrunch](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/) | A reportagem descreve uma pesquisa da Air Security sobre o risco de adulteração dos arquivos de instruções de agentes de código. | **2 e 8.** Fazer uma revisão defensiva do `AGENTS.md` do projeto. Quem pode alterá-lo? Como a equipe detectaria uma permissão indevida antes de executar o agente? |
+
+**Atividade de síntese para o encontro 9.** Cada dupla escolhe um caso de adoção e um de manutenção. Para a mesma mudança de software, registra tempo de implementação, espera, revisão humana e retrabalho até a aceitação. Na defesa, explica se o ganho observado pelo autor também beneficiou a equipe.
