@@ -1,6 +1,6 @@
 # Instruções do projeto no ChatGPT — Disciplina de Desenvolvimento de Software Orientado a Agentes de IA
 
-> Cole o bloco abaixo no campo de instruções do projeto. Se o projeto aceitar arquivos de conhecimento, anexe também o Plano de Ensino (`plano-de-ensino-desenvolvimento-software-agentes-ia.md`) e o roteiro do laboratório “O caçador de premissas”.
+> Cole o bloco abaixo no campo de instruções do projeto. Se o projeto aceitar arquivos de conhecimento, anexe também o Plano de Ensino (`PLANO_ENSINO.md`) e o roteiro do laboratório “O caçador de premissas”.
 
 ---
 
