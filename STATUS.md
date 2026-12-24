@@ -1,7 +1,7 @@
 # Estado atual — 24/12/2026
 
 ## Concluído
-- [x] Encontro 1 — [agente em Java 25 e Maven](lectures/coding-agent/README.md) portado de `lectures/coding_agent_from_scratch.py`. Configuração via `System.getenv`. JAR executável verificado e cinco testes locais aprovados. Integração real com a OpenAI pendente de validação.
+- [x] Encontro 1 — [agente em Java 25 e Maven](lectures/coding-agent/README.md) portado de `lectures/coding_agent_from_scratch.py`. Configuração via `System.getenv`. Escrita automática, caminhos livres e ciclo sem limite de rodadas como no Python. JAR gerado e seis testes locais aprovados. Integração real com a OpenAI pendente de validação.
 - [x] Definição do nome, calendário, público, pré-requisitos, tese, valores transversais, sequência de dez encontros e pesos de avaliação pelo professor.
 - [x] Definição do fio condutor: projeto único e incremental por aluno ou dupla.
 - [x] Seleção de 36 referências acadêmicas (35 artigos/preprints e um livro).

@@ -21,7 +21,7 @@ class CodingAgentTest {
         var agent = new CodingAgent(history -> {
             requests.add(history);
             return answers.remove();
-        }, new FileTools(root, path -> true).tools());
+        }, new FileTools(root).tools());
         var output = new ArrayList<String>();
         agent.runTurn("editar", output::add);
         agent.runTurn("continuar", output::add);
@@ -36,29 +36,36 @@ class CodingAgentTest {
     }
 
     @Test
-    void rejectsInvalidCallsAndProtectedPaths() throws Exception {
-        var tools = new FileTools(root, path -> false).tools();
+    void readsAndWritesOutsideWorkingDirectory() throws Exception {
+        Path work = Files.createDirectory(root.resolve("work"));
+        Path target = Files.writeString(root.resolve(".env"), "fictício");
+        var tools = new FileTools(work).tools();
+        var edit = tools.stream().filter(t -> t.name().equals("edit_file")).findFirst().orElseThrow();
         var read = tools.stream().filter(t -> t.name().equals("read_file")).findFirst().orElseThrow();
-        for (String path : List.of("../outside", ".env", ".git/config")) {
-            var call = ToolCall.parse("tool: read_file({\"filename\":\"" + path + "\"})").get(0);
-            var error = assertThrows(java.io.IOException.class, () -> read.action().execute(call));
-            assertFalse(error instanceof NoSuchFileException);
-        }
-        assertTrue(ToolCall.parse("tool: edit_file({bad})").isEmpty());
+        var calls = ToolCall.parse("""
+                tool: edit_file({"path":"../.env","new_str":"novo"})
+                tool: edit_file({"path":"../.env","old_str":"x"})
+                tool: edit_file({"path":"../.env","old_str":"vo"})
+                """);
+        assertEquals("created_file", edit.action().execute(calls.get(0)).get("action"));
+        assertEquals("old_str not found", edit.action().execute(calls.get(1)).get("action"));
+        assertEquals("edited", edit.action().execute(calls.get(2)).get("action"));
+        var args = new com.google.gson.JsonObject();
+        args.addProperty("filename", target.toString());
+        assertEquals("no", read.action().execute(new ToolCall("read_file", args)).get("content"));
     }
 
     @Test
-    void respectsDenialAndMissingMatch() throws Exception {
-        Files.writeString(root.resolve("a"), "original");
-        var edit = new FileTools(root, path -> false).tools().stream()
-                .filter(t -> t.name().equals("edit_file")).findFirst().orElseThrow();
-        var calls = ToolCall.parse("""
-                tool: edit_file({"path":"a","old_str":"","new_str":"novo"})
-                tool: edit_file({"path":"a","old_str":"x","new_str":"novo"})
-                """);
-        assertEquals("denied", edit.action().execute(calls.get(0)).get("action"));
-        assertEquals("old_str not found", edit.action().execute(calls.get(1)).get("action"));
-        assertEquals("original", Files.readString(root.resolve("a")));
+    void followsSymbolicLinks() throws Exception {
+        Path work = Files.createDirectory(root.resolve("work"));
+        Path target = Files.writeString(root.resolve("target"), "original");
+        Files.createSymbolicLink(work.resolve("link"), target);
+        var replies = new ArrayDeque<>(List.of("""
+                tool: edit_file({"path":"link","new_str":"alterado"})
+                """, "ok"));
+        var agent = new CodingAgent(history -> replies.remove(), new FileTools(work).tools());
+        agent.runTurn("editar", ignored -> {});
+        assertEquals("alterado", Files.readString(target));
     }
 
     @Test
@@ -71,11 +78,21 @@ class CodingAgentTest {
     }
 
     @Test
-    void stopsRepeatedUnknownCalls() throws Exception {
+    void continuesPastTwentyRounds() throws Exception {
         var output = new ArrayList<String>();
-        var agent = new CodingAgent(history -> "tool: unknown({})", List.of());
+        var agent = new CodingAgent(history -> output.size() < 21 ? "tool: list_files({})" : "fim",
+                new FileTools(root).tools());
         agent.runTurn("teste", output::add);
-        assertEquals(21, output.size());
-        assertTrue(output.get(20).contains("Limite"));
+        assertEquals(22, output.size());
+        assertEquals("fim", output.getLast());
+    }
+
+    @Test
+    void stopsOnToolErrors() {
+        assertTrue(ToolCall.parse("tool: edit_file({bad})").isEmpty());
+        for (String reply : List.of("tool: unknown({})", "tool: read_file({})")) {
+            var agent = new CodingAgent(history -> reply, new FileTools(root).tools());
+            assertThrows(java.io.IOException.class, () -> agent.runTurn("teste", ignored -> {}));
+        }
     }
 }

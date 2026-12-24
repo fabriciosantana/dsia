@@ -22,10 +22,11 @@ record ToolCall(String name, JsonObject arguments) {
         return calls;
     }
 
-    String required(String key) {
+    String argument(String key, String fallback) {
+        if (!arguments.has(key)) return fallback;
         var value = arguments.get(key);
         if (!(value instanceof JsonPrimitive p) || !p.isString()) {
-            throw new IllegalArgumentException("Argumento textual obrigatório ausente ou inválido " + key);
+            throw new IllegalArgumentException("Argumento textual inválido para " + key);
         }
         return value.getAsString();
     }
