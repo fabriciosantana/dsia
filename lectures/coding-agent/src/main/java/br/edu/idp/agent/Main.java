@@ -7,16 +7,12 @@ import java.util.Scanner;
 
 public final class Main {
     public static void main(String[] args) throws InterruptedException {
-        String key = System.getenv("OPENAI_API_KEY");
-        if (key == null || key.isBlank()) {
-            System.err.println("Defina OPENAI_API_KEY no ambiente.");
-            System.exit(1);
-        }
-        var model = new OpenAiClient(key, System.getenv().getOrDefault("OPENAI_MODEL", "gpt-5.6-terra"));
         try (var input = new Scanner(System.in, StandardCharsets.UTF_8)) {
+            var provider = ModelProvider.select(args);
+            var model = provider.create(System.getenv());
             var files = new FileTools(Path.of("."));
             var agent = new CodingAgent(model, files.tools());
-            System.out.println("Gravação automática sem restrição de diretório. Arquivos lidos serão enviados à OpenAI.");
+            System.out.println("Gravação automática sem restrição de diretório. Arquivos lidos serão enviados ao provedor " + provider + ".");
             while (true) {
                 System.out.print("\033[94mVocê\033[0m: ");
                 if (!input.hasNextLine()) break;
