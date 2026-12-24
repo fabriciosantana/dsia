@@ -22,7 +22,7 @@ Para uma demonstração, peça “Crie saudacao.txt com o texto Olá, leia o arq
 
 1. `Main` conecta o terminal, o modelo e as ferramentas.
 2. `CodingAgent` monta as instruções a partir dos objetos `Tool` e mantém o histórico em memória. A interface `LanguageModel` permite substituir `OpenAiClient` por um modelo simulado nos testes.
-3. `ToolCall` interpreta linhas como `tool: read_file({"filename":"saudacao.txt"})`. JSON inválido é ignorado.
+3. `ToolCall` interpreta linhas como `tool: read_file({"filename":"saudacao.txt"})`. JSON inválido é ignorado. Quando há chamadas válidas, o agente exibe e registra apenas essas chamadas, descartando comentários do modelo até receber o resultado das ferramentas.
 4. `FileTools` implementa leitura, listagem e edição. A edição substitui a primeira ocorrência literal. Um `old_str` vazio cria ou sobrescreve o arquivo. O agente envia cada resultado como `tool_result(...)` e consulta o modelo novamente.
 
 ## Comportamento e privacidade

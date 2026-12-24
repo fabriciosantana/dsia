@@ -5,6 +5,7 @@ import com.google.gson.Gson;
 import java.io.IOException;
 import java.util.*;
 import java.util.function.Consumer;
+import java.util.stream.Collectors;
 
 final class CodingAgent {
     private static final Gson JSON = new Gson();
@@ -32,9 +33,12 @@ final class CodingAgent {
         history.add(new Message("user", input.strip()));
         while (true) {
             String reply = model.respond(List.copyOf(history));
-            history.add(new Message("assistant", reply));
-            display.accept(reply);
             var calls = ToolCall.parse(reply);
+            String message = calls.isEmpty() ? reply : calls.stream()
+                    .map(ToolCall::protocolLine)
+                    .collect(Collectors.joining("\n"));
+            history.add(new Message("assistant", message));
+            display.accept(message);
             if (calls.isEmpty()) return;
             for (ToolCall call : calls) {
                 String result = JSON.toJson(execute(call));

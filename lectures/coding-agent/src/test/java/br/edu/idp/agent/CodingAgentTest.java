@@ -95,4 +95,32 @@ class CodingAgentTest {
             assertThrows(java.io.IOException.class, () -> agent.runTurn("teste", ignored -> {}));
         }
     }
+
+    @Test
+    void executesListingDespiteTrailingComment() throws Exception {
+        Files.createFile(root.resolve("exemplo.txt"));
+        var output = new ArrayList<String>();
+        var agent = new CodingAgent(history -> {
+            if (history.size() == 2) {
+                return "tool: list_files({\"path\":\".\"})Não tenho acesso direto às ferramentas de sistema neste momento para listar o diretório atual.";
+            }
+            assertEquals("tool: list_files({\"path\":\".\"})", history.get(2).content());
+            assertTrue(history.getLast().content().startsWith("tool_result("));
+            assertTrue(history.getLast().content().contains("exemplo.txt"));
+            return "exemplo.txt";
+        }, new FileTools(root).tools());
+        agent.runTurn("liste os arquivos do diretório atual", output::add);
+        assertEquals(List.of("tool: list_files({\"path\":\".\"})", "exemplo.txt"), output);
+    }
+
+    @Test
+    void distinguishesJsonStringsFromTrailingText() {
+        var calls = ToolCall.parse("""
+                tool: read_file({"filename":"a})b"}) texto ({})
+                exemplo: tool: list_files({})
+                tool: edit_file({"path":"a"}
+                """);
+        assertEquals(1, calls.size());
+        assertEquals("a})b", calls.getFirst().argument("filename", ""));
+    }
 }
