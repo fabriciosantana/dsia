@@ -1,6 +1,7 @@
 # Estado atual — 24/12/2026
 
 ## Concluído
+- [x] Encontro 1 — diagramas de [classes](lectures/coding-agent/doc/classes.svg) e [sequência](lectures/coding-agent/doc/sequencia.svg) do agente Java, com fontes PlantUML na mesma pasta.
 - [x] Encontro 1 — [agente em Java 25 e Maven](lectures/coding-agent/README.md) portado de `lectures/coding_agent_from_scratch.py`. Configuração via `System.getenv`. Escrita automática, caminhos livres e ciclo sem limite de rodadas como no Python. Chamadas com texto após o parêntese são reconhecidas. OpenAI (padrão) ou Ollama via argumento. Ollama local com bonsai-2:4b por padrão. Dez testes aprovados. O Bonsai solicitou `list_files`, mas o Ollama retornou HTTP 500 na segunda chamada durante o encerramento do servidor. Integração real com a OpenAI pendente de validação.
 - [x] Definição do nome, calendário, público, pré-requisitos, tese, valores transversais, sequência de dez encontros e pesos de avaliação pelo professor.
 - [x] Definição do fio condutor: projeto único e incremental por aluno ou dupla.

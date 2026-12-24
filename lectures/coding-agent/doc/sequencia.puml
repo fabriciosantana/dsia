@@ -1,0 +1,71 @@
+@startuml
+title Coding Agent em Java 25  •  Um pedido de listagem
+skinparam shadowing false
+skinparam defaultFontName SansSerif
+skinparam sequenceArrowColor #375474
+skinparam sequenceParticipantBorderColor #375474
+skinparam sequenceParticipantBackgroundColor #EDF4FD
+skinparam sequenceLifeLineBorderColor #8BA1B8
+skinparam noteBackgroundColor #F3F7FB
+skinparam noteBorderColor #8BA1B8
+skinparam maxMessageSize 230
+hide footbox
+actor "Usuário" as U
+participant Main as M
+participant ModelProvider as P
+participant CodingAgent as A #CDEFE8
+participant "cliente : LanguageModel" as L
+participant "API do provedor" as API
+participant ToolCall as C #FFF1D6
+participant "Tool.Action" as T #FFF1D6
+participant FileTools as F #FFF1D6
+== 1  •  Inicialização da sessão ==
+M -> P : select(args)
+P --> M : OPENAI ou OLLAMA
+M -> P : create(System.getenv())
+P --> M : OpenAiClient ou OllamaClient
+M -> F : new FileTools(Path.of("."))
+M -> F : tools()
+F --> M : read_file, list_files, edit_file
+M -> A : new CodingAgent(model, tools)
+A -> A : Registra ferramentas e adiciona instruções ao histórico
+== 2  •  Pedido no terminal ==
+U -> M : Liste os arquivos do diretório atual
+M -> A : runTurn(input, display)
+A -> A : Adiciona a mensagem do usuário
+loop Até receber uma resposta sem chamadas válidas
+  A -> L : respond(List.copyOf(history))
+  alt OpenAI
+    L -> API : POST /v1/responses
+    API --> L : output
+  else Ollama
+    L -> L : Converte developer em system
+    L -> API : POST /api/chat
+    API --> L : message.content
+  end
+  L --> A : texto da resposta
+  A -> C : parse(reply)
+  C --> A : List<ToolCall>
+  alt Uma ou mais chamadas válidas
+    A -> A : Registra as linhas de protocolo no histórico
+    A -> M : display.accept(message)
+    M -> U : tool: list_files({"path":"."})
+    loop Para cada chamada, na ordem recebida
+      A -> A : execute(call) busca a ferramenta pelo nome
+      A -> T : tool.action().execute(call)
+      T -> F : list(call)
+      F -> F : resolve(".") e Files.list(path)
+      F --> T : caminho e entradas
+      T --> A : Map<String, ?>
+      A -> A : Adiciona tool_result(JSON) com papel user
+    end
+    note over A,L : A próxima consulta inclui os resultados no histórico.
+  else Nenhuma chamada válida
+    A -> A : Registra a resposta final
+    A -> M : display.accept(message)
+    M -> U : Exemplo de resposta final • aula-idp.txt
+  end
+end
+A --> M : runTurn termina
+note over U,A : O terminal aguarda outro pedido e preserva o histórico da sessão.
+@enduml

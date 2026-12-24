@@ -33,6 +33,13 @@ Sem argumento, o programa também seleciona a OpenAI. Defina `OPENAI_API_KEY` no
 
 Para uma demonstração, peça “Crie saudacao.txt com o texto Olá, leia o arquivo e confirme o conteúdo”. Observe as chamadas e confira o conteúdo do arquivo criado. Encerre com Ctrl+C ou fim de entrada.
 
+## Diagramas UML
+
+- [Diagrama de classes](doc/classes.svg) · [Fonte PlantUML](doc/classes.puml) — relações entre o agente, os clientes dos modelos e as ferramentas.
+- [Diagrama de sequência](doc/sequencia.svg) · [Fonte PlantUML](doc/sequencia.puml) — fluxo de sucesso de um pedido de listagem, da seleção do provedor à resposta final. O nome do arquivo é ilustrativo.
+
+Para atualizar as imagens a partir de `lectures/coding-agent`, execute `plantuml -tsvg doc/*.puml`.
+
 ## Como acompanhar o ciclo
 
 1. `Main` conecta o terminal, o modelo e as ferramentas.
