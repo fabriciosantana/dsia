@@ -120,12 +120,12 @@ A bibliografia é organizada em três camadas: **leituras dos encontros** (uma p
 |---|---|---|
 | 1 | KARPATHY, Andrej. Publicação sobre a nova camada de abstração do programador (26 dez. 2025); HASSAN, Ahmed E. et al. *Agentic Software Engineering: Foundational Pillars*. arXiv:2509.06216, 2025 | Tese e mapa da disciplina |
 | 2 | LIU, Nelson F. et al. *Lost in the Middle: How Language Models Use Long Contexts*. TACL, 2024 | Evidência empírica da engenharia de contexto |
-| 3 | DIAZ, Oscar et al. *Spec-Driven Development for Agentic Software Engineering*. arXiv:2609.00252, 2026 (*preprint*) | Especificação como artefato executável |
+| 3 | DIAZ, Jessica et al. *Spec-Driven Development for Agentic Software Engineering*. arXiv:2609.00252, 2026 (*preprint*) | Especificação como artefato executável |
 | 4 | GLOAGUEN, Thibaud et al. *Evaluating AGENTS.md*. arXiv:2602.11988, 2026 (*preprint*); MODEL CONTEXT PROTOCOL. Especificação oficial (modelcontextprotocol.io) | Avaliação crítica do arquivo que os alunos escrevem; protocolo MCP |
-| 5 | BARBASTE, et al. *Harness Engineering: Anatomy, Architecture and Evolution*. arXiv:2609.00006, 2026 (*preprint*) | Harness como disciplina de engenharia |
+| 5 | BARBASTE, Paul et al. *Harness Engineering: Anatomy, Architecture and Evolution*. arXiv:2609.00006, 2026 (*preprint*) | Harness como disciplina de engenharia |
 | 6 | LIU, Jiacheng et al. *Dive into Claude Code*. arXiv:2604.14228, 2026 (*preprint*) | Cinco valores humanos e princípios de desenho |
 | 7 | CEMRI, Mert et al. *Why Do Multi-Agent LLM Systems Fail?* arXiv:2503.13657, 2025 | Contrapeso ao paralelismo como fetiche |
-| 8 | DEBENEDETTI, Edoardo et al. *AgentDojo*. arXiv:2406.13352, 2024; LI, et al. *We Urgently Need Privilege Management in MCP*. arXiv:2507.06250, 2025 | Security de agentes e privilégios em MCP |
+| 8 | DEBENEDETTI, Edoardo et al. *AgentDojo*. arXiv:2406.13352, 2024; LI, Zhihao et al. *We Urgently Need Privilege Management in MCP*. arXiv:2507.06250, 2025 | Security de agentes e privilégios em MCP |
 | 9 | KAPOOR, Sayash et al. *AI Agents That Matter*. arXiv:2407.01502, 2025; XIA, Chunqiu Steven et al. *Agentless*. FSE, 2025 | Custo, simplicidade e quando não usar agente |
 | 10 | BECKER, Joel et al. *Measuring the Impact of AI on Experienced Open-Source Developer Productivity*. METR, 2025 | Produtividade percebida × medida; fechamento empírico |
 
@@ -135,9 +135,9 @@ Leitura transversal de avaliação (Encontros 8–9): JIMENEZ, Carlos E. et al. 
 
 - YAO, Shunyu et al. *ReAct*. arXiv:2210.03629, 2023 — ancestral conceitual do loop de agente.
 - YANG, John et al. *SWE-agent*. arXiv:2405.15793, 2024; WANG, Xingyao et al. *OpenHands*. ICLR, 2025 — arquiteturas de agentes de código.
-- LIU, Fang et al. *Large Language Model-Based Agents for Software Engineering: A Survey*. arXiv:2409.02977; WANG, et al. *From Code Completion to Agentic Development*. 2026; HE, Junda; TREUDE, Christoph; LO, David. *LLM-Based Multi-Agent Systems for Software Engineering*. arXiv:2404.04834 — surveys de panorama.
-- ZHANG, Qizheng et al. *Agentic Context Engineering*. arXiv:2510.04618, 2026 (*preprint*); HU, et al. *Beyond the Model: Demystifying Harness Effects*. arXiv:2609.32459, 2026 (*preprint*).
-- EDWARDS, et al.; SCHUSTER. *Ask or Assume*. arXiv:2603.26233, 2026 (*preprint*); RICHTER, et al. *ClarifySDK*. arXiv:2612.04314, 2026 (*preprint*) — apoio ao laboratório “O caçador de premissas”.
+- LIU, Fang et al. *Large Language Model-Based Agents for Software Engineering: A Survey*. arXiv:2409.02977; WANG, Yanshu et al. *From Code Completion to Agentic Development*. 2026; HE, Junda; TREUDE, Christoph; LO, David. *LLM-Based Multi-Agent Systems for Software Engineering*. arXiv:2404.04834 — surveys de panorama.
+- ZHANG, Qizheng et al. *Agentic Context Engineering*. arXiv:2510.04618, 2026 (*preprint*); HU, Haichuan et al. *Beyond the Model: Demystifying Harness Effects*. arXiv:2609.32459, 2026 (*preprint*).
+- EDWARDS, Nicholas; SCHUSTER, Sebastian. *Ask or Assume*. arXiv:2603.26233, 2026 (*preprint*); RICHTER, Cedric et al. *ClarifySDK*. arXiv:2612.04314, 2026 (*preprint*) — apoio ao laboratório “O caçador de premissas”.
 - BOUZENIA, Islem et al. *RepairAgent*. ICSE, 2025; RONDON, et al. *Evaluating Agent-based Program Repair at Google*. arXiv:2501.07531, 2025; ALSHAHWAN, Nadia et al. *Automated Unit Test Improvement at Meta*. arXiv:2402.09171, 2024 — estudos de caso industriais.
 - HONG, Sirui et al. *MetaGPT*. arXiv:2308.00352, 2024; QIAN, Chen et al. *ChatDev*. ACL, 2024 — primeira geração de multiagentes (menção histórica).
 - KWA, Thomas et al. *Measuring AI Ability to Complete Long Software Tasks*. arXiv:2503.14499, 2025.
