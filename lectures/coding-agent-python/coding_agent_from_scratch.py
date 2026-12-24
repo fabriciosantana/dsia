@@ -111,7 +111,7 @@ def create_full_system_prompt() -> str:
     tool_str_repr = ""
     for tool_name in TOOL_REGISTRY:
         tool_str_repr += "TOOL\n===" + get_tool_str_representation(tool_name)
-        tool_str_repr += f"\n{"="*15}\n"
+        tool_str_repr += f"\n{'=' * 15}\n"
     return SYSTEM_PROMPT.format(tool_list_str=tool_str_repr)
 
 def extract_tool_invocations(text: str) -> List[Tuple[str, Dict[str, Any]]]:

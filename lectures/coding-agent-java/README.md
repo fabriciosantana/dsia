@@ -1,6 +1,6 @@
 # Coding Agent em Java
 
-Portabilidade de `../coding_agent_from_scratch.py` para o encontro 1, sobre a anatomia do agente.
+Portabilidade de [coding_agent_from_scratch.py](../coding-agent-python/coding_agent_from_scratch.py) para o encontro 1, sobre a anatomia do agente.
 
 ## Execução
 
@@ -9,7 +9,7 @@ Portabilidade de `../coding_agent_from_scratch.py` para o encontro 1, sobre a an
 Use JDK 25 ou superior e Maven 3.9+. A partir da raiz do repositório, execute
 
 ```sh
-cd lectures/coding-agent
+cd lectures/coding-agent-java
 mvn clean verify
 ```
 

@@ -2,7 +2,7 @@
 
 ## Concluído
 - [x] Encontro 1 — diagramas de [classes](lectures/coding-agent-java/doc/classes.svg) e [sequência](lectures/coding-agent-java/doc/sequencia.svg) do agente Java, com fontes PlantUML na mesma pasta.
-- [x] Encontro 1 — [agente em Java 25 e Maven](lectures/coding-agent-java/README.md) portado de `lectures/coding_agent_from_scratch.py`. Configuração via `System.getenv`. Escrita automática, caminhos livres e ciclo sem limite de rodadas como no Python. Chamadas com texto após o parêntese são reconhecidas. OpenAI (padrão) ou Ollama via argumento. Ollama local com bonsai-2:4b por padrão. Dez testes aprovados. O Bonsai solicitou `list_files`, mas o Ollama retornou HTTP 500 na segunda chamada durante o encerramento do servidor. Integração real com a OpenAI pendente de validação.
+- [x] Encontro 1 — [agente em Java 25 e Maven](lectures/coding-agent-java/README.md) portado de `lectures/coding-agent-python/coding_agent_from_scratch.py`. Configuração via `System.getenv`. Escrita automática, caminhos livres e ciclo sem limite de rodadas como no Python. Chamadas com texto após o parêntese são reconhecidas. OpenAI (padrão) ou Ollama via argumento. Ollama local com bonsai-2:4b por padrão. Dez testes aprovados. O Bonsai solicitou `list_files`, mas o Ollama retornou HTTP 500 na segunda chamada durante o encerramento do servidor. Integração real com a OpenAI pendente de validação.
 - [x] Definição do nome, calendário, público, pré-requisitos, tese, valores transversais, sequência de dez encontros e pesos de avaliação pelo professor.
 - [x] Definição do fio condutor: projeto único e incremental por aluno ou dupla.
 - [x] Seleção de 36 referências acadêmicas (35 artigos/preprints e um livro).
@@ -33,6 +33,7 @@
 Não criar obrigações de ferramenta/linguagem, subpesos de nota, número mínimo de PRs ou regras de presença sem confirmação. Não transformar resultados de benchmarks em promessas de ganho universal.
 
 ## Registro de mudanças
+- 24/12/2026 — [Agente Python](lectures/coding-agent-python/README.md) com configuração e lock do Poetry na própria pasta. Instalação e três ferramentas verificadas com respostas simuladas em Python 3.14.
 - 24/12/2026 — Instruções unificadas em [AGENTS.md](AGENTS.md), com regras de atribuição e verificação bibliográfica. O [plano de ensino](PLANO_ENSINO.md) concentra os detalhes curriculares.
 - 24/12/2026 — [Plano de ensino único](PLANO_ENSINO.md) consolidado com objetivos, evidências, programa dos dez encontros, avaliação, leituras e fontes de desenho. Mantidos o calendário e os pesos definidos.
 - 23/12/2026: bibliografia, downloads informados e sínteses; estrutura de handoff gerada. Os PDFs não foram copiados neste ambiente; executar importação local conforme README.
