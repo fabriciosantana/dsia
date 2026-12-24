@@ -11,10 +11,10 @@ import java.util.List;
 import java.util.Map;
 
 final class OllamaClient implements LanguageModel {
-    private static final String EXAMPLE = """
-            Example: when asked to list the current directory, output exactly this line:
+    private static final String TOOL_PROTOCOL = """
+            Você opera um terminal. Para listar arquivos, responda exclusivamente com a linha abaixo, sem Markdown:
             tool: list_files({"path":"."})
-            After receiving tool_result, report the actual filenames in the user's language.
+            Pare imediatamente após a chamada. Aguarde tool_result para informar os nomes reais.
             """;
     private static final Gson JSON = new Gson();
     private final HttpClient http = HttpClient.newHttpClient();
@@ -35,10 +35,10 @@ final class OllamaClient implements LanguageModel {
     @Override
     public String respond(List<Message> history) throws IOException, InterruptedException {
         var messages = history.stream()
-                .map(m -> m.role().equals("developer") ? new Message("system", m.content() + EXAMPLE) : m)
+                .map(m -> m.role().equals("developer") ? new Message("system", m.content() + TOOL_PROTOCOL) : m)
                 .toList();
         String body = JSON.toJson(Map.of("model", model, "messages", messages,
-                "stream", false, "think", false, "options", Map.of("num_predict", 5000)));
+                "stream", false, "think", false, "options", Map.of("num_predict", 5000, "temperature", 0)));
         var request = HttpRequest.newBuilder(endpoint)
                 .timeout(Duration.ofMinutes(3))
                 .header("Content-Type", "application/json")

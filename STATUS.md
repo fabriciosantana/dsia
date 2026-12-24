@@ -1,7 +1,7 @@
 # Estado atual — 24/12/2026
 
 ## Concluído
-- [x] Encontro 1 — [agente em Java 25 e Maven](lectures/coding-agent/README.md) portado de `lectures/coding_agent_from_scratch.py`. Configuração via `System.getenv`. Escrita automática, caminhos livres e ciclo sem limite de rodadas como no Python. Chamadas com texto após o parêntese são reconhecidas. OpenAI (padrão) ou Ollama via argumento. Ollama local com bonsai-2:4b por padrão. Dez testes aprovados. API local respondeu diretamente, mas o servidor encerrou durante os testes de listagem pelo JAR (HTTP 500 e 503). Integração real com a OpenAI pendente de validação.
+- [x] Encontro 1 — [agente em Java 25 e Maven](lectures/coding-agent/README.md) portado de `lectures/coding_agent_from_scratch.py`. Configuração via `System.getenv`. Escrita automática, caminhos livres e ciclo sem limite de rodadas como no Python. Chamadas com texto após o parêntese são reconhecidas. OpenAI (padrão) ou Ollama via argumento. Ollama local com lfm3:1.7b-q4_K_M por padrão. Dez testes aprovados e listagem real validada pelo JAR com instruções em português e temperatura zero. Integração real com a OpenAI pendente de validação.
 - [x] Definição do nome, calendário, público, pré-requisitos, tese, valores transversais, sequência de dez encontros e pesos de avaliação pelo professor.
 - [x] Definição do fio condutor: projeto único e incremental por aluno ou dupla.
 - [x] Seleção de 36 referências acadêmicas (35 artigos/preprints e um livro).

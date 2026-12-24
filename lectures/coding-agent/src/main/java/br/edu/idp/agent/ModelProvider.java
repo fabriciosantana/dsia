@@ -24,7 +24,7 @@ enum ModelProvider {
                 }
                 yield new OpenAiClient(key, env.getOrDefault("OPENAI_MODEL", "gpt-5.6-terra"));
             }
-            case OLLAMA -> new OllamaClient(env.getOrDefault("OLLAMA_MODEL", "bonsai-2:4b"));
+            case OLLAMA -> new OllamaClient(env.getOrDefault("OLLAMA_MODEL", "lfm3:1.7b-q4_K_M"));
         };
     }
 }

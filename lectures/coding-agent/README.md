@@ -19,7 +19,7 @@ mvn clean verify
 java -jar target/coding-agent.jar ollama
 ```
 
-O cliente usa a [API de chat do Ollama](https://docs.ollama.com/api/chat) em `http://localhost:11434/api/chat` e o modelo `bonsai-2:4b`. Dispensa `OPENAI_API_KEY`. Para trocar o modelo, defina `OLLAMA_MODEL` com um nome de `ollama list`. O modelo precisa seguir o protocolo textual das ferramentas. Confira se aparece a linha `tool:` antes de confiar na resposta sobre arquivos.
+O cliente usa a [API de chat do Ollama](https://docs.ollama.com/api/chat) em `http://localhost:11434/api/chat` e o modelo `lfm3:1.7b-q4_K_M`. Dispensa `OPENAI_API_KEY`. Para trocar o modelo, defina `OLLAMA_MODEL` com um nome de `ollama list`. O modelo precisa seguir o protocolo textual das ferramentas. Confira se aparece a linha `tool:` antes de confiar na resposta sobre arquivos.
 
 ### OpenAI
 
