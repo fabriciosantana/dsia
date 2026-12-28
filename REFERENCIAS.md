@@ -54,6 +54,10 @@
 
 Confrontar estudos de produtividade 32 e 33 pelas diferenças de desenho e contexto; 13 e 15 para discutir limites do contexto; 05, 19 e 21 para distinguir autonomia e harness. O livro 11 é referência de consulta.
 
+## Livro-texto complementar
+
+**Livro-texto de consulta.** TANTITHAMTHAVORN, Kla. *Agentic Software Engineering: A Practical Guide for the AI-Native Engineer*. 2026. [Edição aberta](https://book.agentic-swe.dev/), consultada em 28/12/2026. No capítulo 7, aplicar a configuração do agente aos dias 2 e 4 (E3–4 e E7–8). Usar os capítulos 8–9 no dia 8 (E15–16) para discutir segurança do código e das ferramentas. O capítulo 12 apoia a defesa das responsabilidades legais e éticas. O autor declara assistência de IA na redação e revisão humana. A edição online é atualizável e a revisão por pares permanece sem confirmação. Conferir números na fonte primária antes de usá-los em slides.
+
 ## Nota de evidência
 
 Os fichamentos se baseiam na síntese anterior, não em leitura integral refeita dos PDFs. As aplicações curriculares são sugestões autorais; confira o PDF para números e citações. Os links identificam obras, mas não certificam versões ou status editorial.

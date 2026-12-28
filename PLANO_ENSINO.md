@@ -250,6 +250,8 @@ A proposta é selecionar uma leitura principal por encontro. Quando há mais de 
 
 ### 7.2 Bibliografia complementar
 
+**Livro-texto de consulta.** TANTITHAMTHAVORN, Kla. *Agentic Software Engineering: A Practical Guide for the AI-Native Engineer*. 2026. [Edição aberta](https://book.agentic-swe.dev/), consultada em 28/12/2026. No capítulo 7, aplicar a configuração do agente aos dias 2 e 4 (E3–4 e E7–8). Usar os capítulos 8–9 no dia 8 (E15–16) para discutir segurança do código e das ferramentas. O capítulo 12 apoia a defesa das responsabilidades legais e éticas. O autor declara assistência de IA na redação e revisão humana. A edição online é atualizável e a revisão por pares permanece sem confirmação. Conferir números na fonte primária antes de usá-los em slides.
+
 - YAO, Shunyu et al. *ReAct*. arXiv:2210.03629, 2023 — ancestral conceitual do loop de agente.
 - YANG, John et al. *SWE-agent*. arXiv:2405.15793, 2024. WANG, Xingyao et al. *OpenHands*. ICLR, 2025 — arquiteturas de agentes de código.
 - LIU, Fang et al. *Large Language Model-Based Agents for Software Engineering: A Survey*. arXiv:2409.02977. WANG, Yanshu et al. *From Code Completion to Agentic Development*. 2026. HE, Junda, TREUDE, Christoph e LO, David. *LLM-Based Multi-Agent Systems for Software Engineering*. arXiv:2404.04834 — surveys de panorama.
