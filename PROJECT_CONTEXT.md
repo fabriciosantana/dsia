@@ -4,7 +4,7 @@ Data de consolidação: 23/12/2026. Este arquivo contém o contexto relevante ao
 
 ## 1. Situação
 
-O professor planeja uma disciplina presencial de verão para a graduação no IDP em Brasília, voltada a estudantes que já programam e conhecem Git/GitHub. O período é 18–29/01/2027, de segunda a sexta, 08h05–11h40, carga institucional de 40 horas, 10 encontros. Cada estudante ou dupla constrói um produto real e incremental ao longo dos encontros, não uma série de exercícios isolados.
+O professor planeja uma disciplina presencial de verão para a graduação no IDP em Brasília, voltada a estudantes que já programam e conhecem Git/GitHub. O período é 18–29/01/2027, de segunda a sexta, 08h05–11h40, carga institucional de 40 horas, 10 dias e 20 encontros. Cada estudante ou dupla constrói um produto real e incremental ao longo dos encontros, não uma série de exercícios isolados.
 
 ## 2. Tese autoral e vocabulário
 

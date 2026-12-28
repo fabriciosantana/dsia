@@ -7,11 +7,11 @@
 | Modalidade e local | Presencial, Brasília |
 | Período | 18 a 29 de janeiro de 2027, de segunda a sexta-feira |
 | Horário | 08h05 às 11h40 |
-| Carga horária informada | 40 horas em 10 encontros |
+| Carga horária informada | 40 horas em 10 dias e 20 encontros |
 
 **Versão de trabalho consolidada em 24/12/2026**, a partir do plano de 22/12/2026 e da versão de trabalho do repositório. Calendário, temas, pré-requisitos, projeto incremental, valores e pesos de avaliação estão definidos. A redação institucional, a distribuição do tempo, os entregáveis específicos e as leituras são propostas para validação.
 
-> **Carga horária a confirmar com o IDP.** Cada encontro ocupa 3h35 de relógio. Os dez encontros somam 35h50, incluindo os intervalos. Antes do protocolo institucional, confirmar a convenção de hora-aula e o tratamento do intervalo. A carga informada permanece em 40 horas.
+> **Carga horária a confirmar com o IDP.** Os 20 blocos somam 33h20 de atividades. As dez manhãs somam 35h50, incluindo os intervalos. Antes do protocolo institucional, confirmar a convenção de hora-aula e o tratamento do intervalo. A carga informada permanece em 40 horas.
 
 ## 1. Ementa
 
@@ -21,7 +21,7 @@ Fundamentos dos modelos de linguagem e arquitetura de agentes de código. Contex
 
 Ao final da disciplina, o estudante deverá ser capaz de demonstrar as competências abaixo no próprio projeto.
 
-| Competência | Evidência proposta | Encontros |
+| Competência | Evidência proposta | Dias |
 |---|---|---|
 | Explicar o papel do modelo, da memória, do contexto, das ferramentas e dos subagentes e identificar erros e custos | Análise de uma sessão real, com decisões do modelo e efeitos das ferramentas | 1, 7 |
 | Selecionar, organizar e atualizar informações relevantes para uma tarefa | Comparação de execuções com e sem contexto selecionado, mapa do código e registro de transferência entre sessões | 2 |
@@ -42,30 +42,21 @@ Ao final da disciplina, o estudante deverá ser capaz de demonstrar as competên
 
 ## 4. Metodologia e projeto integrador
 
-Cada aluno ou dupla escolhe um problema real de escopo compatível com duas semanas e desenvolve **um único produto nos dez encontros**. A cada aula, aplica uma nova prática ao mesmo código, testa o resultado, registra o uso da IA e explica as decisões a um colega. O desenho se inspira no projeto *Accountable* do AI SDLC e na centralidade do projeto final do CS146S.
+Cada aluno ou dupla escolhe um problema real de escopo compatível com duas semanas e desenvolve **um único produto nos dez dias**. A cada aula, aplica uma nova prática ao mesmo código, testa o resultado, registra o uso da IA e explica as decisões a um colega. O desenho se inspira no projeto *Accountable* do AI SDLC e na centralidade do projeto final do CS146S.
 
 A publicação de Andrej Karpathy de 26/12/2025 orienta a discussão sobre a nova camada programável da profissão. A tese da disciplina é que o agente executa e o humano responde por **intenção, julgamento, gosto e responsabilidade**. Como alerta pedagógico inspirado no AI Hero, agentes podem aumentar a desordem do sistema. A turma enfrenta esse risco com linguagem de domínio, módulos profundos que encapsulam complexidade atrás de interfaces simples, testes e solicitações de integração de mudanças (*pull requests*, PRs) pequenas e revisáveis.
 
 O fluxo de trabalho inspirado no AI Hero liga perguntas sobre o domínio à retrospectiva da mudança. As etapas são `grill-with-docs → to-spec → to-tickets → implement → code-review → retro`. As ferramentas mudam com frequência. O aluno deve conseguir transferir as práticas de contexto, especificação, validação e revisão entre agentes.
 
-### 4.1 Organização de um encontro típico
+### 4.1 Organização diária
 
-| Horário | Duração | Atividade proposta |
-|---|---:|---|
-| 08h05–08h20 | 15 min | Retomar o incremento anterior e apresentar os objetivos do dia |
-| 08h20–09h00 | 40 min | Exposição dialogada, leitura e discussão de evidências acadêmicas |
-| 09h00–09h35 | 35 min | Demonstração ao vivo com o agente e análise de falhas |
-| 09h35–09h50 | 15 min | Intervalo |
-| 09h50–11h15 | 85 min | Laboratório guiado no projeto com pontos de verificação e demonstração |
-| 11h15–11h40 | 25 min | Revisão cruzada entre pares, conferência das evidências e fechamento |
-
-Os 215 minutos incluem 15 minutos de intervalo. Os roteiros específicos podem redistribuir esse tempo, especialmente no encontro de defesas.
+Cada manhã reúne dois encontros de 100 minutos, das 08h05 às 09h45 e das 10h00 às 11h40, com intervalo de 15 minutos. Cada bloco combina objetivo verificável, exposição curta, demonstração, atividade prática e conferência da evidência versionada. No último dia, ambos os blocos são dedicados às defesas e à retrospectiva. Os dois blocos alimentam um marco diário e compartilham uma leitura principal. São dez marcos de avaliação no período.
 
 ### 4.2 Cinco valores transversais
 
-Os cinco valores de Liu et al., *Dive into Claude Code* (06), orientam todos os laboratórios. Os encontros indicados dão maior destaque a cada valor.
+Os cinco valores de Liu et al., *Dive into Claude Code* (06), orientam todos os laboratórios. Os dias indicados dão maior destaque a cada valor.
 
-| Valor | Pergunta para a defesa | Evidência observável | Ênfase |
+| Valor | Pergunta para a defesa | Evidência observável | Dias de ênfase |
 |---|---|---|---|
 | Autoridade decisória humana | Quem decide, aprova e responde pelo resultado? | Registro da revisão, do responsável e da autorização antes de ações irreversíveis | 1, 3, 6, 10 |
 | *Safety*, *security* e privacidade | O que pode falhar por acidente, por ação adversária ou pelo uso indevido dos dados? | Limites de execução, proteção de credenciais, simulações controladas e registro dos dados acessados, enviados e retidos | 3, 5, 8 |
@@ -79,7 +70,17 @@ Cada encontro reúne conteúdo, prática e evidência no repositório. As fontes
 
 ### Semana 1 — Fundamentos e ciclo individual
 
-#### Encontro 1 — 18/01, segunda-feira — A profissão refatorada e a anatomia do agente
+### Dia 1 — 18/01, segunda-feira
+
+#### Encontro 1 — A profissão refatorada
+
+**Atividade e critério de saída.** Comparar uma tarefa manual e assistida e identificar as decisões humanas.
+
+#### Encontro 2 — Anatomia do agente de código
+
+**Atividade e critério de saída.** Rastrear uma chamada de ferramenta até o resultado.
+
+**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
 
 Mapear a camada descrita por Karpathy, incluindo agentes, subagentes, instruções (*prompts*), contexto, memória, modos, permissões, ferramentas e extensões. Distinguir um modelo de linguagem de grande porte (LLM) do agente que o utiliza. Examinar unidades de texto (*tokens*), janela de contexto, amostragem, alucinações, degradação do contexto e custo. Seguir o ciclo modelo → ferramenta → observação. Discutir níveis de adoção e expectativas do mercado.
 
@@ -91,7 +92,17 @@ Mapear a camada descrita por Karpathy, incluindo agentes, subagentes, instruçõ
 
 **Referências de apoio.** Principais (04, 05, 06). Complementares (01, 02, 03, 12).
 
-#### Encontro 2 — 19/01, terça-feira — Engenharia de contexto
+### Dia 2 — 19/01, terça-feira
+
+#### Encontro 3 — Contexto como recurso escasso
+
+**Atividade e critério de saída.** Medir o uso do contexto em duas execuções da mesma tarefa.
+
+#### Encontro 4 — Engenharia de contexto na prática
+
+**Atividade e critério de saída.** Preparar e testar o handoff em nova sessão.
+
+**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
 
 Tratar a janela de contexto como recurso limitado. Comparar contexto útil e degradado (*smart zone* e *dumb zone*, termos pedagógicos de Matt Pocock, sem limiar universal). Distinguir compactação da conversa de *handoff*, a transferência de informações essenciais para outra sessão ou agente. Usar divulgação progressiva para apresentar detalhes sob demanda e explorar o código existente antes de propor mudanças.
 
@@ -103,7 +114,17 @@ Tratar a janela de contexto como recurso limitado. Comparar contexto útil e deg
 
 **Referências de apoio.** Principais (13, 14, 15). Complementares (06, 16).
 
-#### Encontro 3 — 20/01, quarta-feira — Intenção, especificação e decomposição
+### Dia 3 — 20/01, quarta-feira
+
+#### Encontro 5 — Intenção e especificação
+
+**Atividade e critério de saída.** Escrever critérios de aceitação para uma intenção ambígua.
+
+#### Encontro 6 — Decomposição, modos e permissões
+
+**Atividade e critério de saída.** Decompor a especificação e aprovar permissões por ticket.
+
+**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
 
 Praticar desenvolvimento orientado a especificações (*spec-driven development*). Passar da intenção à especificação e ao plano com critérios verificáveis. Usar perguntas sistemáticas (*grilling*) para expor ambiguidades. Dividir o trabalho em tarefas rastreáveis (*tickets*) de uma sessão e testar o caminho completo com uma pequena implementação vertical (*tracer bullet*). Distinguir modo de planejamento, execução e aprovação.
 
@@ -115,7 +136,17 @@ Praticar desenvolvimento orientado a especificações (*spec-driven development*
 
 **Referências de apoio.** Principais (07, 17). Complementares (18).
 
-#### Encontro 4 — 21/01, quinta-feira — Skills, hooks, slash commands e MCP
+### Dia 4 — 21/01, quinta-feira
+
+#### Encontro 7 — Skills, hooks e comandos
+
+**Atividade e critério de saída.** Executar uma skill própria e demonstrar um gatilho.
+
+#### Encontro 8 — MCP
+
+**Atividade e critério de saída.** Consultar um servidor MCP do projeto com permissões mínimas.
+
+**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
 
 Distinguir instruções reutilizáveis e instaláveis (*skills*), gatilhos determinísticos (*hooks*), comandos iniciados por barra (*slash commands*) e pacotes de extensões (*plugins*). Examinar o Model Context Protocol (MCP), contrato de integração com dados e ferramentas externas. Identificar o que é portável entre agentes e como configurar um hook para uma verificação local.
 
@@ -127,7 +158,17 @@ Distinguir instruções reutilizáveis e instaláveis (*skills*), gatilhos deter
 
 **Referências de apoio.** Principais (06, 16). Complementares (31, 12).
 
-#### Encontro 5 — 22/01, sexta-feira — Harness engineering, testes e ciclos de feedback
+### Dia 5 — 22/01, sexta-feira
+
+#### Encontro 9 — Testes e feedback loops
+
+**Atividade e critério de saída.** Reproduzir e corrigir um defeito com teste automatizado.
+
+#### Encontro 10 — CI e revisão de código
+
+**Atividade e critério de saída.** Demonstrar a falha e a recuperação da CI e revisar o PR.
+
+**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
 
 Construir o *harness*, infraestrutura de ferramentas, estado, permissões, execução, validação e observabilidade que envolve o modelo. Praticar desenvolvimento orientado por testes (TDD) com o ciclo teste que falha → implementação mínima → refatoração. Combinar verificação de tipos, análise estática (*lint*), verificações antes do commit e integração contínua (CI). Diagnosticar defeitos e discutir o acúmulo de PRs à espera de revisão humana.
 
@@ -141,7 +182,17 @@ Construir o *harness*, infraestrutura de ferramentas, estado, permissões, execu
 
 ### Semana 2 — Ciclo completo e escala
 
-#### Encontro 6 — 25/01, segunda-feira — AI SDLC de ponta a ponta
+### Dia 6 — 25/01, segunda-feira
+
+#### Encontro 11 — AI SDLC de ponta a ponta
+
+**Atividade e critério de saída.** Vincular decisões humanas aos seis estágios da funcionalidade.
+
+#### Encontro 12 — Repositório agent-ready e feature completa
+
+**Atividade e critério de saída.** Percorrer a funcionalidade no repositório e registrar as transições.
+
+**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
 
 Percorrer o ciclo de vida do desenvolvimento de software com IA (*AI SDLC*) nos seis estágios atribuídos à Anthropic no material de desenho curricular. Planejar (*Plan*), projetar (*Design*), construir (*Build*), testar (*Test*), implantar (*Deploy*) e manter (*Maintain*). Comparar as variantes AWS AI-DLC, Atlassian, Google e OpenAI. Identificar a decisão humana em cada estágio. Preparar um repositório operável por agentes (*agent-ready*) com glossário, registros de decisões de arquitetura (ADRs), módulos legíveis, dependências reproduzíveis, testes, CI e limites de ação.
 
@@ -153,7 +204,17 @@ Percorrer o ciclo de vida do desenvolvimento de software com IA (*AI SDLC*) nos 
 
 **Referências de apoio.** Principais (01, 02, 03, 26). Complementares (11).
 
-#### Encontro 7 — 26/01, terça-feira — Subagentes, paralelismo e agentes em segundo plano
+### Dia 7 — 26/01, terça-feira
+
+#### Encontro 13 — Subagentes e delegação
+
+**Atividade e critério de saída.** Preparar dois tickets independentes com critérios de parada.
+
+#### Encontro 14 — Paralelismo e agentes em segundo plano
+
+**Atividade e critério de saída.** Integrar as mudanças e comparar o custo total de revisão.
+
+**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
 
 Decompor e delegar tarefas com contexto, critérios de parada e transferência de resultados. Examinar filas de tickets, agentes assíncronos locais ou em nuvem e execução sem acompanhamento contínuo (*AFK*), incluindo ciclos iterativos conhecidos como *Ralph loops*. Definir limites de autonomia e avaliar conflitos, retrabalho e custo de revisão.
 
@@ -165,7 +226,17 @@ Decompor e delegar tarefas com contexto, critérios de parada e transferência d
 
 **Referências de apoio.** Principais (09, 24, 25, 26). Complementares (12, 29).
 
-#### Encontro 8 — 27/01, quarta-feira — Qualidade, safety, security, privacidade e avaliação
+### Dia 8 — 27/01, quarta-feira
+
+#### Encontro 15 — Safety, security e privacidade
+
+**Atividade e critério de saída.** Identificar três categorias de risco e demonstrar uma contenção.
+
+#### Encontro 16 — Avaliação, custo e responsabilidade
+
+**Atividade e critério de saída.** Repetir casos e interpretar qualidade, custo e responsabilidade.
+
+**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
 
 Avaliar sistemas estocásticos por meio de casos repetidos, métricas e análise de falhas. Medir acerto funcional, confiabilidade, tempo, tokens, revisão e custo total de uma funcionalidade. Discutir integridade acadêmica e profissional, declaração do uso da IA e responsabilidade pelo código.
 
@@ -173,7 +244,7 @@ Avaliar sistemas estocásticos por meio de casos repetidos, métricas e análise
 - **Security** trata da ação de um adversário, como instruções maliciosas embutidas em dados (*prompt injection*), servidor MCP malicioso ou exposição de segredos. Aplicar permissões mínimas, varredura de segurança e revisão adversarial controlada.
 - **Privacidade** trata de quais dados o agente pode acessar, usar, transmitir e reter. Documentar o fluxo e reduzir a exposição de dados.
 
-**Laboratório.** Em **O caçador de premissas**, fornecer uma especificação deliberadamente incompleta e pedir a um segundo agente que identifique premissas introduzidas sem respaldo nos requisitos. O aluno decide o que confirmar, corrigir ou rejeitar. No projeto, simular de forma controlada um risco de cada uma das três categorias, documentar a contenção e verificar seu efeito.
+**Laboratório proposto, sujeito a decisão para o encontro 15.** Em **O caçador de premissas**, fornecer uma especificação deliberadamente incompleta e pedir a um segundo agente que identifique premissas introduzidas sem respaldo nos requisitos. O aluno decide o que confirmar, corrigir ou rejeitar. No projeto, simular de forma controlada um risco de cada uma das três categorias, documentar a contenção e verificar seu efeito.
 
 **Evidências.** `PREMISSAS.md`, suíte de casos e relatório de avaliação com métricas, falhas, revisão adversarial e um risco com respectiva contenção por categoria.
 
@@ -181,7 +252,17 @@ Avaliar sistemas estocásticos por meio de casos repetidos, métricas e análise
 
 **Referências de apoio.** Principais (08, 09, 17, 18, 27, 30, 31). Complementares (28, 29, 32, 33, 35).
 
-#### Encontro 9 — 28/01, quinta-feira — Software factory e o futuro do papel humano
+### Dia 9 — 28/01, quinta-feira
+
+#### Encontro 17 — Software factory
+
+**Atividade e critério de saída.** Rastrear um ticket pelas três camadas de checagem.
+
+#### Encontro 18 — Operação, futuro do papel humano e preparação da entrega
+
+**Atividade e critério de saída.** Simular a operação e definir resposta a falhas.
+
+**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
 
 Organizar uma *software factory*, processo que transforma tickets em mudanças testadas, revisadas, entregues e monitoradas. Comparar o que cada uma das três camadas detecta. A primeira executa verificações determinísticas, a segunda automatiza a revisão da mudança e a terceira exige revisão humana. Definir pontos de controle (*gates*) e evidências para avançar. Discutir a operação após a implantação e as escolhas que dependem de intenção, julgamento, gosto e responsabilidade.
 
@@ -193,7 +274,17 @@ Organizar uma *software factory*, processo que transforma tickets em mudanças t
 
 **Referências de apoio.** Principais (10, 11, 01, 07). Complementares (21, 22, 34, 36).
 
-#### Encontro 10 — 29/01, sexta-feira — Entrega e defesa do projeto final
+### Dia 10 — 29/01, sexta-feira
+
+#### Encontro 19 — Defesas do projeto final I
+
+**Atividade e critério de saída.** Demonstrar o produto e defender as escolhas com evidências.
+
+#### Encontro 20 — Defesas do projeto final II e retrospectiva
+
+**Atividade e critério de saída.** Concluir as defesas e documentar a retrospectiva da turma.
+
+**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
 
 Demonstrar o produto em funcionamento e reconstruir o processo que levou à entrega. Interpretar as métricas, apresentar uma falha do agente e explicar a decisão humana que conteve o erro.
 
@@ -231,22 +322,22 @@ A bibliografia reúne leituras para discussão, obras complementares e fontes de
 
 ### 7.1 Leituras propostas para discussão em sala
 
-A proposta é selecionar uma leitura principal por encontro. Quando há mais de um texto na linha, o conjunto reúne candidatos e materiais de apoio para a mesma discussão. A seleção obrigatória, os trechos, as páginas e as versões ainda dependem de conferência dos originais. Verificar autoria, ano, veículo e situação editorial, em especial dos *preprints*, além da publicação original de Karpathy antes de qualquer citação literal.
+A proposta é selecionar uma leitura principal por dia. Quando há mais de um texto na linha, o conjunto reúne candidatos e materiais de apoio para a mesma discussão. A seleção obrigatória, os trechos, as páginas e as versões ainda dependem de conferência dos originais. Verificar autoria, ano, veículo e situação editorial, em especial dos *preprints*, além da publicação original de Karpathy antes de qualquer citação literal.
 
-| Encontro | Textos candidatos e materiais de apoio | Finalidade |
+| Dia | Textos candidatos e materiais de apoio | Finalidade |
 |---|---|---|
-| 1 | KARPATHY, Andrej. Publicação sobre a nova camada de abstração do programador (26 dez. 2025). HASSAN, Ahmed E. et al. *Agentic Software Engineering: Foundational Pillars*. arXiv:2509.06216, 2025 | Tese e mapa da disciplina |
-| 2 | LIU, Nelson F. et al. *Lost in the Middle: How Language Models Use Long Contexts*. TACL, 2024 | Evidência empírica da engenharia de contexto |
-| 3 | DIAZ, Jessica et al. *Spec-Driven Development for Agentic Software Engineering*. arXiv:2609.00252, 2026 (*preprint*) | Especificação como artefato executável |
-| 4 | GLOAGUEN, Thibaud et al. *Evaluating AGENTS.md*. arXiv:2602.11988, 2026 (*preprint*). MODEL CONTEXT PROTOCOL. Especificação oficial (modelcontextprotocol.io) | Avaliação crítica do arquivo que os alunos escrevem e estudo do protocolo MCP |
-| 5 | BARBASTE, Paul et al. *Harness Engineering: Anatomy, Architecture and Evolution*. arXiv:2609.00006, 2026 (*preprint*) | Harness como disciplina de engenharia |
-| 6 | LIU, Jiacheng et al. *Dive into Claude Code*. arXiv:2604.14228, 2026 (*preprint*) | Cinco valores humanos e princípios de desenho |
-| 7 | CEMRI, Mert et al. *Why Do Multi-Agent LLM Systems Fail?* arXiv:2503.13657, 2025 | Analisar falhas de coordenação e os limites do paralelismo |
-| 8 | DEBENEDETTI, Edoardo et al. *AgentDojo*. arXiv:2406.13352, 2024. LI, Zhihao et al. *We Urgently Need Privilege Management in MCP*. arXiv:2507.06250, 2025 | Segurança contra adversários e privilégios em MCP |
-| 9 | KAPOOR, Sayash et al. *AI Agents That Matter*. arXiv:2407.01502, 2025. XIA, Chunqiu Steven et al. *Agentless*. FSE, 2025 | Custo, simplicidade e quando não usar agente |
-| 10 | BECKER, Joel et al. *Measuring the Impact of AI on Experienced Open-Source Developer Productivity*. METR, 2025 | Produtividade percebida × medida e fechamento empírico |
+| Dia 1 (E1–2) | KARPATHY, Andrej. Publicação sobre a nova camada de abstração do programador (26 dez. 2025). HASSAN, Ahmed E. et al. *Agentic Software Engineering: Foundational Pillars*. arXiv:2509.06216, 2025 | Tese e mapa da disciplina |
+| Dia 2 (E3–4) | LIU, Nelson F. et al. *Lost in the Middle: How Language Models Use Long Contexts*. TACL, 2024 | Evidência empírica da engenharia de contexto |
+| Dia 3 (E5–6) | DIAZ, Jessica et al. *Spec-Driven Development for Agentic Software Engineering*. arXiv:2609.00252, 2026 (*preprint*) | Especificação como artefato executável |
+| Dia 4 (E7–8) | GLOAGUEN, Thibaud et al. *Evaluating AGENTS.md*. arXiv:2602.11988, 2026 (*preprint*). MODEL CONTEXT PROTOCOL. Especificação oficial (modelcontextprotocol.io) | Avaliação crítica do arquivo que os alunos escrevem e estudo do protocolo MCP |
+| Dia 5 (E9–10) | BARBASTE, Paul et al. *Harness Engineering: Anatomy, Architecture and Evolution*. arXiv:2609.00006, 2026 (*preprint*) | Harness como disciplina de engenharia |
+| Dia 6 (E11–12) | LIU, Jiacheng et al. *Dive into Claude Code*. arXiv:2604.14228, 2026 (*preprint*) | Cinco valores humanos e princípios de desenho |
+| Dia 7 (E13–14) | CEMRI, Mert et al. *Why Do Multi-Agent LLM Systems Fail?* arXiv:2503.13657, 2025 | Analisar falhas de coordenação e os limites do paralelismo |
+| Dia 8 (E15–16) | DEBENEDETTI, Edoardo et al. *AgentDojo*. arXiv:2406.13352, 2024. LI, Zhihao et al. *We Urgently Need Privilege Management in MCP*. arXiv:2507.06250, 2025 | Segurança contra adversários e privilégios em MCP |
+| Dia 9 (E17–18) | KAPOOR, Sayash et al. *AI Agents That Matter*. arXiv:2407.01502, 2025. XIA, Chunqiu Steven et al. *Agentless*. FSE, 2025 | Custo, simplicidade e quando não usar agente |
+| Dia 10 (E19–20) | BECKER, Joel et al. *Measuring the Impact of AI on Experienced Open-Source Developer Productivity*. METR, 2025 | Produtividade percebida × medida e fechamento empírico |
 
-**Leitura transversal de avaliação para os encontros 8 e 9.** JIMENEZ, Carlos E. et al. *SWE-bench*. ICLR, 2024 — com discussão dos limites de benchmarks (variantes não comparáveis, contaminação, testes falhos) e menção a DENG, Xiang et al. *SWE-Bench Pro*. arXiv:2509.16941, 2025.
+**Leitura transversal de avaliação para os dias 8 e 9.** JIMENEZ, Carlos E. et al. *SWE-bench*. ICLR, 2024 — com discussão dos limites de benchmarks (variantes não comparáveis, contaminação, testes falhos) e menção a DENG, Xiang et al. *SWE-Bench Pro*. arXiv:2509.16941, 2025.
 
 ### 7.2 Bibliografia complementar
 

@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** ICLR 2026, conferir versão  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2510.04618  
 **PDF esperado:** `14 - Zhang et al (2026) - Agentic Context Engineering.pdf`  
-**Encontros sugeridos:** E2
+**Dias e encontros sugeridos:** D2 (E3–4)
 
 ## Problema e objetivo
 

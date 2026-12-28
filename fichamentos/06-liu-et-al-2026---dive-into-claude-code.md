@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Preprint; estudo arquitetural  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2604.14228  
 **PDF esperado:** `06 - Liu et al (2026) - Dive into Claude Code.pdf`  
-**Encontros sugeridos:** E1, E2, E4, E5, E8
+**Dias e encontros sugeridos:** D1 (E1–2), D2 (E3–4), D4 (E7–8), D5 (E9–10), D8 (E15–16)
 
 ## Problema e objetivo
 
