@@ -41,3 +41,5 @@ Não criar obrigações de ferramenta/linguagem, subpesos de nota, número míni
 - 23/12/2026: bibliografia, downloads informados e sínteses; estrutura de handoff gerada. Os PDFs não foram copiados neste ambiente; executar importação local conforme README.
 
 28/12/2026 — Modo --safe nos agentes Java e Python, com confirmação, limite por turno e testes de caminhos e registro de ações.
+
+- 28/12/2026 — Revisão do PR #11 corrigiu nomes protegidos em links simbólicos no Python, acrescentou prévia de escrita, limite de 20 ferramentas, filtragem de listagem e erros controlados. Validação local com testes Java e Python e workflow de PR.

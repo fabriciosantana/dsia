@@ -46,8 +46,11 @@ Use `poetry run python coding_agent_from_scratch.py` para a demonstração míni
 |---|---|---|
 | Autoridade humana | Escrita automática | Confirmação no terminal |
 | Safety, security e privacidade | Caminhos livres | Diretório atual como limite, bloqueio de caminhos ocultos e arquivos .pem/.key |
-| Execução confiável | Rodadas livres | Até 20 consultas por turno, registro de ferramentas e resultados em stderr |
+| Execução confiável | Rodadas livres | Até 20 consultas e 20 ferramentas por turno, registro de ferramentas e resultados em stderr |
 | Ampliação de capacidades | Automação direta | A pessoa pode recusar uma alteração |
 | Adaptabilidade | Demonstração da anatomia | Controles opcionais por sessão |
 
 **Exercício.** Em uma pasta descartável, peça a criação de um arquivo e recuse a escrita. Depois tente ler um arquivo fictício em uma pasta irmã. Explique qual risco cada controle mitigou e confira o efeito no sistema de arquivos. Um arquivo permitido ainda pode conter dados sensíveis enviados ao provedor. Use isolamento do sistema operacional para conter processos concorrentes e acessos além das ferramentas do agente.
+
+
+O modo seguro apresenta a operação e até 400 caracteres do conteúdo resultante antes da aprovação. A listagem omite caminhos bloqueados. São bloqueados componentes ocultos, extensões .pem e .key e os nomes credentials.json, id_rsa, id_ed25519, token.txt e secret.txt. Arquivos com outros nomes podem conter credenciais. O log em stderr registra o nome conhecido da ferramenta e o estado da operação, sem argumentos ou conteúdo. Ferramentas inválidas e operações bloqueadas são devolvidas ao modelo como erro genérico.

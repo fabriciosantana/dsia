@@ -12,8 +12,13 @@ public final class Main {
             boolean safe = arguments.remove("--safe");
             var provider = ModelProvider.select(arguments.toArray(String[]::new));
             var model = provider.create(System.getenv());
-            var files = new FileTools(Path.of("."), safe, path -> {
-                System.out.print("Gravar em " + path + "? [s/N] ");
+            var files = new FileTools(Path.of("."), safe, proposal -> {
+                String content = proposal.content();
+                System.out.println("Operação " + proposal.action() + " em " + proposal.path()
+                        + ". Conteúdo resultante (" + content.length() + " caracteres):");
+                System.out.println(new com.google.gson.Gson().toJson(content.substring(0, Math.min(400, content.length())))
+                        + (content.length() > 400 ? " [resumo truncado]" : ""));
+                System.out.print("Confirmar gravação? [s/N] ");
                 return input.hasNextLine() && input.nextLine().strip().equalsIgnoreCase("s");
             });
             var agent = new CodingAgent(model, files.tools(), safe ? 20 : 0);

@@ -38,6 +38,7 @@ final class CodingAgent {
 
     void runTurn(String input, Consumer<String> display) throws IOException, InterruptedException {
         history.add(new Message("user", input.strip()));
+        int toolCount = 0;
         for (int round = 0; maxRounds == 0 || round < maxRounds; round++) {
             String reply = model.respond(List.copyOf(history));
             var calls = ToolCall.parse(reply);
@@ -48,6 +49,11 @@ final class CodingAgent {
             display.accept(message);
             if (calls.isEmpty()) return;
             for (ToolCall call : calls) {
+                if (maxRounds > 0 && toolCount >= 20) {
+                    display.accept("Limite de ferramentas atingido.");
+                    return;
+                }
+                toolCount++;
                 String result = JSON.toJson(execute(call));
                 history.add(new Message("user", "tool_result(" + result + ")"));
             }
@@ -57,10 +63,19 @@ final class CodingAgent {
 
     private Map<String, ?> execute(ToolCall call) throws IOException {
         Tool tool = tools.get(call.name());
-        if (tool == null) throw new IOException("Ferramenta desconhecida " + call.name());
-        if (maxRounds > 0) System.err.println("Ferramenta solicitada: " + tool.name());
-        var result = tool.action().execute(call);
-        if (maxRounds > 0) System.err.println("Resultado: " + (result.containsKey("action") ? result.get("action") : "concluída"));
-        return result;
+        if (maxRounds == 0) {
+            if (tool == null) throw new IOException("Ferramenta desconhecida " + call.name());
+            return tool.action().execute(call);
+        }
+        System.err.println("Ferramenta solicitada: " + (tool == null ? "desconhecida" : tool.name()));
+        try {
+            if (tool == null) throw new IOException("Ferramenta desconhecida");
+            var result = tool.action().execute(call);
+            System.err.println("Resultado: " + (result.containsKey("action") ? result.get("action") : "concluída"));
+            return result;
+        } catch (IOException | IllegalArgumentException e) {
+            System.err.println("Resultado: falha");
+            return Map.of("error", "Ferramenta indisponível, argumentos inválidos ou operação bloqueada.");
+        }
     }
 }

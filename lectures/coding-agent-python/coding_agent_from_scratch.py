@@ -29,21 +29,34 @@ RESET_COLOR = "\u001b[0m"
 
 SAFE_MODE = False
 MAX_ROUNDS = 20
+MAX_TOOL_CALLS = 20
+
+def protected_name(name: str) -> bool:
+    value = name.lower()
+    return (value.startswith(".") or value.endswith((".pem", ".key"))
+            or value in {"credentials.json", "id_rsa", "id_ed25519", "token.txt", "secret.txt"})
+
+
+def validate_path(path: Path, root: Path) -> None:
+    if not path.is_relative_to(root):
+        raise PermissionError("Caminho fora da pasta autorizada.")
+    if any(protected_name(part) for part in path.relative_to(root).parts):
+        raise PermissionError("Caminho protegido.")
+
 
 def resolve_abs_path(path_str: str) -> Path:
     path = Path(path_str).expanduser()
     if SAFE_MODE:
         root = Path.cwd().resolve()
-        path = path.resolve()
-        if not path.is_relative_to(root):
-            raise PermissionError("Caminho fora da pasta autorizada.")
-        for part in path.relative_to(root).parts:
-            if part.startswith(".") or part.lower().endswith((".pem", ".key")):
-                raise PermissionError("Caminho protegido.")
-        return path
+        requested = Path(os.path.abspath(path))
+        validate_path(requested, root)
+        resolved = requested.resolve()
+        validate_path(resolved, root)
+        return resolved
     if not path.is_absolute():
         path = (Path.cwd() / path).resolve()
     return path
+
 
 def read_file_tool(filename: str) -> Dict[str, Any]:
     """
@@ -69,6 +82,11 @@ def list_files_tool(path: str) -> Dict[str, Any]:
     full_path = resolve_abs_path(path)
     all_files = []
     for item in full_path.iterdir():
+        if SAFE_MODE:
+            try:
+                resolve_abs_path(str(item))
+            except (PermissionError, OSError):
+                continue
         all_files.append({
             "filename": item.name,
             "type": "file" if item.is_file() else "dir"
@@ -87,27 +105,24 @@ def edit_file_tool(path: str, old_str: str, new_str: str) -> Dict[str, Any]:
     :return: A dictionary with the path to the file and the action taken.
     """
     full_path = resolve_abs_path(path)
-    if SAFE_MODE and input(f"Gravar em {full_path}? [s/N] ").strip().lower() != "s":
-        return {"action": "denied"}
     p = Path(full_path)
     if old_str == "":
-        p.write_text(new_str, encoding="utf-8")
-        return {
-            "path": str(full_path),
-            "action": "created_file"
-        }
-    original = p.read_text(encoding="utf-8")
-    if original.find(old_str) == -1:
-        return {
-            "path": str(full_path),
-            "action": "old_str not found"
-        }
-    edited = original.replace(old_str, new_str, 1)
+        edited = new_str
+        action = "created_file"
+    else:
+        original = p.read_text(encoding="utf-8")
+        if old_str not in original:
+            return {"path": str(p), "action": "old_str not found"}
+        edited = original.replace(old_str, new_str, 1)
+        action = "edited"
+    if SAFE_MODE:
+        print(f"Operação {action} em {p}. Conteúdo resultante ({len(edited)} caracteres):")
+        print(repr(edited[:400]) + (" [resumo truncado]" if len(edited) > 400 else ""))
+        if input("Confirmar gravação? [s/N] ").strip().lower() != "s":
+            return {"action": "denied"}
     p.write_text(edited, encoding="utf-8")
-    return {
-        "path": str(full_path),
-        "action": "edited"
-    }
+    return {"path": str(p), "action": action}
+
 
 TOOL_REGISTRY = {
     "read_file": read_file_tool,
@@ -160,59 +175,58 @@ def execute_llm_call(conversation: List[Dict[str, str]]) -> str:
     )
     return response.output_text
 
+def execute_tool(name, args):
+    tool = TOOL_REGISTRY[name]
+    if name == "read_file":
+        return tool(args.get("filename", "."))
+    if name == "list_files":
+        return tool(args.get("path", "."))
+    return tool(args.get("path", "."), args.get("old_str", ""), args.get("new_str", ""))
+
+
 def run_coding_agent_loop():
-    conversation = [{
-        "role": "developer",
-        "content": create_full_system_prompt()
-    }] 
+    conversation = [{"role": "developer", "content": create_full_system_prompt()}]
     while True:
         try:
             user_msg = input(f"{YOU_COLOR}You{RESET_COLOR}: ")
         except (EOFError, KeyboardInterrupt):
             break
-        conversation.append({
-            "role": "user",
-            "content": user_msg.strip()
-        })
+        conversation.append({"role": "user", "content": user_msg.strip()})
         rounds = 0
+        tool_count = 0
         while not SAFE_MODE or rounds < MAX_ROUNDS:
             rounds += 1
-            assistant_resp = execute_llm_call(conversation)
-            tool_invocations = extract_tool_invocations(assistant_resp)
-            if not tool_invocations:
-                print(f"{ASSISTANT_COLOR}Assistant{RESET_COLOR}: {assistant_resp}")
-                conversation.append({
-                    "role": "assistant",
-                    "content": assistant_resp
-                })
+            reply = execute_llm_call(conversation)
+            calls = extract_tool_invocations(reply)
+            print(f"{ASSISTANT_COLOR}Assistant{RESET_COLOR}: {reply}")
+            conversation.append({"role": "assistant", "content": reply})
+            if not calls:
                 break
-            print(f"{ASSISTANT_COLOR}Assistant{RESET_COLOR}: {assistant_resp}")
-            conversation.append({
-                "role": "assistant",
-                "content": assistant_resp
-            })
-            for name, args in tool_invocations:
+            limited = False
+            for name, args in calls:
+                if SAFE_MODE and tool_count >= MAX_TOOL_CALLS:
+                    print("Limite de ferramentas atingido.")
+                    limited = True
+                    break
+                tool_count += 1
                 if SAFE_MODE:
-                    print("Ferramenta solicitada:", name if name in TOOL_REGISTRY else "desconhecida", file=sys.stderr)
-                tool = TOOL_REGISTRY[name]
-                resp = []
-                if name == "read_file":
-                    resp = tool(args.get("filename", "."))
-                elif name == "list_files":
-                    resp = tool(args.get("path", "."))
-                elif name == "edit_file":
-                    resp = tool(args.get("path", "."), args.get("old_str", ""), args.get("new_str", ""))
-                if SAFE_MODE:
-                    print("Resultado:", resp.get("action", "concluída"), file=sys.stderr)
-                conversation.append({
-                    "role": "user",
-                    "content": f"tool_result({json.dumps(resp)})"
-                })
-            
-
-
+                    label = name if name in TOOL_REGISTRY else "desconhecida"
+                    print("Ferramenta solicitada:", label, file=sys.stderr)
+                    try:
+                        resp = execute_tool(name, args)
+                    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+                        print("Resultado: falha", file=sys.stderr)
+                        resp = {"error": "Ferramenta indisponível, argumentos inválidos ou operação bloqueada."}
+                    else:
+                        print("Resultado:", resp.get("action", "concluída"), file=sys.stderr)
+                else:
+                    resp = execute_tool(name, args)
+                conversation.append({"role": "user", "content": f"tool_result({json.dumps(resp)})"})
+            if limited:
+                break
         else:
             print("Limite de rodadas atingido.")
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
