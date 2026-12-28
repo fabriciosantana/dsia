@@ -33,3 +33,11 @@ Laboratório seguro: documento simulado tenta desviar tarefa; verificar que agen
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents. Autoria: Debenedetti, Edoardo, Zhang, Jie, Balunović, Mislav, Beurer-Kellner, Luca, Fischer, Marc, Tramèr, Florian. Data da versão: 2024/06/19. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2406.13352
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

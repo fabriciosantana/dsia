@@ -33,3 +33,11 @@ Comparar arquivo longo e genérico com instruções curtas e restrições espec�
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?. Autoria: Gloaguen, Thibaud, Mündler-Sasahara, Niels, Müller, Mark Niklas, Raychev, Veselin, Vechev, Martin. Data da versão: 2026/02/12. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2602.11988
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

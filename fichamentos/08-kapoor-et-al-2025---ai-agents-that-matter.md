@@ -33,3 +33,11 @@ Comparar duas estratégias por taxa de sucesso, custo/tempo, confiabilidade e cu
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: AI Agents That Matter. Autoria: Kapoor, Sayash, Stroebl, Benedikt, Siegel, Zachary S., Nadgir, Nitya, Narayanan, Arvind. Data da versão: 2024/07/01. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2407.01502
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

@@ -33,3 +33,11 @@ Montar loop de reparo conduzido por teste falho, com estados e limite de iteraç
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: RepairAgent: An Autonomous, LLM-Based Agent for Program Repair. Autoria: Bouzenia, Islem, Devanbu, Premkumar, Pradel, Michael. Data da versão: 2024/03/25. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2403.17134
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

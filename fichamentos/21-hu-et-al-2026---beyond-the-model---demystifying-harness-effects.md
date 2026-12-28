@@ -33,3 +33,11 @@ Ablation: manter modelo e tarefa, adicionar um mecanismo por vez; comparar suces
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: Beyond the Model: Demystifying Harness Effects in Software Engineering Agents. Autoria: Hu, Haichuan, Zhang, Quanjun, Yu, Shengcheng, Chen, Zhifei, Luo, Tianyu, Fang, Chunrong, Chen, Zhenyu, Xiao, Liang. Data da versão: 2026/09/26. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2609.32459
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

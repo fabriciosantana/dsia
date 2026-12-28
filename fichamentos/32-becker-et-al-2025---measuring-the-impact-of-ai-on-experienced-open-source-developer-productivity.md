@@ -33,3 +33,11 @@ Medir tempo total incluindo prompt, revisão, correções e testes; comparar est
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity. Autoria: Becker, Joel, Rush, Nate, Barnes, Elizabeth, Rein, David. Data da versão: 2025/07/12. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2507.09089
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

@@ -33,3 +33,11 @@ Construir MCP mínimo somente leitura; explicitar autorização por recurso e si
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: We Urgently Need Privilege Management in MCP: A Measurement of API Usage in MCP Ecosystems. Autoria: Li, Zhihao, Li, Kun, Ma, Boyang, Xu, Minghui, Zhang, Yue, Cheng, Xiuzhen. Data da versão: 2025/07/05. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2507.06250
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

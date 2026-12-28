@@ -33,3 +33,11 @@ Criar três variantes de spec; avaliar perguntas, premissas, satisfação dos cr
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions. Autoria: Richter, Cedric, Shakya, Joshana, Akli, Amal, Wu, Jie JW, Papadakis, Mike. Data da versão: 2026/12/02. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2612.04314
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

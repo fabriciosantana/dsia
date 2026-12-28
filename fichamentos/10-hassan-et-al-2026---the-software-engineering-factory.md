@@ -33,3 +33,11 @@ Construir pipeline ticket → mudança testada/revisada → entrega simulada; re
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: The Software Engineering Factory: Engineering Accountability and Control in the Age of Abundant Code. Autoria: Hassan, Ahmed E., Chen, Zhe, Mohamed, Amr E., Gallaba, Keheliya, German, Daniel, Kadous, Waleed, Oliva, Gustavo A., Shayanfar, Radin, Stack, Paul, Zhang, Haoxiang. Data da versão: 2026/09/11. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2611.21623
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

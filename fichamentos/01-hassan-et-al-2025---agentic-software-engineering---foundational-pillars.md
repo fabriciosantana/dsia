@@ -33,3 +33,11 @@ Mapear o projeto dos alunos em ambiente de comando e de execução; construir br
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: Agentic Software Engineering: Foundational Pillars and a Research Roadmap. Autoria: Hassan, Ahmed E., Li, Hao, Lin, Dayi, Adams, Bram, Chen, Tse-Hsun, Kashiwa, Yutaro, Qiu, Dong. Data da versão: 2025/09/07. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2509.06216
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

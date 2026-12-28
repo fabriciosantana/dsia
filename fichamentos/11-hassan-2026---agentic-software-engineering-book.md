@@ -33,3 +33,11 @@ Selecionar seções sobre confiança e factory; usar como apoio à arquitetura d
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Ahmed E. Hassan. Agentic Software Engineering. Livro digital, copyright 2026 confirmado no site do autor https://agenticse-book.github.io/.
+
+Fonte consultada: https://agenticse-book.github.io/pdf/AgenticSE_Book.pdf
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

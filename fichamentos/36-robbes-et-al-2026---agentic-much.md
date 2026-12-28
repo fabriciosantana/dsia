@@ -33,3 +33,11 @@ Exigir atribuição/rastreabilidade de IA e PRs pequenos, comparar tamanho de di
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: Agentic Much? Adoption of Coding Agents on GitHub. Autoria: Robbes, Romain, Matricon, Théo, Degueule, Thomas, Hora, Andre, Zacchiroli, Stefano. Data da versão: 2026/01/26. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2601.18341
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

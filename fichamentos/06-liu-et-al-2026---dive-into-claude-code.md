@@ -33,3 +33,11 @@ Referência central da disciplina: identificar mecanismos e associá-los aos cin
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems. Autoria: Liu, Jiacheng, Zhao, Xiaohan, Shang, Xinyi, Shen, Zhiqiang. Data da versão: 2026/04/14. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2604.14228
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

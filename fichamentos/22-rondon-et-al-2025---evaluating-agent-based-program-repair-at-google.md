@@ -33,3 +33,11 @@ Comparar patch que passa em testes com critério de comportamento/review, evitan
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: Evaluating Agent-based Program Repair at Google. Autoria: Rondon, Pat, Wei, Renyao, Cambronero, José, Cito, Jürgen, Sun, Aaron, Sanyam, Siddhant, Tufano, Michele, Chandra, Satish. Data da versão: 2025/01/13. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2501.07531
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

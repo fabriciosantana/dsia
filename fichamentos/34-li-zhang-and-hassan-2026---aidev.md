@@ -33,3 +33,11 @@ Inspecionar PRs e evidências de revisão; definir métricas de lead time, taman
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: AIDev: Studying AI Coding Agents on GitHub. Autoria: Li, Hao, Zhang, Haoxiang, Hassan, Ahmed E.. Data da versão: 2026/02/09. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2602.09185
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

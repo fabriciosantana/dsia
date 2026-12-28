@@ -33,3 +33,11 @@ Criar SPEC.md, discutir com agente, decompor em tickets e condicionar aceitaçã
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: Spec-Driven Development for Agentic Software Engineering: Harnessing Human-Agent Teamwork. Autoria: Diaz, Jessica, Gayoso, Joaquin, Cimminio, Andrea, Perez, Jorge. Data da versão: 2026/08/31. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2609.00252
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

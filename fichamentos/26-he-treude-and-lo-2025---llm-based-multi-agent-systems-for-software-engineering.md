@@ -33,3 +33,11 @@ Identificar quais estágios realmente se beneficiam de delegação e quais exige
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: LLM-Based Multi-Agent Systems for Software Engineering: Literature Review, Vision and the Road Ahead. Autoria: He, Junda, Treude, Christoph, Lo, David. Data da versão: 2024/04/07. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2404.04834
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.

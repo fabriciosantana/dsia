@@ -39,3 +39,5 @@ Não criar obrigações de ferramenta/linguagem, subpesos de nota, número míni
 - 24/12/2026 — Instruções unificadas em [AGENTS.md](AGENTS.md), com regras de atribuição e verificação bibliográfica. O [plano de ensino](PLANO_ENSINO.md) concentra os detalhes curriculares.
 - 24/12/2026 — [Plano de ensino único](PLANO_ENSINO.md) consolidado com objetivos, evidências, programa dos dez encontros, avaliação, leituras e fontes de desenho. Mantidos o calendário e os pesos definidos.
 - 23/12/2026: bibliografia, downloads informados e sínteses; estrutura de handoff gerada. Os PDFs não foram copiados neste ambiente; executar importação local conforme README.
+
+Auditoria de 28/12/2026: 36 fichamentos com metadados extraídos das fontes primárias. A situação editorial e os resultados quantitativos têm registro próprio em cada ficha.

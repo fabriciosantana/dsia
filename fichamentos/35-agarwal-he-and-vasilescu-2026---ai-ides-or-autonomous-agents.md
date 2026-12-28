@@ -33,3 +33,11 @@ Medir quantidade e qualidade juntas; revisar PRs que elevam complexidade e justi
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Metadados da fonte consultada: AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development. Autoria: Agarwal, Shyam, He, Hao, Vasilescu, Bogdan. Data da versão: 2026/01/20. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+
+Fonte consultada: https://arxiv.org/abs/2601.13597
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
