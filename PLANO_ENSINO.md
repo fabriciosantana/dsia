@@ -74,19 +74,25 @@ Cada encontro reúne conteúdo, prática e evidência no repositório. As fontes
 
 #### Encontro 1 — A profissão refatorada
 
+**Conteúdo.** Mapear a camada descrita por Karpathy, incluindo agentes, subagentes, instruções (*prompts*), contexto, memória, modos, permissões, ferramentas e extensões.
+
 **Atividade e critério de saída.** Comparar uma tarefa manual e assistida e identificar as decisões humanas.
+
+**Laboratório.** Comparar a execução manual e assistida de uma tarefa e registrar a intenção do produto.
+
+**Evidência do encontro.** Intenção e comparação documentada da tarefa.
 
 #### Encontro 2 — Anatomia do agente de código
 
+**Conteúdo.** Distinguir um modelo de linguagem de grande porte (LLM) do agente que o utiliza. Examinar unidades de texto (*tokens*), janela de contexto, amostragem, alucinações, degradação do contexto e custo. Seguir o ciclo modelo → ferramenta → observação. Discutir níveis de adoção e expectativas do mercado.
+
 **Atividade e critério de saída.** Rastrear uma chamada de ferramenta até o resultado.
 
-**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
+**Laboratório.** Dissecar uma sessão, identificar chamadas de ferramentas e criar o repositório com AGENTS.md preliminar.
 
-Mapear a camada descrita por Karpathy, incluindo agentes, subagentes, instruções (*prompts*), contexto, memória, modos, permissões, ferramentas e extensões. Distinguir um modelo de linguagem de grande porte (LLM) do agente que o utiliza. Examinar unidades de texto (*tokens*), janela de contexto, amostragem, alucinações, degradação do contexto e custo. Seguir o ciclo modelo → ferramenta → observação. Discutir níveis de adoção e expectativas do mercado.
+**Evidência do encontro.** Registro da sessão, repositório e AGENTS.md inicial.
 
-**Laboratório.** Dissecar uma sessão real, identificar cada chamada de ferramenta e comparar a execução manual e assistida da mesma tarefa. Criar o repositório e uma primeira versão de `AGENTS.md`, o arquivo de instruções do agente.
-
-**Evidências.** Intenção do produto, repositório inicial, `AGENTS.md` preliminar, registro da tarefa e comparação dos resultados. Os diagramas de [classes](lectures/coding-agent-java/doc/classes.svg) e [sequência](lectures/coding-agent-java/doc/sequencia.svg) do agente Java apoiam a demonstração.
+**Marco diário 1.** Intenção do produto, repositório inicial, `AGENTS.md` preliminar, registro da tarefa e comparação dos resultados. Os diagramas de [classes](lectures/coding-agent-java/doc/classes.svg) e [sequência](lectures/coding-agent-java/doc/sequencia.svg) do agente Java apoiam a demonstração.
 
 **Fontes de desenho.** CS146S semana 1. AI Hero (LLM Fundamentals, contexto). AI SDLC (níveis de adoção).
 
@@ -96,19 +102,25 @@ Mapear a camada descrita por Karpathy, incluindo agentes, subagentes, instruçõ
 
 #### Encontro 3 — Contexto como recurso escasso
 
+**Conteúdo.** Tratar a janela de contexto como recurso limitado. Comparar contexto útil e degradado (*smart zone* e *dumb zone*, termos pedagógicos de Matt Pocock, sem limiar universal).
+
 **Atividade e critério de saída.** Medir o uso do contexto em duas execuções da mesma tarefa.
+
+**Laboratório.** Executar o mesmo problema com e sem contexto selecionado e medir qualidade, custo e iterações.
+
+**Evidência do encontro.** Tabela comparativa de execuções.
 
 #### Encontro 4 — Engenharia de contexto na prática
 
+**Conteúdo.** Distinguir compactação da conversa de *handoff*, a transferência de informações essenciais para outra sessão ou agente. Usar divulgação progressiva para apresentar detalhes sob demanda e explorar o código existente antes de propor mudanças.
+
 **Atividade e critério de saída.** Preparar e testar o handoff em nova sessão.
 
-**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
+**Laboratório.** Explorar o código, revisar AGENTS.md e testar o handoff em nova sessão.
 
-Tratar a janela de contexto como recurso limitado. Comparar contexto útil e degradado (*smart zone* e *dumb zone*, termos pedagógicos de Matt Pocock, sem limiar universal). Distinguir compactação da conversa de *handoff*, a transferência de informações essenciais para outra sessão ou agente. Usar divulgação progressiva para apresentar detalhes sob demanda e explorar o código existente antes de propor mudanças.
+**Evidência do encontro.** Mapa do código, AGENTS.md revisado e handoff validado.
 
-**Laboratório.** Executar o mesmo problema com e sem contexto selecionado. Comparar qualidade, custo e número de iterações. Revisar o `AGENTS.md` inicial, justificando o que incluir, remover ou deixar em documentação separada.
-
-**Evidências.** Mapa do código, `AGENTS.md` mínimo, registro de *handoff* e resultados do experimento controlado.
+**Marco diário 2.** Mapa do código, `AGENTS.md` mínimo, registro de *handoff* e resultados do experimento controlado.
 
 **Fontes de desenho.** AI Hero (contexto e AGENTS.md no *AI Coding Crash Course*). CS146S semana 2. AI Coder.
 
@@ -118,19 +130,25 @@ Tratar a janela de contexto como recurso limitado. Comparar contexto útil e deg
 
 #### Encontro 5 — Intenção e especificação
 
+**Conteúdo.** Praticar desenvolvimento orientado a especificações (*spec-driven development*). Passar da intenção à especificação e ao plano com critérios verificáveis. Usar perguntas sistemáticas (*grilling*) para expor ambiguidades.
+
 **Atividade e critério de saída.** Escrever critérios de aceitação para uma intenção ambígua.
+
+**Laboratório.** Aplicar grill-with-docs e registrar perguntas, respostas e critérios de aceitação.
+
+**Evidência do encontro.** SPEC.md com perguntas, decisões e critérios de aceitação.
 
 #### Encontro 6 — Decomposição, modos e permissões
 
+**Conteúdo.** Dividir o trabalho em tarefas rastreáveis (*tickets*) de uma sessão e testar o caminho completo com uma pequena implementação vertical (*tracer bullet*). Distinguir modo de planejamento, execução e aprovação.
+
 **Atividade e critério de saída.** Decompor a especificação e aprovar permissões por ticket.
 
-**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
+**Laboratório.** Versionar o plano e tickets, definir permissões e testar uma pequena implementação vertical.
 
-Praticar desenvolvimento orientado a especificações (*spec-driven development*). Passar da intenção à especificação e ao plano com critérios verificáveis. Usar perguntas sistemáticas (*grilling*) para expor ambiguidades. Dividir o trabalho em tarefas rastreáveis (*tickets*) de uma sessão e testar o caminho completo com uma pequena implementação vertical (*tracer bullet*). Distinguir modo de planejamento, execução e aprovação.
+**Evidência do encontro.** Plano e tickets vinculados à spec, com permissões explícitas.
 
-**Laboratório.** Aplicar `grill-with-docs` à ideia do projeto, consultar a documentação e registrar as respostas humanas. Definir permissões mínimas, ambiente isolado (*sandbox*) e pontos de aprovação.
-
-**Evidências.** `SPEC.md`, critérios de aceitação, plano, lista priorizada de tickets, perguntas e decisões versionadas.
+**Marco diário 3.** `SPEC.md`, critérios de aceitação, plano, lista priorizada de tickets, perguntas e decisões versionadas.
 
 **Fontes de desenho.** AI Hero (fluxo grill-with-docs → to-spec → to-tickets). AI SDLC (intent/spec/plan). CS146S (spec-driven development).
 
@@ -140,19 +158,25 @@ Praticar desenvolvimento orientado a especificações (*spec-driven development*
 
 #### Encontro 7 — Skills, hooks e comandos
 
+**Conteúdo.** Distinguir instruções reutilizáveis e instaláveis (*skills*), gatilhos determinísticos (*hooks*), comandos iniciados por barra (*slash commands*) e pacotes de extensões (*plugins*). Identificar o que é portável entre agentes e como configurar um hook para uma verificação local.
+
 **Atividade e critério de saída.** Executar uma skill própria e demonstrar um gatilho.
+
+**Laboratório.** Criar e usar uma skill e demonstrar a configuração de um hook e de um comando.
+
+**Evidência do encontro.** Skill versionada e registro do hook e do comando.
 
 #### Encontro 8 — MCP
 
+**Conteúdo.** Examinar o Model Context Protocol (MCP), contrato de integração com dados e ferramentas externas.
+
 **Atividade e critério de saída.** Consultar um servidor MCP do projeto com permissões mínimas.
 
-**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
+**Laboratório.** Criar e consultar um servidor MCP mínimo com dados públicos, documentando permissões e limites.
 
-Distinguir instruções reutilizáveis e instaláveis (*skills*), gatilhos determinísticos (*hooks*), comandos iniciados por barra (*slash commands*) e pacotes de extensões (*plugins*). Examinar o Model Context Protocol (MCP), contrato de integração com dados e ferramentas externas. Identificar o que é portável entre agentes e como configurar um hook para uma verificação local.
+**Evidência do encontro.** Servidor MCP versionado com demonstração da consulta.
 
-**Laboratório.** Criar uma skill e um servidor MCP mínimo que exponha uma operação inofensiva, como a consulta a uma fonte real de dados públicos. Usar ambos no agente disponível e demonstrar os limites de acesso.
-
-**Evidências.** Skill e servidor MCP versionados, exemplo de execução, permissões e limites documentados.
+**Marco diário 4.** Skill e servidor MCP versionados, exemplo de execução, permissões e limites documentados.
 
 **Fontes de desenho.** AI Coder (skills, MCP). AI Hero (catálogo de skills). CS146S (MCP, agent skills). AI SDLC (skills/plugins/MCP).
 
@@ -162,19 +186,25 @@ Distinguir instruções reutilizáveis e instaláveis (*skills*), gatilhos deter
 
 #### Encontro 9 — Testes e feedback loops
 
+**Conteúdo.** Construir o *harness*, infraestrutura de ferramentas, estado, permissões, execução, validação e observabilidade que envolve o modelo. Praticar desenvolvimento orientado por testes (TDD) com o ciclo teste que falha → implementação mínima → refatoração.
+
 **Atividade e critério de saída.** Reproduzir e corrigir um defeito com teste automatizado.
+
+**Laboratório.** Reproduzir um defeito real em teste e corrigir pelo ciclo TDD.
+
+**Evidência do encontro.** Teste de regressão e correção.
 
 #### Encontro 10 — CI e revisão de código
 
+**Conteúdo.** Combinar verificação de tipos, análise estática (*lint*), verificações antes do commit e integração contínua (CI). Diagnosticar defeitos e discutir o acúmulo de PRs à espera de revisão humana.
+
 **Atividade e critério de saída.** Demonstrar a falha e a recuperação da CI e revisar o PR.
 
-**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
+**Laboratório.** Executar a CI e revisar a mudança com apoio do agente e procura de contraexemplos.
 
-Construir o *harness*, infraestrutura de ferramentas, estado, permissões, execução, validação e observabilidade que envolve o modelo. Praticar desenvolvimento orientado por testes (TDD) com o ciclo teste que falha → implementação mínima → refatoração. Combinar verificação de tipos, análise estática (*lint*), verificações antes do commit e integração contínua (CI). Diagnosticar defeitos e discutir o acúmulo de PRs à espera de revisão humana.
+**Evidência do encontro.** CI e revisão do PR com registro do feedback.
 
-**Laboratório.** Reproduzir uma falha real do projeto em um teste. Guiar a correção pelo retorno dos testes e da CI. Submeter a mudança a revisão assistida e a uma revisão adversarial que procure contraexemplos.
-
-**Evidências.** Suíte automatizada, fluxo de CI, PR pequeno e relatório com falha inicial, retorno recebido, correção e revisão.
+**Marco diário 5.** Suíte automatizada, fluxo de CI, PR pequeno e relatório com falha inicial, retorno recebido, correção e revisão.
 
 **Fontes de desenho.** AI Hero (TDD, feedback loops, code-review). AI SDLC (harness engineering). CS146S semanas 6–7 (testes, segurança, review).
 
@@ -186,19 +216,25 @@ Construir o *harness*, infraestrutura de ferramentas, estado, permissões, execu
 
 #### Encontro 11 — AI SDLC de ponta a ponta
 
+**Conteúdo.** Percorrer o ciclo de vida do desenvolvimento de software com IA (*AI SDLC*) nos seis estágios atribuídos à Anthropic no material de desenho curricular. Planejar (*Plan*), projetar (*Design*), construir (*Build*), testar (*Test*), implantar (*Deploy*) e manter (*Maintain*). Comparar as variantes AWS AI-DLC, Atlassian, Google e OpenAI. Identificar a decisão humana em cada estágio.
+
 **Atividade e critério de saída.** Vincular decisões humanas aos seis estágios da funcionalidade.
+
+**Laboratório.** Mapear as decisões e evidências da funcionalidade nos seis estágios do ciclo.
+
+**Evidência do encontro.** Mapa dos seis estágios e decisões humanas.
 
 #### Encontro 12 — Repositório agent-ready e feature completa
 
+**Conteúdo.** Preparar um repositório operável por agentes (*agent-ready*) com glossário, registros de decisões de arquitetura (ADRs), módulos legíveis, dependências reproduzíveis, testes, CI e limites de ação.
+
 **Atividade e critério de saída.** Percorrer a funcionalidade no repositório e registrar as transições.
 
-**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
+**Laboratório.** Verificar a prontidão do repositório e executar uma primeira iteração completa.
 
-Percorrer o ciclo de vida do desenvolvimento de software com IA (*AI SDLC*) nos seis estágios atribuídos à Anthropic no material de desenho curricular. Planejar (*Plan*), projetar (*Design*), construir (*Build*), testar (*Test*), implantar (*Deploy*) e manter (*Maintain*). Comparar as variantes AWS AI-DLC, Atlassian, Google e OpenAI. Identificar a decisão humana em cada estágio. Preparar um repositório operável por agentes (*agent-ready*) com glossário, registros de decisões de arquitetura (ADRs), módulos legíveis, dependências reproduzíveis, testes, CI e limites de ação.
+**Evidência do encontro.** Checklist de prontidão e evidências da funcionalidade completa.
 
-**Laboratório.** Conduzir uma funcionalidade do projeto pelos seis estágios. Verificar a prontidão do repositório e registrar as transições desde a intenção, especificação e plano até a revisão, entrega e manutenção.
-
-**Evidências.** Lista de verificação da prontidão, mapa dos seis estágios e evidências de uma primeira iteração completa.
+**Marco diário 6.** Lista de verificação da prontidão, mapa dos seis estágios e evidências de uma primeira iteração completa.
 
 **Fontes de desenho.** AI SDLC (ciclo completo). CS146S (repositórios agent-ready). AI Hero (improve-codebase-architecture).
 
@@ -208,19 +244,25 @@ Percorrer o ciclo de vida do desenvolvimento de software com IA (*AI SDLC*) nos 
 
 #### Encontro 13 — Subagentes e delegação
 
+**Conteúdo.** Decompor e delegar tarefas com contexto, critérios de parada e transferência de resultados.
+
 **Atividade e critério de saída.** Preparar dois tickets independentes com critérios de parada.
+
+**Laboratório.** Preparar dois tickets independentes com contexto, handoff e critérios de parada.
+
+**Evidência do encontro.** Tickets delegáveis e handoff.
 
 #### Encontro 14 — Paralelismo e agentes em segundo plano
 
+**Conteúdo.** Examinar filas de tickets, agentes assíncronos locais ou em nuvem e execução sem acompanhamento contínuo (*AFK*), incluindo ciclos iterativos conhecidos como *Ralph loops*. Definir limites de autonomia e avaliar conflitos, retrabalho e custo de revisão.
+
 **Atividade e critério de saída.** Integrar as mudanças e comparar o custo total de revisão.
 
-**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
+**Laboratório.** Executar em paralelo, integrar e revisar as mudanças, comparando com execução sequencial.
 
-Decompor e delegar tarefas com contexto, critérios de parada e transferência de resultados. Examinar filas de tickets, agentes assíncronos locais ou em nuvem e execução sem acompanhamento contínuo (*AFK*), incluindo ciclos iterativos conhecidos como *Ralph loops*. Definir limites de autonomia e avaliar conflitos, retrabalho e custo de revisão.
+**Evidência do encontro.** Mudanças integradas e comparação do custo total.
 
-**Laboratório.** Delegar dois tickets independentes a agentes em paralelo, ou simular a divisão em sessões separadas quando necessário. Integrar e revisar os resultados. Comparar tempo e custo totais com a execução sequencial e justificar quando paralelizar.
-
-**Evidências.** Tickets delegados, registro de *handoff*, mudanças integradas, revisão e comparação de custos de execução e integração.
+**Marco diário 7.** Tickets delegados, registro de *handoff*, mudanças integradas, revisão e comparação de custos de execução e integração.
 
 **Fontes de desenho.** AI SDLC semana 2 (paralelismo, cloud agents). CS146S (background agents). AI Hero (Ralph/AFK). AI Coder (background agents).
 
@@ -230,23 +272,27 @@ Decompor e delegar tarefas com contexto, critérios de parada e transferência d
 
 #### Encontro 15 — Safety, security e privacidade
 
-**Atividade e critério de saída.** Identificar três categorias de risco e demonstrar uma contenção.
-
-#### Encontro 16 — Avaliação, custo e responsabilidade
-
-**Atividade e critério de saída.** Repetir casos e interpretar qualidade, custo e responsabilidade.
-
-**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
-
-Avaliar sistemas estocásticos por meio de casos repetidos, métricas e análise de falhas. Medir acerto funcional, confiabilidade, tempo, tokens, revisão e custo total de uma funcionalidade. Discutir integridade acadêmica e profissional, declaração do uso da IA e responsabilidade pelo código.
-
-- **Safety** trata do dano acidental ou emergente, como apagar arquivos, entrar em ciclo sem fim ou executar ação irreversível. Usar isolamento, limites, critérios de parada e aprovação humana.
+**Conteúdo.** - **Safety** trata do dano acidental ou emergente, como apagar arquivos, entrar em ciclo sem fim ou executar ação irreversível. Usar isolamento, limites, critérios de parada e aprovação humana.
 - **Security** trata da ação de um adversário, como instruções maliciosas embutidas em dados (*prompt injection*), servidor MCP malicioso ou exposição de segredos. Aplicar permissões mínimas, varredura de segurança e revisão adversarial controlada.
 - **Privacidade** trata de quais dados o agente pode acessar, usar, transmitir e reter. Documentar o fluxo e reduzir a exposição de dados.
 
-**Laboratório proposto, sujeito a decisão para o encontro 15.** Em **O caçador de premissas**, fornecer uma especificação deliberadamente incompleta e pedir a um segundo agente que identifique premissas introduzidas sem respaldo nos requisitos. O aluno decide o que confirmar, corrigir ou rejeitar. No projeto, simular de forma controlada um risco de cada uma das três categorias, documentar a contenção e verificar seu efeito.
+**Atividade e critério de saída.** Identificar três categorias de risco e demonstrar uma contenção.
 
-**Evidências.** `PREMISSAS.md`, suíte de casos e relatório de avaliação com métricas, falhas, revisão adversarial e um risco com respectiva contenção por categoria.
+**Laboratório.** Simular de forma controlada um risco de cada categoria e verificar a contenção. O caçador de premissas permanece como proposta aguardando decisão para este encontro. A proposta usa uma spec deliberadamente incompleta e um segundo agente para identificar premissas sem respaldo. O estudante decide o que confirmar, corrigir ou rejeitar e registra em PREMISSAS.md.
+
+**Evidência do encontro.** Registro dos riscos, contenções e revisão adversarial.
+
+#### Encontro 16 — Avaliação, custo e responsabilidade
+
+**Conteúdo.** Avaliar sistemas estocásticos por meio de casos repetidos, métricas e análise de falhas. Medir acerto funcional, confiabilidade, tempo, tokens, revisão e custo total de uma funcionalidade. Discutir integridade acadêmica e profissional, declaração do uso da IA e responsabilidade pelo código.
+
+**Atividade e critério de saída.** Repetir casos e interpretar qualidade, custo e responsabilidade.
+
+**Laboratório.** Repetir casos da suíte e analisar métricas, falhas, custo total e declaração do uso de IA.
+
+**Evidência do encontro.** Relatório com casos, métricas, falhas e uso declarado de IA.
+
+**Marco diário 8.** `PREMISSAS.md`, suíte de casos e relatório de avaliação com métricas, falhas, revisão adversarial e um risco com respectiva contenção por categoria.
 
 **Fontes de desenho.** Liu et al. (2026), *Dive into Claude Code* (valores e princípios de desenho). CS146S (segurança). AI SDLC (codebases grandes, segurança). AI Hero (evals).
 
@@ -256,19 +302,25 @@ Avaliar sistemas estocásticos por meio de casos repetidos, métricas e análise
 
 #### Encontro 17 — Software factory
 
+**Conteúdo.** Organizar uma *software factory*, processo que transforma tickets em mudanças testadas, revisadas, entregues e monitoradas. Comparar o que cada uma das três camadas detecta. A primeira executa verificações determinísticas, a segunda automatiza a revisão da mudança e a terceira exige revisão humana. Definir pontos de controle (*gates*) e evidências para avançar.
+
 **Atividade e critério de saída.** Rastrear um ticket pelas três camadas de checagem.
+
+**Laboratório.** Percorrer ticket, mudança, testes e revisão e registrar as três camadas de checagem.
+
+**Evidência do encontro.** Pipeline com evidências das checagens.
 
 #### Encontro 18 — Operação, futuro do papel humano e preparação da entrega
 
+**Conteúdo.** Discutir a operação após a implantação e as escolhas que dependem de intenção, julgamento, gosto e responsabilidade.
+
 **Atividade e critério de saída.** Simular a operação e definir resposta a falhas.
 
-**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
+**Laboratório.** Simular a entrega ou demonstrar implantação autorizada, planejar a operação e preparar a defesa.
 
-Organizar uma *software factory*, processo que transforma tickets em mudanças testadas, revisadas, entregues e monitoradas. Comparar o que cada uma das três camadas detecta. A primeira executa verificações determinísticas, a segunda automatiza a revisão da mudança e a terceira exige revisão humana. Definir pontos de controle (*gates*) e evidências para avançar. Discutir a operação após a implantação e as escolhas que dependem de intenção, julgamento, gosto e responsabilidade.
+**Evidência do encontro.** Plano de operação e entrega demonstrável.
 
-**Laboratório.** Completar o fluxo de integração e entrega contínuas (CI/CD) do projeto. Percorrer ticket → mudança → testes → revisão → entrega simulada ou implantação aprovada. Preparar a entrega final e planejar a operação com apoio da IA.
-
-**Evidências.** Fluxo executável com evidências das três verificações, aprovações e plano de operação após a entrega.
+**Marco diário 9.** Fluxo executável com evidências das três verificações, aprovações e plano de operação após a entrega.
 
 **Fontes de desenho.** AI Hero (Software Factories). CS146S (software factory, futuro). AI SDLC (capstone).
 
@@ -278,19 +330,25 @@ Organizar uma *software factory*, processo que transforma tickets em mudanças t
 
 #### Encontro 19 — Defesas do projeto final I
 
+**Conteúdo.** Demonstrar o produto em funcionamento e reconstruir o processo que levou à entrega.
+
 **Atividade e critério de saída.** Demonstrar o produto e defender as escolhas com evidências.
+
+**Defesa.** Apresentar e defender os projetos do primeiro grupo, com perguntas a cada integrante.
+
+**Evidência do encontro.** Demonstração e defesa individual dos integrantes do primeiro grupo.
 
 #### Encontro 20 — Defesas do projeto final II e retrospectiva
 
+**Conteúdo.** Interpretar as métricas, apresentar uma falha do agente e explicar a decisão humana que conteve o erro.
+
 **Atividade e critério de saída.** Concluir as defesas e documentar a retrospectiva da turma.
 
-**Conteúdo, fontes e marco diário compartilhados pelos dois blocos.**
+**Defesa.** Concluir as defesas e discutir as falhas, decisões humanas e retrospectiva da turma.
 
-Demonstrar o produto em funcionamento e reconstruir o processo que levou à entrega. Interpretar as métricas, apresentar uma falha do agente e explicar a decisão humana que conteve o erro.
+**Evidência do encontro.** Defesas restantes e retrospectiva com métricas, erros e contenções.
 
-**Defesa e retrospectiva.** Defender individualmente ou em dupla as escolhas de especificação, implementação, revisão, validação e operação. Encerrar com uma retrospectiva da turma sobre a nova camada da profissão e as situações em que vale a pena dispensar o agente.
-
-**Evidências.** Produto acessível para demonstração, repositório versionado, relatório final, métricas e defesa oral do produto e do processo.
+**Marco diário 10.** Produto acessível para demonstração, repositório versionado, relatório final, métricas e defesa oral do produto e do processo.
 
 **Fontes de desenho.** Modelo de projeto final do CS146S e projeto de conclusão (*capstone*) do AI SDLC.
 
@@ -303,6 +361,8 @@ Demonstrar o produto em funcionamento e reconstruir o processo que levou à entr
 | Projeto final — produto, processo e defesa | **50%** | Software funcional e acessível, rastreabilidade da entrega, defesa oral das escolhas, métricas, falhas e contenções |
 | Artefatos dos laboratórios | **30%** | Incrementos versionados, `AGENTS.md`, especificação, tickets, skill, servidor MCP, testes, CI, revisões, `PREMISSAS.md` e relatórios de risco e avaliação |
 | Exercícios e participação | **20%** | Experimento de contexto, discussão de literatura, demonstrações, justificativas, revisão cruzada entre pares e retrospectivas |
+
+Os artefatos produzidos nos dois encontros de cada dia compõem um dos **10 marcos diários** do componente de laboratórios (30%). O professor acompanha as evidências por encontro e avalia o conjunto diário.
 
 ### 6.1 O que demonstrar na defesa
 
@@ -320,7 +380,7 @@ Os pesos acima estão definidos. O enunciado final, a rubrica detalhada, eventua
 
 A bibliografia reúne leituras para discussão, obras complementares e fontes de preparação docente. O [catálogo de 36 referências acadêmicas](REFERENCIAS.md) e os [fichamentos preliminares](fichamentos/) permitem aprofundar os temas. As fontes de desenho curricular orientam a metodologia. Afirmações empíricas devem ser sustentadas pelos estudos originais.
 
-### 7.1 Leituras propostas para discussão em sala
+### 7.1 Leituras dos dias — propostas para discussão em sala
 
 A proposta é selecionar uma leitura principal por dia. Quando há mais de um texto na linha, o conjunto reúne candidatos e materiais de apoio para a mesma discussão. A seleção obrigatória, os trechos, as páginas e as versões ainda dependem de conferência dos originais. Verificar autoria, ano, veículo e situação editorial, em especial dos *preprints*, além da publicação original de Karpathy antes de qualquer citação literal.
 

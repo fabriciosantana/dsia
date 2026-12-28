@@ -1,6 +1,6 @@
 # Referências acadêmicas — catálogo e mapa curricular
 
-36 itens (35 artigos/preprints e 1 livro), numerados conforme o downloader original. A edição efetivamente baixada deve ser verificada. A normalização bibliográfica final (autores completos, subtítulos, DOI, volume/páginas) é uma pendência. As associações por encontro são propostas, não leituras obrigatórias aprovadas.
+36 itens (35 artigos/preprints e 1 livro), numerados conforme o downloader original. A edição efetivamente baixada deve ser verificada. A normalização bibliográfica final (autores completos, subtítulos, DOI, volume/páginas) é uma pendência. As associações por dia e faixa de encontros são propostas, não leituras obrigatórias aprovadas.
 
 | ID | Referência | Tipo / situação indicada | Dias e encontros | Fichamento |
 |---|---|---|---|---|

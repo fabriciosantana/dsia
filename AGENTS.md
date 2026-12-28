@@ -43,7 +43,7 @@ Consulte o [PLANO_ENSINO.md](PLANO_ENSINO.md) como referência central para a di
 
 Ao citar uma fonte, identifique a camada correspondente à sua função no material, conforme a seção 7 do [plano de ensino](PLANO_ENSINO.md). Consulte o [catálogo acadêmico](REFERENCIAS.md) para localizar os estudos e seus fichamentos.
 
-1. **Leituras dos dias** (7.1) — indique o encontro e a finalidade da discussão. A proposta prevê uma leitura principal por dia e leituras transversais. Confirme a seleção antes de apresentar um texto como obrigatório.
+1. **Leituras dos dias** (7.1) — indique o dia, a faixa de encontros e a finalidade da discussão. A proposta prevê uma leitura principal por dia e leituras transversais. Confirme a seleção antes de apresentar um texto como obrigatório.
 2. **Bibliografia complementar** (7.2) — indique o tema ou a atividade que a fonte ajuda a aprofundar.
 3. **Referências de desenho curricular** (7.3) — atribua a inspiração metodológica ao autor ou curso. Fundamente afirmações empíricas nos estudos originais.
 
