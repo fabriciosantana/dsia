@@ -41,3 +41,5 @@ Não criar obrigações de ferramenta/linguagem, subpesos de nota, número míni
 - 23/12/2026: bibliografia, downloads informados e sínteses; estrutura de handoff gerada. Os PDFs não foram copiados neste ambiente; executar importação local conforme README.
 
 Decisão de 28/12/2026 — Vinte encontros em dez manhãs, dez marcos e uma leitura principal por dia. Convenção institucional de hora-aula em validação.
+
+28/12/2026 — Revisão do PR #7: faixa dos materiais de aulas corrigida para E01 a E20 após apontamento do Copilot.
