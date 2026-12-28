@@ -40,4 +40,4 @@ Não criar obrigações de ferramenta/linguagem, subpesos de nota, número míni
 - 24/12/2026 — [Plano de ensino único](PLANO_ENSINO.md) consolidado com objetivos, evidências, programa dos dez encontros, avaliação, leituras e fontes de desenho. Mantidos o calendário e os pesos definidos.
 - 23/12/2026: bibliografia, downloads informados e sínteses; estrutura de handoff gerada. Os PDFs não foram copiados neste ambiente; executar importação local conforme README.
 
-28/12/2026 — Livro de Tantithamthavorn incluído para consulta complementar.
+- 28/12/2026 — [Livro de Tantithamthavorn](https://book.agentic-swe.dev/) incluído para consulta complementar. Consulta ao prefácio confirmou declaração de assistência de IA e documento vivo.
