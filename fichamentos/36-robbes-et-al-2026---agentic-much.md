@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: Agentic Much? Adoption of Coding Agents on GitHub. Autoria: Robbes, Romain, Matricon, Théo, Degueule, Thomas, Hora, Andre, Zacchiroli, Stefano. Data da versão: 2026/01/26. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2601.18341v2
+- Edição consultada: v2 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Mon, 26 Jan 2026 10:28:10 UTC (2,095 KB); Wed, 8 Apr 2026 10:21:32 UTC (1,967 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2026/01/26.
+- Título conferido: Agentic Much? Adoption of Coding Agents on GitHub.
+- Autores conferidos: Robbes, Romain; Matricon, Théo; Degueule, Thomas; Hora, Andre; Zacchiroli, Stefano.
+- Situação editorial: Publicação editorial pendente de confirmação.
+- Veículo ou referência editorial informada: arXiv; apenas o manuscrito foi confirmado nesta consulta.
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2601.18341
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- Amostra de 128.018 projetos e estimativas de adoção de 22,20% a 28,66% em 21/02/2026, com commits de agentes maiores em comparações descritas.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

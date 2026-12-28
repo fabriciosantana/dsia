@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems. Autoria: Liu, Jiacheng, Zhao, Xiaohan, Shang, Xinyi, Shen, Zhiqiang. Data da versão: 2026/04/14. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2604.14228v3
+- Edição consultada: v3 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Tue, 14 Apr 2026 17:59:37 UTC (573 KB); Thu, 2 Jul 2026 17:12:13 UTC (585 KB); Sat, 10 Oct 2026 17:26:32 UTC (602 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2026/04/14.
+- Título conferido: Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems.
+- Autores conferidos: Liu, Jiacheng; Zhao, Xiaohan; Shang, Xinyi; Shen, Zhiqiang.
+- Situação editorial: Publicação editorial pendente de confirmação.
+- Veículo ou referência editorial informada: arXiv; apenas o manuscrito foi confirmado nesta consulta.
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2604.14228
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- Análise comparativa de arquiteturas, com 13 princípios relatados. Na fotografia de código analisada, aproximadamente 1,6% é lógica de decisão e 98,4% é infraestrutura circundante, conforme a classificação dos autores.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

@@ -1,7 +1,7 @@
 # 20 — RepairAgent: An Autonomous, LLM-Based Agent for Program Repair
 
 **Referência:** Bouzenia et al. (2025) — RepairAgent: An Autonomous, LLM-Based Agent for Program Repair  
-**Tipo/situação na pesquisa anterior:** ICSE 2025  
+**Tipo/situação verificada:** Publicado em ICSE 2025, com revisão por pares.  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2403.17134  
 **PDF esperado:** `20 - Bouzenia et al (2025) - RepairAgent.pdf`  
 **Encontros sugeridos:** E5
@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: RepairAgent: An Autonomous, LLM-Based Agent for Program Repair. Autoria: Bouzenia, Islem, Devanbu, Premkumar, Pradel, Michael. Data da versão: 2024/03/25. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2403.17134v2
+- Edição consultada: v2 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Mon, 25 Mar 2024 19:17:43 UTC (1,154 KB); Mon, 28 Oct 2024 17:33:27 UTC (518 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2024/03/25.
+- Título conferido: RepairAgent: An Autonomous, LLM-Based Agent for Program Repair.
+- Autores conferidos: Bouzenia, Islem; Devanbu, Premkumar; Pradel, Michael.
+- Situação editorial: Publicado em veículo com revisão por pares.
+- Veículo ou referência editorial informada: ICSE 2025. Conferência da publicação em https://ieeexplore.ieee.org/abstract/document/11029914
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2403.17134
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- 164 bugs em Defects4J na avaliação relatada, dos quais 39 não haviam sido corrigidos por técnicas anteriores analisadas.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: Spec-Driven Development for Agentic Software Engineering: Harnessing Human-Agent Teamwork. Autoria: Diaz, Jessica, Gayoso, Joaquin, Cimminio, Andrea, Perez, Jorge. Data da versão: 2026/08/31. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2609.00252v1
+- Edição consultada: v1 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Mon, 31 Aug 2026 18:52:53 UTC (7,187 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2026/08/31.
+- Título conferido: Spec-Driven Development for Agentic Software Engineering: Harnessing Human-Agent Teamwork.
+- Autores conferidos: Diaz, Jessica; Gayoso, Joaquin; Cimminio, Andrea; Perez, Jorge.
+- Situação editorial: Publicação editorial pendente de confirmação.
+- Veículo ou referência editorial informada: arXiv; apenas o manuscrito foi confirmado nesta consulta.
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2609.00252
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- Nenhum resultado quantitativo explícito identificado nesta passagem do fichamento.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

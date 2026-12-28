@@ -1,7 +1,7 @@
 # 04 — ReAct: Synergizing Reasoning and Acting in Language Models
 
 **Referência:** Yao et al. (2023) — ReAct: Synergizing Reasoning and Acting in Language Models  
-**Tipo/situação na pesquisa anterior:** ICLR 2023  
+**Tipo/situação verificada:** Publicado em ICLR 2023, com revisão por pares.  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2210.03629  
 **PDF esperado:** `04 - Yao et al (2023) - ReAct.pdf`  
 **Encontros sugeridos:** E1
@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: ReAct: Synergizing Reasoning and Acting in Language Models. Autoria: Yao, Shunyu, Zhao, Jeffrey, Yu, Dian, Du, Nan, Shafran, Izhak, Narasimhan, Karthik, Cao, Yuan. Data da versão: 2022/10/06. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2210.03629v3
+- Edição consultada: v3 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Thu, 6 Oct 2022 01:00:32 UTC (538 KB); Sun, 27 Nov 2022 22:55:54 UTC (538 KB); Fri, 10 Mar 2023 01:00:17 UTC (1,256 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2022/10/06.
+- Título conferido: ReAct: Synergizing Reasoning and Acting in Language Models.
+- Autores conferidos: Yao, Shunyu; Zhao, Jeffrey; Yu, Dian; Du, Nan; Shafran, Izhak; Narasimhan, Karthik; Cao, Yuan.
+- Situação editorial: Publicado em veículo com revisão por pares.
+- Veículo ou referência editorial informada: ICLR 2023. Conferência da publicação em https://openreview.net/pdf?id=WE_vluYUL-X
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2210.03629
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- O método apresenta ganhos em seus experimentos, inclusive cerca de 34 pontos percentuais em ALFWorld e 10 em WebShop comparado às bases reportadas. Modelo de loop influente.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

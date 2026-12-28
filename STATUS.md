@@ -40,4 +40,11 @@ Não criar obrigações de ferramenta/linguagem, subpesos de nota, número míni
 - 24/12/2026 — [Plano de ensino único](PLANO_ENSINO.md) consolidado com objetivos, evidências, programa dos dez encontros, avaliação, leituras e fontes de desenho. Mantidos o calendário e os pesos definidos.
 - 23/12/2026: bibliografia, downloads informados e sínteses; estrutura de handoff gerada. Os PDFs não foram copiados neste ambiente; executar importação local conforme README.
 
-Auditoria de 28/12/2026: 36 fichamentos com metadados extraídos das fontes primárias. A situação editorial e os resultados quantitativos têm registro próprio em cada ficha.
+
+### Estado da auditoria em 28/12/2026
+
+Foram conferidos metadados e fontes de 36 fichamentos. Classificação confirmada nesta passada: 8 publicados em veículos com revisão por pares, 1 livro sem comprovação de revisão e 27 com situação editorial ainda pendente. Manuscritos no arXiv com publicação pendente estão identificados como tais. A ausência de registro no Crossref não prova ausência de publicação.
+
+A extração de números encontrou 28 fichamentos com passagens candidatas à conferência. Há liberações pontuais para dois fichamentos: o total de 124 estudos no resumo e seleção da referência 02 (PDF v2, páginas 1 e 5) e os percentuais medido e percebido no resumo da referência 32 (página 1). As outras passagens aguardam localização no original. A leitura integral e a correspondência de cada síntese a cada edição permanecem pendentes.
+
+A referência 33 passa a citar o manuscrito de junho de 2025, conservando seu ID e o nome histórico do arquivo. O PR de auditoria deve permanecer em rascunho até completar as situações editoriais e as passagens quantitativas pendentes.

@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development. Autoria: Agarwal, Shyam, He, Hao, Vasilescu, Bogdan. Data da versão: 2026/01/20. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2601.13597v2
+- Edição consultada: v2 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Tue, 20 Jan 2026 04:51:56 UTC (72 KB); Tue, 27 Jan 2026 08:14:14 UTC (72 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2026/01/20.
+- Título conferido: AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development.
+- Autores conferidos: Agarwal, Shyam; He, Hao; Vasilescu, Bogdan.
+- Situação editorial: Publicação editorial pendente de confirmação.
+- Veículo ou referência editorial informada: arXiv; apenas o manuscrito foi confirmado nesta consulta.
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2601.13597
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- A pesquisa relatou ganhos iniciais de velocidade, sobretudo com primeira ferramenta, e associações de aumento de 18% em alertas estáticos e 39% em complexidade cognitiva.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

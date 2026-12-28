@@ -1,6 +1,6 @@
 # 33 — The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers
 
-**Referência:** Cui et al. (2026) — The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers  
+**Referência:** Cui et al. (manuscrito de junho de 2025) — The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers  
 **Tipo/situação na pesquisa anterior:** Management Science 2026; conferir versão editorial  
 **Fonte primária/manuscrito:** https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf  
 **PDF esperado:** `33 - Cui et al (2026) - The Effects of Generative AI on High-Skilled Work.pdf`  
@@ -41,3 +41,11 @@ Kevin Zheyuan Cui, Mert Demirer, Sonia Jaffe, Leon Musolff, Sida Peng e Tobias S
 Fonte consultada: https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf
 
 Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+
+A ficha conserva o ID 33 e o nome histórico do arquivo para preservar os links. A versão identificada no PDF do autor é de junho de 2025, sem veículo editorial confirmado. Sua data deve ser usada ao citar esse manuscrito.
+
+### Auditoria dos resultados quantitativos
+
+- Três experimentos de campo com 4.867 desenvolvedores; medir tarefas completadas, heterogeneidade por experiência.
+- A pesquisa relatou aumento médio de 26,08% de tarefas completadas e efeitos maiores entre menos experientes.
+Resultados sem página, tabela ou figura continuam bloqueados para slides.

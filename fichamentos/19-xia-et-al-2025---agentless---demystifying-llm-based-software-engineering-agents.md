@@ -1,7 +1,7 @@
 # 19 — Agentless: Demystifying LLM-Based Software Engineering Agents
 
 **Referência:** Xia et al. (2025) — Agentless: Demystifying LLM-Based Software Engineering Agents  
-**Tipo/situação na pesquisa anterior:** FSE 2025  
+**Tipo/situação verificada:** Publicado em FSE 2025, com revisão por pares.  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2407.01489  
 **PDF esperado:** `19 - Xia et al (2025) - Agentless - Demystifying LLM-Based Software Engineering Agents.pdf`  
 **Encontros sugeridos:** E5
@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: Agentless: Demystifying LLM-based Software Engineering Agents. Autoria: Xia, Chunqiu Steven, Deng, Yinlin, Dunn, Soren, Zhang, Lingming. Data da versão: 2024/07/01. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2407.01489v2
+- Edição consultada: v2 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Mon, 1 Jul 2024 17:24:45 UTC (504 KB); Tue, 29 Oct 2024 17:29:27 UTC (653 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2024/07/01.
+- Título conferido: Agentless: Demystifying LLM-based Software Engineering Agents.
+- Autores conferidos: Xia, Chunqiu Steven; Deng, Yinlin; Dunn, Soren; Zhang, Lingming.
+- Situação editorial: Publicado em veículo com revisão por pares.
+- Veículo ou referência editorial informada: FSE 2025. Conferência da publicação em https://conf.researchr.org/details/fse-2025/fse-2025-research-papers/85/Demystifying-LLM-based-Software-Engineering-Agents
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2407.01489
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- 96/300 (32%) em recorte SWE-bench Lite, custo médio de aproximadamente US$ 0,70 na avaliação original; documenta problemas no benchmark.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

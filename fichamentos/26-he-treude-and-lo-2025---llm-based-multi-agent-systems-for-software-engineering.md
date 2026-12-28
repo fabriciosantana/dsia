@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: LLM-Based Multi-Agent Systems for Software Engineering: Literature Review, Vision and the Road Ahead. Autoria: He, Junda, Treude, Christoph, Lo, David. Data da versão: 2024/04/07. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2404.04834v4
+- Edição consultada: v4 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Sun, 7 Apr 2024 07:05:40 UTC (36 KB); Mon, 7 Oct 2024 10:28:25 UTC (69 KB); Fri, 20 Dec 2024 06:01:33 UTC (1,093 KB); Fri, 18 Jul 2025 05:02:11 UTC (1,095 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2024/04/07.
+- Título conferido: LLM-Based Multi-Agent Systems for Software Engineering: Literature Review, Vision and the Road Ahead.
+- Autores conferidos: He, Junda; Treude, Christoph; Lo, David.
+- Situação editorial: Publicação editorial pendente de confirmação.
+- Veículo ou referência editorial informada: arXiv; apenas o manuscrito foi confirmado nesta consulta.
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2404.04834
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- Nenhum resultado quantitativo explícito identificado nesta passagem do fichamento.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

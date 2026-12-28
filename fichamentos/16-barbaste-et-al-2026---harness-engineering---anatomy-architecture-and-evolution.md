@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents -- A Source-Code Study of Eleven Systems. Autoria: Barbaste, Paul, Darrigol, Tristan, Vu, Germain, Wiltberger, Tom. Data da versão: 2026/07/15. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2609.00006v1
+- Edição consultada: v1 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Wed, 15 Jul 2026 10:33:30 UTC (116 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2026/07/15.
+- Título conferido: Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents -- A Source-Code Study of Eleven Systems.
+- Autores conferidos: Barbaste, Paul; Darrigol, Tristan; Vu, Germain; Wiltberger, Tom.
+- Situação editorial: Publicação editorial pendente de confirmação.
+- Veículo ou referência editorial informada: arXiv; apenas o manuscrito foi confirmado nesta consulta.
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2609.00006
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- Estudo de 11 sistemas; relata 29 padrões e 18 recomendações. Taxonomia útil para projeto e comparação.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

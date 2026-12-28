@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: Agentic Software Engineering: Foundational Pillars and a Research Roadmap. Autoria: Hassan, Ahmed E., Li, Hao, Lin, Dayi, Adams, Bram, Chen, Tse-Hsun, Kashiwa, Yutaro, Qiu, Dong. Data da versão: 2025/09/07. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2509.06216v4
+- Edição consultada: v4 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Sun, 7 Sep 2025 21:40:10 UTC (1,512 KB); Tue, 23 Sep 2025 01:01:15 UTC (1,512 KB); Wed, 24 Jun 2026 17:45:50 UTC (1,511 KB); Mon, 2 Nov 2026 01:32:55 UTC (1,523 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2025/09/07.
+- Título conferido: Agentic Software Engineering: Foundational Pillars and a Research Roadmap.
+- Autores conferidos: Hassan, Ahmed E.; Li, Hao; Lin, Dayi; Adams, Bram; Chen, Tse-Hsun; Kashiwa, Yutaro; Qiu, Dong.
+- Situação editorial: Publicação editorial pendente de confirmação.
+- Veículo ou referência editorial informada: arXiv; apenas o manuscrito foi confirmado nesta consulta.
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2509.06216
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- Nenhum resultado quantitativo explícito identificado nesta passagem do fichamento.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: The Software Engineering Factory: Engineering Accountability and Control in the Age of Abundant Code. Autoria: Hassan, Ahmed E., Chen, Zhe, Mohamed, Amr E., Gallaba, Keheliya, German, Daniel, Kadous, Waleed, Oliva, Gustavo A., Shayanfar, Radin, Stack, Paul, Zhang, Haoxiang. Data da versão: 2026/09/11. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2611.21623v1
+- Edição consultada: v1 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Fri, 11 Sep 2026 08:54:59 UTC (15,811 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2026/09/11.
+- Título conferido: The Software Engineering Factory: Engineering Accountability and Control in the Age of Abundant Code.
+- Autores conferidos: Hassan, Ahmed E.; Chen, Zhe; Mohamed, Amr E.; Gallaba, Keheliya; German, Daniel; Kadous, Waleed; Oliva, Gustavo A.; Shayanfar, Radin; Stack, Paul; Zhang, Haoxiang.
+- Situação editorial: Publicação editorial pendente de confirmação.
+- Veículo ou referência editorial informada: arXiv; apenas o manuscrito foi confirmado nesta consulta.
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2611.21623
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- Dez princípios extraídos de três implementações. Comparação relatada de execução única com factory: 19,8% versus 52,9% de testes aprovados e 8 versus 27 soluções completas, sob condições específicas.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

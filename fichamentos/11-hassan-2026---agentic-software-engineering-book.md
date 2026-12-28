@@ -41,3 +41,8 @@ Ahmed E. Hassan. Agentic Software Engineering. Livro digital, copyright 2026 con
 Fonte consultada: https://agenticse-book.github.io/pdf/AgenticSE_Book.pdf
 
 Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+
+### Auditoria dos resultados quantitativos
+
+- Livro em evolução (cerca de 417 páginas na versão consultada); não é artigo empírico nem manual normativo.
+Resultados sem página, tabela ou figura continuam bloqueados para slides.

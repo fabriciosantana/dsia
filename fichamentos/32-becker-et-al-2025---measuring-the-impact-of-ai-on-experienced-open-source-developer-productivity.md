@@ -36,8 +36,22 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity. Autoria: Becker, Joel, Rush, Nate, Barnes, Elizabeth, Rein, David. Data da versão: 2025/07/12. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2507.09089v2
+- Edição consultada: v2 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Sat, 12 Jul 2025 00:16:33 UTC (15,206 KB); Fri, 25 Jul 2025 00:43:07 UTC (5,596 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2025/07/12.
+- Título conferido: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity.
+- Autores conferidos: Becker, Joel; Rush, Nate; Barnes, Elizabeth; Rein, David.
+- Situação editorial: Publicação editorial pendente de confirmação.
+- Veículo ou referência editorial informada: arXiv; apenas o manuscrito foi confirmado nesta consulta.
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2507.09089
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- Ensaio randomizado: 16 desenvolvedores, 246 tarefas familiares em projetos open source maduros; comparação de tempo e percepção.
+- Participantes previram redução de tempo de 24%, perceberam redução de 20%, mas tarefas com IA levaram 19% mais tempo, nas condições do início de 2025.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.
+
+Conferência pontual no PDF arXiv consultado, página 1 (resumo): o estudo reporta aumento de 19% no tempo e percepção posterior de redução de 20%. O uso deve indicar a amostra e o período daquele experimento. Os demais números exigem sua própria localização.

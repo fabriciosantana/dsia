@@ -36,8 +36,20 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?. Autoria: Deng, Xiang, Da, Jeff, Pan, Edwin, He, Yannis Yiming, Ide, Charles, Garg, Kanak, Lauffer, Niklas, Park, Andrew, Pasari, Nitin, Rane, Chetan, Sampath, Karmini, Krishnan, Maya, Kundurthy, Srivatsa, Hendryx, Sean, Wang, Zifan, Bharadwaj, Vijay, Holm, Jeff, Aluri, Raja, Zhang, Chen Bo Calvin, Jacobson, Noah, Liu, Bing, Kenstler, Brad. Data da versão: 2025/09/21. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2509.16941v2
+- Edição consultada: v2 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Sun, 21 Sep 2025 06:28:17 UTC (2,099 KB); Fri, 14 Nov 2025 22:00:03 UTC (1,390 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2025/09/21.
+- Título conferido: SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?.
+- Autores conferidos: Deng, Xiang; Da, Jeff; Pan, Edwin; He, Yannis Yiming; Ide, Charles; Garg, Kanak; Lauffer, Niklas; Park, Andrew; Pasari, Nitin; Rane, Chetan; Sampath, Karmini; Krishnan, Maya; Kundurthy, Srivatsa; Hendryx, Sean; Wang, Zifan; Bharadwaj, Vijay; Holm, Jeff; Aluri, Raja; Zhang, Chen Bo Calvin; Jacobson, Noah; Liu, Bing; Kenstler, Brad.
+- Situação editorial: Publicação editorial pendente de confirmação.
+- Veículo ou referência editorial informada: arXiv; apenas o manuscrito foi confirmado nesta consulta.
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2509.16941
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- 1.865 tarefas em 41 repositórios, incluindo conjuntos públicos, reservados e comerciais; tarefas longas e multi-arquivo.
+- Resultados históricos na pesquisa indicaram cerca de 23% para modelos de fronteira no Pro frente a mais de 70% no Verified em configurações comparadas.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

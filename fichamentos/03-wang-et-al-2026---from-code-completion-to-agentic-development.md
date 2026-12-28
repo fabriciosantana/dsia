@@ -41,3 +41,10 @@ From Code Completion to Agentic Development: A Survey of AI Coding Agents, Ecosy
 Fonte consultada: https://doi.org/10.1007/s41019-026-00371-9
 
 Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+
+Registro editorial confirmado no periódico. A política de revisão por pares deve ser conferida antes de classificá-lo como revisado.
+
+### Auditoria dos resultados quantitativos
+
+Nenhum resultado quantitativo explícito identificado nesta passagem.
+Resultados sem página, tabela ou figura continuam bloqueados para slides.

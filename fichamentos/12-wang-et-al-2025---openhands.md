@@ -1,7 +1,7 @@
 # 12 — OpenHands
 
 **Referência:** Wang et al. (2025) — OpenHands  
-**Tipo/situação na pesquisa anterior:** ICLR 2025  
+**Tipo/situação verificada:** Publicado em ICLR 2025, com revisão por pares.  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2407.16741  
 **PDF esperado:** `12 - Wang et al (2025) - OpenHands.pdf`  
 **Encontros sugeridos:** E1, E4, E7
@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: OpenHands: An Open Platform for AI Software Developers as Generalist Agents. Autoria: Wang, Xingyao, Li, Boxuan, Song, Yufan, Xu, Frank F., Tang, Xiangru, Zhuge, Mingchen, Pan, Jiayi, Song, Yueqi, Li, Bowen, Singh, Jaskirat, Tran, Hoang H., Li, Fuqiang, Ma, Ren, Zheng, Mingzhang, Qian, Bill, Shao, Yanjun, Muennighoff, Niklas, Zhang, Yizhe, Hui, Binyuan, Lin, Junyang, Brennan, Robert, Peng, Hao, Ji, Heng, Neubig, Graham. Data da versão: 2024/07/23. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2407.16741v3
+- Edição consultada: v3 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Tue, 23 Jul 2024 17:50:43 UTC (3,147 KB); Fri, 4 Oct 2024 14:54:08 UTC (4,594 KB); Fri, 18 Apr 2025 18:14:31 UTC (2,510 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2024/07/23.
+- Título conferido: OpenHands: An Open Platform for AI Software Developers as Generalist Agents.
+- Autores conferidos: Wang, Xingyao; Li, Boxuan; Song, Yufan; Xu, Frank F.; Tang, Xiangru; Zhuge, Mingchen; Pan, Jiayi; Song, Yueqi; Li, Bowen; Singh, Jaskirat; Tran, Hoang H.; Li, Fuqiang; Ma, Ren; Zheng, Mingzhang; Qian, Bill; Shao, Yanjun; Muennighoff, Niklas; Zhang, Yizhe; Hui, Binyuan; Lin, Junyang; Brennan, Robert; Peng, Hao; Ji, Heng; Neubig, Graham.
+- Situação editorial: Publicado em veículo com revisão por pares.
+- Veículo ou referência editorial informada: ICLR 2025. Conferência da publicação em https://openreview.net/pdf/95990590797cff8b93c33af989ecf4ac58bde9bb.pdf
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2407.16741
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- Plataforma MIT, testada em 15 tarefas/benchmarks na pesquisa; reduz barreira para experimentar arquiteturas agentic.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

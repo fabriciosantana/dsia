@@ -1,7 +1,7 @@
 # 13 — Lost in the Middle: How Language Models Use Long Contexts
 
 **Referência:** Liu et al. (2024) — Lost in the Middle: How Language Models Use Long Contexts  
-**Tipo/situação na pesquisa anterior:** TACL 2024  
+**Tipo/situação verificada:** Publicado em TACL 2024, com revisão por pares.  
 **Fonte primária/manuscrito:** https://aclanthology.org/2024.tacl-1.9/  
 **PDF esperado:** `13 - Liu et al (2024) - Lost in the Middle.pdf`  
 **Encontros sugeridos:** E2
@@ -41,3 +41,8 @@ Metadados da fonte consultada: Lost in the Middle: How Language Models Use Long 
 Fonte consultada: https://aclanthology.org/2024.tacl-1.9/
 
 Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+
+### Auditoria dos resultados quantitativos
+
+Nenhum resultado quantitativo explícito identificado nesta passagem.
+Resultados sem página, tabela ou figura continuam bloqueados para slides.

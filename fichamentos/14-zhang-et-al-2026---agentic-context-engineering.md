@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models. Autoria: Zhang, Qizheng, Hu, Changran, Upasani, Shubhangi, Ma, Boyuan, Hong, Fenglu, Kamanuru, Vamsidhar, Rainton, Jay, Wu, Chen, Ji, Mengmeng, Li, Hanchen, Thakker, Urmish, Zou, James, Olukotun, Kunle. Data da versão: 2025/10/06. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2510.04618v3
+- Edição consultada: v3 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Mon, 6 Oct 2025 09:30:18 UTC (2,400 KB); Thu, 29 Jan 2026 19:22:36 UTC (2,396 KB); Sun, 29 Mar 2026 09:18:02 UTC (2,419 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2025/10/06.
+- Título conferido: Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models.
+- Autores conferidos: Zhang, Qizheng; Hu, Changran; Upasani, Shubhangi; Ma, Boyuan; Hong, Fenglu; Kamanuru, Vamsidhar; Rainton, Jay; Wu, Chen; Ji, Mengmeng; Li, Hanchen; Thakker, Urmish; Zou, James; Olukotun, Kunle.
+- Situação editorial: Publicação editorial pendente de confirmação.
+- Veículo ou referência editorial informada: arXiv; apenas o manuscrito foi confirmado nesta consulta.
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2510.04618
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- Ganhos relatados de aproximadamente 10,6% em tarefas de agentes e 8,6% em finanças nos experimentos, além de redução de custos de adaptação.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

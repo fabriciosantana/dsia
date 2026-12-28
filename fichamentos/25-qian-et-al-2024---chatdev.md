@@ -1,7 +1,7 @@
 # 25 — ChatDev: Communicative Agents for Software Development
 
 **Referência:** Qian et al. (2024) — ChatDev: Communicative Agents for Software Development  
-**Tipo/situação na pesquisa anterior:** ACL 2024  
+**Tipo/situação verificada:** Publicado em ACL 2024, com revisão por pares.  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2307.07924  
 **PDF esperado:** `25 - Qian et al (2024) - ChatDev.pdf`  
 **Encontros sugeridos:** E7
@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: ChatDev: Communicative Agents for Software Development. Autoria: Qian, Chen, Liu, Wei, Liu, Hongzhang, Chen, Nuo, Dang, Yufan, Li, Jiahao, Yang, Cheng, Chen, Weize, Su, Yusheng, Cong, Xin, Xu, Juyuan, Li, Dahai, Liu, Zhiyuan, Sun, Maosong. Data da versão: 2023/07/16. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2307.07924v5
+- Edição consultada: v5 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Sun, 16 Jul 2023 02:11:34 UTC (12,275 KB); Tue, 18 Jul 2023 09:51:21 UTC (12,275 KB); Mon, 28 Aug 2023 08:38:38 UTC (12,275 KB); Tue, 19 Dec 2023 12:56:13 UTC (13,383 KB); Wed, 5 Jun 2024 13:23:49 UTC (2,809 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2023/07/16.
+- Título conferido: ChatDev: Communicative Agents for Software Development.
+- Autores conferidos: Qian, Chen; Liu, Wei; Liu, Hongzhang; Chen, Nuo; Dang, Yufan; Li, Jiahao; Yang, Cheng; Chen, Weize; Su, Yusheng; Cong, Xin; Xu, Juyuan; Li, Dahai; Liu, Zhiyuan; Sun, Maosong.
+- Situação editorial: Publicado em veículo com revisão por pares.
+- Veículo ou referência editorial informada: ACL 2024. Conferência da publicação em https://aclanthology.org/2024.acl-long.810/
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2307.07924
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- Nenhum resultado quantitativo explícito identificado nesta passagem do fichamento.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

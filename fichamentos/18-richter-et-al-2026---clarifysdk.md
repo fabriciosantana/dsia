@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions. Autoria: Richter, Cedric, Shakya, Joshana, Akli, Amal, Wu, Jie JW, Papadakis, Mike. Data da versão: 2026/12/02. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2612.04314v1
+- Edição consultada: v1 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Wed, 2 Dec 2026 18:42:04 UTC (134 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2026/12/02.
+- Título conferido: ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions.
+- Autores conferidos: Richter, Cedric; Shakya, Joshana; Akli, Amal; Wu, Jie JW; Papadakis, Mike.
+- Situação editorial: Publicação editorial pendente de confirmação.
+- Veículo ou referência editorial informada: arXiv; apenas o manuscrito foi confirmado nesta consulta.
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2612.04314
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- 206 tarefas novas e 1.414 variantes reportadas; avaliação não apenas funcional, mas também de interação.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.

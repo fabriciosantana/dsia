@@ -36,8 +36,19 @@ Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os ori
 
 ## Verificação em 28/12/2026
 
-Metadados da fonte consultada: Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?. Autoria: Gloaguen, Thibaud, Mündler-Sasahara, Niels, Müller, Mark Niklas, Raychev, Veselin, Vechev, Martin. Data da versão: 2026/02/12. Veículo ou situação: Manuscrito no arXiv. Publicação editorial pendente de confirmação.
+- Fonte primária consultada: https://arxiv.org/abs/2602.11988v3
+- Edição consultada: v3 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Thu, 12 Feb 2026 14:15:22 UTC (2,264 KB); Tue, 23 Jun 2026 20:26:50 UTC (2,891 KB); Tue, 29 Sep 2026 14:58:01 UTC (2,877 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2026/02/12.
+- Título conferido: Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?.
+- Autores conferidos: Gloaguen, Thibaud; Mündler-Sasahara, Niels; Müller, Mark Niklas; Raychev, Veselin; Vechev, Martin.
+- Situação editorial: Publicação editorial pendente de confirmação.
+- Veículo ou referência editorial informada: arXiv; apenas o manuscrito foi confirmado nesta consulta.
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
 
-Fonte consultada: https://arxiv.org/abs/2602.11988
+### Auditoria dos resultados quantitativos
 
-Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+- O estudo não encontrou ganho generalizado; relatou aumento médio superior a 20% no custo de inferência em suas condições.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.
