@@ -1,3 +1,5 @@
+import argparse
+import sys
 import inspect
 import json
 import os
@@ -25,8 +27,20 @@ YOU_COLOR = "\u001b[94m"
 ASSISTANT_COLOR = "\u001b[93m"
 RESET_COLOR = "\u001b[0m"
 
+SAFE_MODE = False
+MAX_ROUNDS = 20
+
 def resolve_abs_path(path_str: str) -> Path:
     path = Path(path_str).expanduser()
+    if SAFE_MODE:
+        root = Path.cwd().resolve()
+        path = path.resolve()
+        if not path.is_relative_to(root):
+            raise PermissionError("Caminho fora da pasta autorizada.")
+        for part in path.relative_to(root).parts:
+            if part.startswith(".") or part.lower().endswith((".pem", ".key")):
+                raise PermissionError("Caminho protegido.")
+        return path
     if not path.is_absolute():
         path = (Path.cwd() / path).resolve()
     return path
@@ -73,6 +87,8 @@ def edit_file_tool(path: str, old_str: str, new_str: str) -> Dict[str, Any]:
     :return: A dictionary with the path to the file and the action taken.
     """
     full_path = resolve_abs_path(path)
+    if SAFE_MODE and input(f"Gravar em {full_path}? [s/N] ").strip().lower() != "s":
+        return {"action": "denied"}
     p = Path(full_path)
     if old_str == "":
         p.write_text(new_str, encoding="utf-8")
@@ -158,7 +174,9 @@ def run_coding_agent_loop():
             "role": "user",
             "content": user_msg.strip()
         })
-        while True:
+        rounds = 0
+        while not SAFE_MODE or rounds < MAX_ROUNDS:
+            rounds += 1
             assistant_resp = execute_llm_call(conversation)
             tool_invocations = extract_tool_invocations(assistant_resp)
             if not tool_invocations:
@@ -174,6 +192,8 @@ def run_coding_agent_loop():
                 "content": assistant_resp
             })
             for name, args in tool_invocations:
+                if SAFE_MODE:
+                    print("Ferramenta solicitada:", name if name in TOOL_REGISTRY else "desconhecida", file=sys.stderr)
                 tool = TOOL_REGISTRY[name]
                 resp = []
                 if name == "read_file":
@@ -182,6 +202,8 @@ def run_coding_agent_loop():
                     resp = tool(args.get("path", "."))
                 elif name == "edit_file":
                     resp = tool(args.get("path", "."), args.get("old_str", ""), args.get("new_str", ""))
+                if SAFE_MODE:
+                    print("Resultado:", resp.get("action", "concluída"), file=sys.stderr)
                 conversation.append({
                     "role": "user",
                     "content": f"tool_result({json.dumps(resp)})"
@@ -189,5 +211,11 @@ def run_coding_agent_loop():
             
 
 
+        else:
+            print("Limite de rodadas atingido.")
+
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--safe", action="store_true", help="Ativar controles de execução")
+    SAFE_MODE = parser.parse_args().safe
     run_coding_agent_loop()

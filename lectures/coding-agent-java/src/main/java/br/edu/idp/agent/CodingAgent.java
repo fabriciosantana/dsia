@@ -13,7 +13,14 @@ final class CodingAgent {
     private final Map<String, Tool> tools = new LinkedHashMap<>();
     private final List<Message> history = new ArrayList<>();
 
+    private final int maxRounds;
+
     CodingAgent(LanguageModel model, List<Tool> available) {
+        this(model, available, 0);
+    }
+
+    CodingAgent(LanguageModel model, List<Tool> available, int maxRounds) {
+        this.maxRounds = maxRounds;
         this.model = model;
         var prompt = new StringBuilder("""
                 You are a helpful coding assistant.
@@ -31,7 +38,7 @@ final class CodingAgent {
 
     void runTurn(String input, Consumer<String> display) throws IOException, InterruptedException {
         history.add(new Message("user", input.strip()));
-        while (true) {
+        for (int round = 0; maxRounds == 0 || round < maxRounds; round++) {
             String reply = model.respond(List.copyOf(history));
             var calls = ToolCall.parse(reply);
             String message = calls.isEmpty() ? reply : calls.stream()
@@ -45,11 +52,15 @@ final class CodingAgent {
                 history.add(new Message("user", "tool_result(" + result + ")"));
             }
         }
+        display.accept("Limite de rodadas atingido.");
     }
 
     private Map<String, ?> execute(ToolCall call) throws IOException {
         Tool tool = tools.get(call.name());
         if (tool == null) throw new IOException("Ferramenta desconhecida " + call.name());
-        return tool.action().execute(call);
+        if (maxRounds > 0) System.err.println("Ferramenta solicitada: " + tool.name());
+        var result = tool.action().execute(call);
+        if (maxRounds > 0) System.err.println("Resultado: " + (result.containsKey("action") ? result.get("action") : "concluída"));
+        return result;
     }
 }

@@ -89,4 +89,6 @@ FileTools ..> Tool : cria
 Tool --> "1" Action
 Action ..> ToolCall : recebe
 FileTools ..> Action : vincula métodos
+note bottom of FileTools : Modo --safe verifica caminhos e pede aprovação.
+note bottom of CodingAgent : Modo --safe limita cada turno a 20 rodadas.
 @enduml

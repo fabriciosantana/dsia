@@ -7,7 +7,16 @@ import java.util.*;
 final class FileTools {
     private final Path workingDirectory;
 
+    private final boolean safe;
+    private final java.util.function.Predicate<Path> approve;
+
     FileTools(Path workingDirectory) {
+        this(workingDirectory, false, path -> true);
+    }
+
+    FileTools(Path workingDirectory, boolean safe, java.util.function.Predicate<Path> approve) {
+        this.safe = safe;
+        this.approve = approve;
         this.workingDirectory = workingDirectory.toAbsolutePath();
     }
 
@@ -23,6 +32,20 @@ final class FileTools {
             name = System.getProperty("user.home") + name.substring(1);
         }
         Path path = Path.of(name);
+        if (safe) {
+            Path root = workingDirectory.toRealPath();
+            Path candidate = root.resolve(path).normalize();
+            if (!candidate.startsWith(root)) throw new IOException("Caminho fora da pasta autorizada.");
+            Path current = root;
+            for (Path part : root.relativize(candidate)) {
+                current = current.resolve(part);
+                String component = part.toString().toLowerCase(Locale.ROOT);
+                if (Files.isSymbolicLink(current) || component.startsWith(".")
+                        || component.endsWith(".pem") || component.endsWith(".key"))
+                    throw new IOException("Caminho protegido.");
+            }
+            return candidate;
+        }
         if (path.isAbsolute()) return path;
         return workingDirectory.resolve(path).toFile().getCanonicalFile().toPath();
     }
@@ -52,6 +75,7 @@ final class FileTools {
             if (index < 0) return Map.of("path", path.toString(), "action", "old_str not found");
             replacement = original.substring(0, index) + replacement + original.substring(index + old.length());
         }
+        if (safe && !approve.test(path)) return Map.of("action", "denied");
         Files.writeString(path, replacement);
         return Map.of("path", path.toString(), "action", old.isEmpty() ? "created_file" : "edited");
     }
