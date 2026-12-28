@@ -1,0 +1,13 @@
+[project]
+name = "coding-agent-python"
+version = "0.1.0"
+description = "Agente de código didático em Python com a API Responses da OpenAI e ferramentas locais de arquivos."
+readme = "README.md"
+requires-python = ">=3.10,<4.0"
+dependencies = [
+    "openai>=1.99.9,<3",
+    "python-dotenv>=1.0,<2",
+]
+
+[tool.poetry]
+package-mode = false

@@ -1,42 +1,46 @@
-# Desenvolvimento de software baseado em agentes de IA
+# DSIA — Desenvolvimento de Software Orientado a Agentes de IA
 
-Este repositório reúne conteúdos, materiais, tarefas e referências para a
-disciplina de desenvolvimento de software baseado em agentes de IA. A
-disciplina explora como pessoas e agentes colaboram nas etapas do ciclo de vida
-de software, mantendo a responsabilidade humana pelas decisões e pelos
-resultados.
+Pacote de transferência de contexto (context handoff) do projeto [IDP] DSIA, consolidado em 23/12/2026. Destina-se ao professor Fabrício Santana e a agentes de apoio à preparação da disciplina. Não é ainda o material oficial entregue aos alunos.
 
-## Objetivos
+## Comece aqui
 
-- Compreender as capacidades e limitações de agentes de programação.
-- Especificar requisitos e fornecer contexto para orientar o trabalho dos agentes.
-- Planejar, implementar, testar e revisar software com apoio de agentes de IA.
-- Avaliar a qualidade, a segurança e a manutenção dos resultados produzidos.
+1. Extraia este ZIP em uma pasta permanente (por exemplo, `D:\Users\ffsant\Documents\DSIA`).
+2. Abra o terminal PowerShell na pasta extraída, onde está este README.
+3. Para copiar os PDFs já baixados, execute:
 
-## Temas de estudo
+```powershell
+powershell -NoProfile -ExecutionPolicy RemoteSigned -File ".\scripts\importar_referencias.ps1" -Origem "D:\Users\ffsant\Downloads\DSIA - Referencias academicas"
+```
 
-- Fundamentos de modelos de linguagem e agentes de programação.
-- Requisitos, especificações, contexto e decomposição de tarefas.
-- Exploração de código, implementação e uso de ferramentas por agentes.
-- Testes, depuração, revisão de código e integração contínua.
-- Segurança, privacidade, limitações e supervisão humana.
-- Aplicação de agentes ao ciclo de vida e à evolução de software.
+   O script apenas copia os arquivos esperados, não altera os originais, não substitui arquivos existentes e gera um relatório de importação. Se os PDFs estiverem em outro lugar, ajuste a origem. Se algum estiver ausente e você quiser baixá-lo novamente, consulte `referencias/README.md`.
+4. Abra a pasta extraída como projeto no Codex. Inicie uma conversa colando o conteúdo de `PROMPT_INICIAL.md`. O Codex utiliza `AGENTS.md` como instrução local.
+5. Use Git para versionar instruções, decisões e artefatos autorais; por padrão, os PDFs locais não serão incluídos no Git. Se desejar, execute `git init`, revise `git status` e faça o primeiro commit manualmente.
 
-## Atividades sugeridas
+## Mapa do projeto
 
-1. Investigar um repositório existente com apoio de um agente e registrar os
-   componentes relevantes.
-2. Elaborar uma especificação e dividi-la em tarefas verificáveis.
-3. Implementar uma mudança com apoio de um agente, revisar o código e executar
-   testes apropriados.
-4. Documentar o uso do agente, as decisões humanas, os resultados e as limitações
-   observadas.
+| Arquivo ou pasta | Função |
+|---|---|
+| AGENTS.md | Instruções permanentes do professor |
+| PROJECT_CONTEXT.md | Contexto consolidado, decisões e tese |
+| PLANO_ENSINO.md | Currículo, cronograma, metodologia e avaliação |
+| STATUS.md | Trabalho concluído, pendências e próximos passos |
+| REFERENCIAS.md | Catálogo numerado, links, temas e associação curricular |
+| fichamentos/ | 36 fichamentos individuais; síntese bibliográfica preliminar |
+| referencias/ | PDFs acadêmicos locais e instruções de importação |
+| aulas/ | Roteiros e slides a desenvolver |
+| laboratorios/ | Atividades e entregáveis a desenvolver |
+| avaliacoes/ | Rubricas e instrumentos a desenvolver |
+| scripts/ | Importação local e downloader original |
+| PROMPT_INICIAL.md | Mensagem inicial para o Codex |
 
-Não compartilhe credenciais, dados pessoais ou informações confidenciais com
-ferramentas de IA. Revise e valide os resultados antes de utilizá-los.
+## Natureza e limites
 
-## Referências
+- Este pacote contém uma reconstrução estruturada do contexto relevante da conversa, não uma exportação literal de todo o histórico.
+- Inclui os 36 registros bibliográficos recomendados (35 artigos/preprints e um livro) e seus fichamentos preliminares, com referências primárias quando disponíveis. Os PDFs não estão embutidos; a execução anterior do downloader informou 36 downloads bem-sucedidos, mas os arquivos não foram acessíveis no ambiente de montagem.
+- Os fichamentos são paráfrases da pesquisa anterior, que utilizou originais disponíveis online, resumos e seções selecionadas. Não certificam leitura integral dos 36 PDFs nem citações textuais. Se houver divergência, a versão local do artigo prevalece após verificação.
+- Datas, temas e avaliação abaixo vêm das instruções já fornecidas. Sugestões didáticas, ordem de leitura e estrutura de arquivos são propostas de trabalho; não representam aprovação institucional adicional.
+- Não há dados pessoais ou materiais de outros projetos, e nenhum conteúdo protegido dos cursos pagos foi reproduzido.
 
-- [The Modern Software Developer](https://themodernsoftware.dev/)
-- [AI Coding Crash Course — AI Hero](https://www.aihero.dev/workshops/ai-coding-crash-course)
-- [AI SDLC: The AI-Native Software Engineer in the Agentic Era — Udemy](https://www.udemy.com/course/ai-sdlc-the-ai-native-software-engineer-in-the-agentic-era/)
+## Manutenção
+
+Ao concluir uma atividade, revise STATUS.md. Registre decisões duráveis no arquivo responsável (não duplique tudo em AGENTS.md). Mantenha o ID numérico de cada referência e cite-o nos materiais enquanto valida a bibliografia final. Não afirme que um artigo comprova uma tese sem examinar seu método, seu contexto e seus limites.

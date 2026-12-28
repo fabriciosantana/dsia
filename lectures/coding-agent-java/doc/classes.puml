@@ -1,0 +1,92 @@
+@startuml
+title Coding Agent em Java 25  •  Diagrama de classes
+skinparam shadowing false
+skinparam defaultFontName SansSerif
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #415976
+skinparam classBorderColor #375474
+skinparam classBackgroundColor #F1F6FC
+skinparam nodesep 38
+skinparam ranksep 48
+hide empty members
+hide circle
+class Main {
+  +{static} main(args : String[]) : void
+}
+enum ModelProvider {
+  OPENAI
+  OLLAMA
+  --
+  ~{static} select(args : String[]) : ModelProvider
+  ~create(env : Map<String, String>) : LanguageModel
+}
+class CodingAgent #CDEFE8 {
+  -model : LanguageModel
+  -history : List<Message>
+  -tools : Map<String, Tool>
+  ~CodingAgent(model : LanguageModel, available : List<Tool>)
+  ~runTurn(input : String, display : Consumer<String>) : void
+  -execute(call : ToolCall) : Map<String, ?>
+}
+interface LanguageModel <<interface>> #DDE9FF {
+  +respond(history : List<Message>) : String
+}
+class "LanguageModel.Message" as Message <<record>> {
+  role : String
+  content : String
+}
+class OpenAiClient {
+  -model : String
+  -apiKey : String
+  +respond(history : List<Message>) : String
+  ~{static} outputText(body : String) : String
+}
+class OllamaClient {
+  -model : String
+  -endpoint : URI
+  +respond(history : List<Message>) : String
+}
+class "OllamaClient.ChatResponse" as ChatResponse <<record>> {
+  message : Message
+  error : String
+}
+class Tool <<record>> #FFF1D6 {
+  name : String
+  description : String
+  action : Action
+}
+interface "Tool.Action" as Action <<interface>> #FFF1D6 {
+  +execute(call : ToolCall) : Map<String, ?>
+}
+class ToolCall <<record>> #FFF1D6 {
+  name : String
+  arguments : JsonObject
+  ~{static} parse(response : String) : List<ToolCall>
+  ~protocolLine() : String
+  ~argument(key : String, fallback : String) : String
+}
+class FileTools #FFF1D6 {
+  -workingDirectory : Path
+  ~tools() : List<Tool>
+  -resolve(name : String) : Path
+  -read(call : ToolCall) : Map<String, ?>
+  -list(call : ToolCall) : Map<String, ?>
+  -edit(call : ToolCall) : Map<String, ?>
+}
+Main ..> ModelProvider : seleciona
+Main ..> CodingAgent : cria
+Main ..> FileTools : cria
+ModelProvider ..> OpenAiClient : cria
+ModelProvider ..> OllamaClient : cria
+CodingAgent --> "1" LanguageModel : consulta
+CodingAgent --> "1..*" Message : histórico
+CodingAgent --> "0..*" Tool : registro
+CodingAgent ..> ToolCall : interpreta
+LanguageModel <|-- OpenAiClient
+LanguageModel <|-- OllamaClient
+OllamaClient ..> ChatResponse : desserializa
+FileTools ..> Tool : cria
+Tool --> "1" Action
+Action ..> ToolCall : recebe
+FileTools ..> Action : vincula métodos
+@enduml
