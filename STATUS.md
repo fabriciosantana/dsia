@@ -40,4 +40,4 @@ Não criar obrigações de ferramenta/linguagem, subpesos de nota, número míni
 - 24/12/2026 — [Plano de ensino único](PLANO_ENSINO.md) consolidado com objetivos, evidências, programa dos dez encontros, avaliação, leituras e fontes de desenho. Mantidos o calendário e os pesos definidos.
 - 23/12/2026: bibliografia, downloads informados e sínteses; estrutura de handoff gerada. Os PDFs não foram copiados neste ambiente; executar importação local conforme README.
 
-28/12/2026 — Três rubricas propostas em avaliacoes/, com quatro níveis, matriz diária e decisões docentes pendentes.
+- 28/12/2026 — [Rubricas propostas](avaliacoes/README.md), com cumulatividade, dez competências, matriz diária, agregação proposta e decisões docentes pendentes.

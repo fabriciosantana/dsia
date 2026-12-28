@@ -1,6 +1,6 @@
 # Exercícios e participação — 20%
 
-Proposta para aprovação docente. Registre o nível e cite uma evidência por critério. A conversão em nota e eventuais subpesos aguardam decisão do professor.
+Proposta para aprovação docente. Registre o nível e cite uma evidência por critério. A conversão em nota e eventuais subpesos aguardam decisão do professor. O nível Avançado pressupõe o cumprimento integral do nível Atingido e acrescenta o descritor da última coluna.
 
 | Critério e evidência | Inicial | Em desenvolvimento | Atingido | Avançado |
 |---|---|---|---|---|

@@ -1,3 +1,9 @@
 # Avaliações
 
-Pasta reservada às rubricas do projeto final (50%), artefatos de laboratório (30%) e exercícios/participação (20%). Subpesos e critérios detalhados aguardam desenvolvimento e aprovação. Não confundir resultado gerado pelo agente com competência demonstrada na defesa.
+As rubricas abaixo são propostas para aprovação do professor.
+
+- [Projeto final, 50%](rubrica-projeto-final.md) — produto, processo e defesa individual.
+- [Laboratórios, 30%](rubricas-laboratorios.md) — dez marcos diários, matriz de competências e proposta de agregação.
+- [Exercícios e participação, 20%](rubrica-exercicios-participacao.md) — revisão entre pares, experimentos e retrospectivas.
+
+Em todas as rubricas, Avançado exige os requisitos de Atingido. Cada parecer deve apontar evidência versionada e a contribuição individual. Prazos, reentregas, conversão em nota e regras para marcos ausentes aguardam aprovação docente.
