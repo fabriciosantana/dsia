@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Livro; versão em evolução (0.4 na consulta anterior)  
 **Fonte primária/manuscrito:** https://agenticse-book.github.io/pdf/AgenticSE_Book.pdf  
 **PDF esperado:** `11 - Hassan (2026) - Agentic Software Engineering (Book).pdf`  
-**Encontros sugeridos:** E6, E9
+**Dias e encontros sugeridos:** D6 (E11–12), D9 (E17–18)
 
 ## Problema e objetivo
 
@@ -33,3 +33,16 @@ Selecionar seções sobre confiança e factory; usar como apoio à arquitetura d
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+Ahmed E. Hassan. Agentic Software Engineering. Livro digital, copyright 2026 confirmado no site do autor https://agenticse-book.github.io/.
+
+Fonte consultada: https://agenticse-book.github.io/pdf/AgenticSE_Book.pdf
+
+Resultados quantitativos: não usar em slide até conferir no PDF e registrar página, tabela ou figura. Leitura integral pendente.
+
+### Auditoria dos resultados quantitativos
+
+- Livro em evolução (cerca de 417 páginas na versão consultada); não é artigo empírico nem manual normativo.
+Resultados sem página, tabela ou figura continuam bloqueados para slides.
