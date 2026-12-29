@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** NeurIPS 2025  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2503.14499  
 **PDF esperado:** `29 - Kwa et al (2025) - Measuring AI Ability to Complete Long Software Tasks.pdf`  
-**Encontros sugeridos:** E7, E8, E10
+**Dias e encontros sugeridos:** D7 (E13–14), D8 (E15–16), D10 (E19–20)
 
 ## Problema e objetivo
 

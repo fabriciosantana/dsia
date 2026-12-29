@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** ICSE 2025  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2403.17134  
 **PDF esperado:** `20 - Bouzenia et al (2025) - RepairAgent.pdf`  
-**Encontros sugeridos:** E5
+**Dias e encontros sugeridos:** D5 (E9–10)
 
 ## Problema e objetivo
 

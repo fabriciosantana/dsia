@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** TACL 2024  
 **Fonte primária/manuscrito:** https://aclanthology.org/2024.tacl-1.9/  
 **PDF esperado:** `13 - Liu et al (2024) - Lost in the Middle.pdf`  
-**Encontros sugeridos:** E2
+**Dias e encontros sugeridos:** D2 (E3–4)
 
 ## Problema e objetivo
 

@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Livro; versão em evolução (0.4 na consulta anterior)  
 **Fonte primária/manuscrito:** https://agenticse-book.github.io/pdf/AgenticSE_Book.pdf  
 **PDF esperado:** `11 - Hassan (2026) - Agentic Software Engineering (Book).pdf`  
-**Encontros sugeridos:** E6, E9
+**Dias e encontros sugeridos:** D6 (E11–12), D9 (E17–18)
 
 ## Problema e objetivo
 

@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** NeurIPS 2025  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2503.13657  
 **PDF esperado:** `09 - Cemri et al (2025) - Why Do Multi-Agent LLM Systems Fail.pdf`  
-**Encontros sugeridos:** E7, E8
+**Dias e encontros sugeridos:** D7 (E13–14), D8 (E15–16)
 
 ## Problema e objetivo
 

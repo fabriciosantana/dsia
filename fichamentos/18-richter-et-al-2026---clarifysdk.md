@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Preprint; benchmark  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2612.04314  
 **PDF esperado:** `18 - Richter et al (2026) - ClarifySDK.pdf`  
-**Encontros sugeridos:** E3, E8
+**Dias e encontros sugeridos:** D3 (E5–6), D8 (E15–16)
 
 ## Problema e objetivo
 

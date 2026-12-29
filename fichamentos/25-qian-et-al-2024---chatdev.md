@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** ACL 2024  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2307.07924  
 **PDF esperado:** `25 - Qian et al (2024) - ChatDev.pdf`  
-**Encontros sugeridos:** E7
+**Dias e encontros sugeridos:** D7 (E13–14)
 
 ## Problema e objetivo
 

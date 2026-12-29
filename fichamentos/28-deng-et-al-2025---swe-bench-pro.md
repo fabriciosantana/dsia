@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Preprint/benchmark; conferir situação editorial  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2509.16941  
 **PDF esperado:** `28 - Deng et al (2025) - SWE-Bench Pro.pdf`  
-**Encontros sugeridos:** E8, E10
+**Dias e encontros sugeridos:** D8 (E15–16), D10 (E19–20)
 
 ## Problema e objetivo
 

@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Preprint; arquitetura e avaliação inicial  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2611.21623  
 **PDF esperado:** `10 - Hassan et al (2026) - The Software Engineering Factory.pdf`  
-**Encontros sugeridos:** E9
+**Dias e encontros sugeridos:** D9 (E17–18)
 
 ## Problema e objetivo
 
