@@ -13,7 +13,14 @@ final class CodingAgent {
     private final Map<String, Tool> tools = new LinkedHashMap<>();
     private final List<Message> history = new ArrayList<>();
 
+    private final int maxRounds;
+
     CodingAgent(LanguageModel model, List<Tool> available) {
+        this(model, available, 0);
+    }
+
+    CodingAgent(LanguageModel model, List<Tool> available, int maxRounds) {
+        this.maxRounds = maxRounds;
         this.model = model;
         var prompt = new StringBuilder("""
                 You are a helpful coding assistant.
@@ -31,7 +38,8 @@ final class CodingAgent {
 
     void runTurn(String input, Consumer<String> display) throws IOException, InterruptedException {
         history.add(new Message("user", input.strip()));
-        while (true) {
+        int toolCount = 0;
+        for (int round = 0; maxRounds == 0 || round < maxRounds; round++) {
             String reply = model.respond(List.copyOf(history));
             var calls = ToolCall.parse(reply);
             String message = calls.isEmpty() ? reply : calls.stream()
@@ -41,15 +49,33 @@ final class CodingAgent {
             display.accept(message);
             if (calls.isEmpty()) return;
             for (ToolCall call : calls) {
+                if (maxRounds > 0 && toolCount >= 20) {
+                    display.accept("Limite de ferramentas atingido.");
+                    return;
+                }
+                toolCount++;
                 String result = JSON.toJson(execute(call));
                 history.add(new Message("user", "tool_result(" + result + ")"));
             }
         }
+        display.accept("Limite de rodadas atingido.");
     }
 
     private Map<String, ?> execute(ToolCall call) throws IOException {
         Tool tool = tools.get(call.name());
-        if (tool == null) throw new IOException("Ferramenta desconhecida " + call.name());
-        return tool.action().execute(call);
+        if (maxRounds == 0) {
+            if (tool == null) throw new IOException("Ferramenta desconhecida " + call.name());
+            return tool.action().execute(call);
+        }
+        System.err.println("Ferramenta solicitada: " + (tool == null ? "desconhecida" : tool.name()));
+        try {
+            if (tool == null) throw new IOException("Ferramenta desconhecida");
+            var result = tool.action().execute(call);
+            System.err.println("Resultado: " + (result.containsKey("action") ? result.get("action") : "concluída"));
+            return result;
+        } catch (IOException | IllegalArgumentException e) {
+            System.err.println("Resultado: falha");
+            return Map.of("error", "Ferramenta indisponível, argumentos inválidos ou operação bloqueada.");
+        }
     }
 }

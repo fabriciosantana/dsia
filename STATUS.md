@@ -44,6 +44,7 @@ Não criar obrigações de ferramenta/linguagem, subpesos de nota, número míni
 - 28/12/2026 — Estrutura vigente com 20 encontros, dez marcos e uma leitura principal por dia. Revisão do PR #7 detalhou conteúdo, prática e evidência por encontro, alinhou nomes e preservou o histórico anterior.
 - 28/12/2026 — Faixa dos materiais de aulas corrigida para E01 a E20 após revisão do Copilot.
 - 28/12/2026 — [Rubricas propostas](avaliacoes/README.md), com cumulatividade, dez competências, matriz diária, agregação proposta e decisões docentes pendentes.
+- 28/12/2026 — [Modo seguro opcional nos agentes Java](lectures/coding-agent-java/README.md) e [Python](lectures/coding-agent-python/README.md), com confirmação de escrita, limites por turno e registro sem conteúdo sensível. 16 testes Java e 7 Python passaram no workflow do PR #11.
 
 ### Estado da auditoria em 28/12/2026
 

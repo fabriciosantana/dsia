@@ -68,4 +68,5 @@ loop Até receber uma resposta sem chamadas válidas
 end
 A --> M : runTurn termina
 note over U,A : O terminal aguarda outro pedido e preserva o histórico da sessão.
+note over A,F : Com --safe, há limite de rodadas, validação do caminho e aprovação de escrita.
 @enduml
