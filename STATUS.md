@@ -40,5 +40,6 @@ Não criar obrigações de ferramenta/linguagem, subpesos de nota, número míni
 - 24/12/2026 — [Plano de ensino único](PLANO_ENSINO.md) consolidado com objetivos, evidências, programa dos dez encontros, avaliação, leituras e fontes de desenho. Mantidos o calendário e os pesos definidos.
 - 23/12/2026: bibliografia, downloads informados e sínteses; estrutura de handoff gerada. Os PDFs não foram copiados neste ambiente; executar importação local conforme README.
 
+- 28/12/2026 — [Livro de Tantithamthavorn](https://book.agentic-swe.dev/) incluído para consulta complementar. Consulta ao prefácio confirmou declaração de assistência de IA e documento vivo.
 - 28/12/2026 — Estrutura vigente com 20 encontros, dez marcos e uma leitura principal por dia. Revisão do PR #7 detalhou conteúdo, prática e evidência por encontro, alinhou nomes e preservou o histórico anterior.
 - 28/12/2026 — Faixa dos materiais de aulas corrigida para E01 a E20 após revisão do Copilot.
