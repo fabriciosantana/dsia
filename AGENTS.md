@@ -33,7 +33,7 @@ Todo material deve ser lido contra estes critérios, e os laboratórios devem fa
 
 ## Decisões curriculares
 
-Consulte o [PLANO_ENSINO.md](PLANO_ENSINO.md) como referência central para a disciplina. Use a identificação e as seções 1 a 3 para calendário, carga horária, ementa, objetivos, pré-requisitos e ferramentas. Consulte as seções 4 a 6 para metodologia, programa dos dez encontros, entregáveis, projeto final e avaliação. Preserve a distinção entre decisões confirmadas e propostas em validação.
+Consulte o [PLANO_ENSINO.md](PLANO_ENSINO.md) como referência central para a disciplina. Use a identificação e as seções 1 a 3 para calendário, carga horária, ementa, objetivos, pré-requisitos e ferramentas. Consulte as seções 4 a 6 para metodologia, programa dos dez dias, entregáveis, projeto final e avaliação. Preserve a distinção entre decisões confirmadas e propostas em validação.
 
 - Vincule cada laboratório ao mesmo produto incremental do aluno ou da dupla. Indique o que muda no projeto, qual artefato será versionado e como verificar o resultado.
 - Adapte os materiais às restrições informadas pelo professor, como ferramenta gratuita, laboratório institucional ou tamanho da turma. Ensine os conceitos no agente disponível e mostre como transferi-los entre ferramentas.
@@ -43,7 +43,7 @@ Consulte o [PLANO_ENSINO.md](PLANO_ENSINO.md) como referência central para a di
 
 Ao citar uma fonte, identifique a camada correspondente à sua função no material, conforme a seção 7 do [plano de ensino](PLANO_ENSINO.md). Consulte o [catálogo acadêmico](REFERENCIAS.md) para localizar os estudos e seus fichamentos.
 
-1. **Leituras dos encontros** (7.1) — indique o encontro e a finalidade da discussão. A proposta prevê uma leitura principal por encontro e leituras transversais. Confirme a seleção antes de apresentar um texto como obrigatório.
+1. **Leituras dos dias** (7.1) — indique o dia, a faixa de encontros e a finalidade da discussão. A proposta prevê uma leitura principal por dia e leituras transversais. Confirme a seleção antes de apresentar um texto como obrigatório.
 2. **Bibliografia complementar** (7.2) — indique o tema ou a atividade que a fonte ajuda a aprofundar.
 3. **Referências de desenho curricular** (7.3) — atribua a inspiração metodológica ao autor ou curso. Fundamente afirmações empíricas nos estudos originais.
 

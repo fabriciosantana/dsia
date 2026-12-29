@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** ACM TOSEM 2025; revisão e visão  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2404.04834  
 **PDF esperado:** `26 - He Treude and Lo (2025) - LLM-Based Multi-Agent Systems for Software Engineering.pdf`  
-**Encontros sugeridos:** E6, E7
+**Dias e encontros sugeridos:** D6 (E11–12), D7 (E13–14)
 
 ## Problema e objetivo
 

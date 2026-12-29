@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** TMLR 2025, conferir versão  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2407.01502  
 **PDF esperado:** `08 - Kapoor et al (2025) - AI Agents That Matter.pdf`  
-**Encontros sugeridos:** E8, E10
+**Dias e encontros sugeridos:** D8 (E15–16), D10 (E19–20)
 
 ## Problema e objetivo
 

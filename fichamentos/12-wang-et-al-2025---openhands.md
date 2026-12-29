@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** ICLR 2025  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2407.16741  
 **PDF esperado:** `12 - Wang et al (2025) - OpenHands.pdf`  
-**Encontros sugeridos:** E1, E4, E7
+**Dias e encontros sugeridos:** D1 (E1–2), D4 (E7–8), D7 (E13–14)
 
 ## Problema e objetivo
 

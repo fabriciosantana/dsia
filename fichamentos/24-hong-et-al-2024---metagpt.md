@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** ICLR 2024  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2308.00352  
 **PDF esperado:** `24 - Hong et al (2024) - MetaGPT.pdf`  
-**Encontros sugeridos:** E7
+**Dias e encontros sugeridos:** D7 (E13–14)
 
 ## Problema e objetivo
 

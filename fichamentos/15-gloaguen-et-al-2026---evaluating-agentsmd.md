@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Workshop ICLR 2026 / preprint, conferir status  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2602.11988  
 **PDF esperado:** `15 - Gloaguen et al (2026) - Evaluating AGENTS.md.pdf`  
-**Encontros sugeridos:** E2
+**Dias e encontros sugeridos:** D2 (E3–4)
 
 ## Problema e objetivo
 

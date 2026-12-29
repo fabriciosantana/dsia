@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** ICSE 2025  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2501.07531  
 **PDF esperado:** `22 - Rondon et al (2025) - Evaluating Agent-based Program Repair at Google.pdf`  
-**Encontros sugeridos:** E5, E9
+**Dias e encontros sugeridos:** D5 (E9–10), D9 (E17–18)
 
 ## Problema e objetivo
 

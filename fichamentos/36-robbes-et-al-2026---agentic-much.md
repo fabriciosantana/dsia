@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** ACM TOSEM 2026; estudo observacional  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2601.18341  
 **PDF esperado:** `36 - Robbes et al (2026) - Agentic Much.pdf`  
-**Encontros sugeridos:** E9, E10
+**Dias e encontros sugeridos:** D9 (E17–18), D10 (E19–20)
 
 ## Problema e objetivo
 

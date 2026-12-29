@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** MSR 2026; estudo observacional longitudinal  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2601.13597  
 **PDF esperado:** `35 - Agarwal He and Vasilescu (2026) - AI IDEs or Autonomous Agents.pdf`  
-**Encontros sugeridos:** E8, E10
+**Dias e encontros sugeridos:** D8 (E15–16), D10 (E19–20)
 
 ## Problema e objetivo
 

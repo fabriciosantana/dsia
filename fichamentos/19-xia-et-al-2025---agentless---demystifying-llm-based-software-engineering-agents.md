@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** FSE 2025  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2407.01489  
 **PDF esperado:** `19 - Xia et al (2025) - Agentless - Demystifying LLM-Based Software Engineering Agents.pdf`  
-**Encontros sugeridos:** E5
+**Dias e encontros sugeridos:** D5 (E9–10)
 
 ## Problema e objetivo
 

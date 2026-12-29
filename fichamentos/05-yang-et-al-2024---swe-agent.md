@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** NeurIPS 2024  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2405.15793  
 **PDF esperado:** `05 - Yang et al (2024) - SWE-agent.pdf`  
-**Encontros sugeridos:** E1, E5
+**Dias e encontros sugeridos:** D1 (E1–2), D5 (E9–10)
 
 ## Problema e objetivo
 
