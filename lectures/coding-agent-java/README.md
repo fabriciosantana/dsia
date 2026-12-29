@@ -1,6 +1,6 @@
 # Coding Agent em Java
 
-Portabilidade de [coding_agent_from_scratch.py](../coding-agent-python/coding_agent_from_scratch.py) para o encontro 1, sobre a anatomia do agente.
+Portabilidade de [coding_agent_from_scratch.py](../coding-agent-python/coding_agent_from_scratch.py) para o dia 1, sobre a anatomia do agente.
 
 ## Execução
 
