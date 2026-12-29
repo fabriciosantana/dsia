@@ -33,3 +33,22 @@ Criar três variantes de spec; avaliar perguntas, premissas, satisfação dos cr
 - [ ] Distinguir resultados dos autores e aplicações propostas pelo professor.
 
 Síntese preliminar em paráfrase, reconstruída da pesquisa anterior com os originais disponíveis online, resumos e seções selecionadas. Não é transcrição nem atestado de leitura integral.
+
+## Verificação em 28/12/2026
+
+- Fonte primária consultada: https://arxiv.org/abs/2612.04314v1
+- Edição consultada: v1 (edição fixada nesta auditoria).
+- Histórico de submissão e revisão exibido na fonte: Wed, 2 Dec 2026 18:42:04 UTC (134 KB).
+- Primeira submissão, sem equivalência com a revisão consultada: 2026/12/02.
+- Título conferido: ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions.
+- Autores conferidos: Richter, Cedric; Shakya, Joshana; Akli, Amal; Wu, Jie JW; Papadakis, Mike.
+- Situação editorial: Publicação editorial pendente de confirmação.
+- Veículo ou referência editorial informada: arXiv; apenas o manuscrito foi confirmado nesta consulta.
+- DOI editorial: não identificado nos metadados consultados.
+- Leitura integral e correspondência da síntese à edição consultada: pendentes.
+
+### Auditoria dos resultados quantitativos
+
+- 206 tarefas novas e 1.414 variantes reportadas; avaliação não apenas funcional, mas também de interação.
+
+Todos os resultados quantitativos listados aguardam localização de página, tabela ou figura no original antes do uso em slides. Nenhum número está liberado por este selo.
