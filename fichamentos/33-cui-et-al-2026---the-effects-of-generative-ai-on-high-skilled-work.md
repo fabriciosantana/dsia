@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Management Science 2026; conferir versão editorial  
 **Fonte primária/manuscrito:** https://www.mertdemirer.com/Papers/Demirer_AI_productivity.pdf  
 **PDF esperado:** `33 - Cui et al (2026) - The Effects of Generative AI on High-Skilled Work.pdf`  
-**Encontros sugeridos:** E6, E8, E10
+**Dias e encontros sugeridos:** D6 (E11–12), D8 (E15–16), D10 (E19–20)
 
 ## Problema e objetivo
 

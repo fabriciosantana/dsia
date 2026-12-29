@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** MSR 2026; dataset  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2602.09185  
 **PDF esperado:** `34 - Li Zhang and Hassan (2026) - AIDev.pdf`  
-**Encontros sugeridos:** E9, E10
+**Dias e encontros sugeridos:** D9 (E17–18), D10 (E19–20)
 
 ## Problema e objetivo
 

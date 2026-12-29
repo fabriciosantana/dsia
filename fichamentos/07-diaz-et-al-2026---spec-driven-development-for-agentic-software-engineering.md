@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Preprint; proposta metodológica  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2609.00252  
 **PDF esperado:** `07 - Diaz et al (2026) - Spec-Driven Development for Agentic Software Engineering.pdf`  
-**Encontros sugeridos:** E3, E9
+**Dias e encontros sugeridos:** D3 (E5–6), D9 (E17–18)
 
 ## Problema e objetivo
 

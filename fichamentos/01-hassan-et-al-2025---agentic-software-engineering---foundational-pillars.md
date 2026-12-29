@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Preprint / roteiro de pesquisa  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2509.06216  
 **PDF esperado:** `01 - Hassan et al (2025) - Agentic Software Engineering - Foundational Pillars.pdf`  
-**Encontros sugeridos:** E1, E6, E9
+**Dias e encontros sugeridos:** D1 (E1–2), D6 (E11–12), D9 (E17–18)
 
 ## Problema e objetivo
 

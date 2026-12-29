@@ -4,7 +4,7 @@
 **Tipo/situação verificada:** Publicado em ICLR 2023, com revisão por pares.  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2210.03629  
 **PDF esperado:** `04 - Yao et al (2023) - ReAct.pdf`  
-**Encontros sugeridos:** E1
+**Dias e encontros sugeridos:** D1 (E1–2)
 
 ## Problema e objetivo
 

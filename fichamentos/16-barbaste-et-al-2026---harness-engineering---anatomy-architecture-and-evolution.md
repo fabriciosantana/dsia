@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Preprint; estudo comparativo de arquitetura  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2609.00006  
 **PDF esperado:** `16 - Barbaste et al (2026) - Harness Engineering - Anatomy Architecture and Evolution.pdf`  
-**Encontros sugeridos:** E2, E4, E5
+**Dias e encontros sugeridos:** D2 (E3–4), D4 (E7–8), D5 (E9–10)
 
 ## Problema e objetivo
 

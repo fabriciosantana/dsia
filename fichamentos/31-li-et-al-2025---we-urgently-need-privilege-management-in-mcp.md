@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Preprint; análise de ecossistema  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2507.06250  
 **PDF esperado:** `31 - Li et al (2025) - We Urgently Need Privilege Management in MCP.pdf`  
-**Encontros sugeridos:** E4, E8
+**Dias e encontros sugeridos:** D4 (E7–8), D8 (E15–16)
 
 ## Problema e objetivo
 

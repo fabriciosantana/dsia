@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** NeurIPS 2024, Datasets and Benchmarks  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2406.13352  
 **PDF esperado:** `30 - Debenedetti et al (2024) - AgentDojo.pdf`  
-**Encontros sugeridos:** E8
+**Dias e encontros sugeridos:** D8 (E15–16)
 
 ## Problema e objetivo
 

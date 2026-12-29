@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Preprint; experimentos comparativos  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2609.32459  
 **PDF esperado:** `21 - Hu et al (2026) - Beyond the Model - Demystifying Harness Effects.pdf`  
-**Encontros sugeridos:** E5, E9
+**Dias e encontros sugeridos:** D5 (E9–10), D9 (E17–18)
 
 ## Problema e objetivo
 

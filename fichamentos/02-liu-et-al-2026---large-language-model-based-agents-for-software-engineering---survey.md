@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Survey; ACM TOSEM, conferir versão editorial  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2409.02977  
 **PDF esperado:** `02 - Liu et al (2026) - Large Language Model-Based Agents for Software Engineering - Survey.pdf`  
-**Encontros sugeridos:** E1, E6, E7
+**Dias e encontros sugeridos:** D1 (E1–2), D6 (E11–12), D7 (E13–14)
 
 ## Problema e objetivo
 

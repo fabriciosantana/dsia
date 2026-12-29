@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** METR; estudo randomizado / preprint  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2507.09089  
 **PDF esperado:** `32 - Becker et al (2025) - Measuring the Impact of AI on Experienced Open-Source Developer Productivity.pdf`  
-**Encontros sugeridos:** E8, E10
+**Dias e encontros sugeridos:** D8 (E15–16), D10 (E19–20)
 
 ## Problema e objetivo
 

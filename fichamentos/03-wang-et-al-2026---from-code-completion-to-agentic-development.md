@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** Revisão de escopo; Data Science and Engineering  
 **Fonte primária/manuscrito:** https://doi.org/10.1007/s41019-026-00371-9  
 **PDF esperado:** `03 - Wang et al (2026) - From Code Completion to Agentic Development.pdf`  
-**Encontros sugeridos:** E1, E6
+**Dias e encontros sugeridos:** D1 (E1–2), D6 (E11–12)
 
 ## Problema e objetivo
 

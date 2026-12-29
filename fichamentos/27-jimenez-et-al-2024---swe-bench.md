@@ -4,7 +4,7 @@
 **Tipo/situação verificada:** Publicado em ICLR 2024, com revisão por pares.  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2310.06770  
 **PDF esperado:** `27 - Jimenez et al (2024) - SWE-bench.pdf`  
-**Encontros sugeridos:** E8, E10
+**Dias e encontros sugeridos:** D8 (E15–16), D10 (E19–20)
 
 ## Problema e objetivo
 

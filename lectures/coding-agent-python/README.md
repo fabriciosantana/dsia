@@ -1,6 +1,6 @@
 # Coding Agent em Python
 
-Exemplo do encontro 1 sobre a anatomia de um agente de código. O [script](coding_agent_from_scratch.py) usa a API Responses da OpenAI e executa três ferramentas locais. A [versão Java](../coding-agent-java/README.md) também oferece a opção de usar o Ollama.
+Exemplo do dia 1 sobre a anatomia de um agente de código. O [script](coding_agent_from_scratch.py) usa a API Responses da OpenAI e executa três ferramentas locais. A [versão Java](../coding-agent-java/README.md) também oferece a opção de usar o Ollama.
 
 ## Instalação
 

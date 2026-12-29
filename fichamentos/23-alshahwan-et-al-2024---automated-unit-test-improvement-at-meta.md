@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** FSE 2024  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2402.09171  
 **PDF esperado:** `23 - Alshahwan et al (2024) - Automated Unit Test Improvement at Meta.pdf`  
-**Encontros sugeridos:** E5
+**Dias e encontros sugeridos:** D5 (E9–10)
 
 ## Problema e objetivo
 

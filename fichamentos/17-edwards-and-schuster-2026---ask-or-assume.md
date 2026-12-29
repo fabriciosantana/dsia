@@ -4,7 +4,7 @@
 **Tipo/situação na pesquisa anterior:** EMNLP 2026, versão final indicada na pesquisa  
 **Fonte primária/manuscrito:** https://arxiv.org/abs/2603.26233  
 **PDF esperado:** `17 - Edwards and Schuster (2026) - Ask or Assume.pdf`  
-**Encontros sugeridos:** E3, E8
+**Dias e encontros sugeridos:** D3 (E5–6), D8 (E15–16)
 
 ## Problema e objetivo
 
