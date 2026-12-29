@@ -43,6 +43,7 @@ Não criar obrigações de ferramenta/linguagem, subpesos de nota, número míni
 - 28/12/2026 — [Livro de Tantithamthavorn](https://book.agentic-swe.dev/) incluído para consulta complementar. Consulta ao prefácio confirmou declaração de assistência de IA e documento vivo.
 - 28/12/2026 — Estrutura vigente com 20 encontros, dez marcos e uma leitura principal por dia. Revisão do PR #7 detalhou conteúdo, prática e evidência por encontro, alinhou nomes e preservou o histórico anterior.
 - 28/12/2026 — Faixa dos materiais de aulas corrigida para E01 a E20 após revisão do Copilot.
+- 28/12/2026 — [Rubricas propostas](avaliacoes/README.md), com cumulatividade, dez competências, matriz diária, agregação proposta e decisões docentes pendentes.
 
 ### Estado da auditoria em 28/12/2026
 
@@ -50,4 +51,4 @@ Foram conferidos metadados e fontes de 36 fichamentos. Classificação confirmad
 
 A extração de números encontrou 28 fichamentos com passagens candidatas à conferência. Há liberações pontuais para dois fichamentos: o total de 124 estudos no resumo e seleção da referência 02 (PDF v2, páginas 1 e 5) e os percentuais medido e percebido no resumo da referência 32 (página 1). As outras passagens aguardam localização no original. A leitura integral e a correspondência de cada síntese a cada edição permanecem pendentes.
 
-A referência 33 passa a citar o manuscrito de junho de 2025, conservando seu ID e o nome histórico do arquivo. O PR de auditoria deve permanecer em rascunho até completar as situações editoriais e as passagens quantitativas pendentes.
+A referência 33 cita o manuscrito de junho de 2025, conservando seu ID e o nome histórico do arquivo. A auditoria permanece incompleta: 27 situações editoriais aguardam classificação final e 26 fichamentos ainda têm passagens quantitativas sem localização confirmada no original. O PR #9 foi integrado, mas essas pendências precisam de atualização posterior.
